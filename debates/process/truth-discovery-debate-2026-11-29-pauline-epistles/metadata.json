@@ -1,0 +1,76 @@
+{
+  "workflow": "truth-discovery:全流程辩论工作流",
+  "topic": "使徒保罗书信中哪些是真实书信，哪些是托名伪作？",
+  "topic_source": "debates/topics.md 第76行（宗教领域第七题）",
+  "session": 70,
+  "domain": "宗教",
+  "date": "2026-11-29",
+  "datedir": "truth-discovery-debate-2026-11-29-pauline-epistles",
+  "concurrency": 6,
+  "execution_mode": "单进程内联化身角色（L1并行→辩论链2轮→裁判→六路优化并行→落盘）",
+  "topology": [
+    "L1: collector_search ∥ challenger_round_1",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop（无新问题，可结案）",
+    "L6: judge_summary",
+    "L7: 六路 optimizer 并行（skill_review + sync×5）",
+    "L8: optimizer_finalize（汇总落盘）",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "axis": {
+    "name": "pseudonymous-letter-attribution-audit",
+    "type": "判据簇·非新轴",
+    "nonzero_residual_count": 6,
+    "paired_with": "盖伦案（防过度保守吞真实增量）",
+    "layer": "编订/学术模型层（与案例46同层）"
+  },
+  "reused_cases_not_reopened": ["案例47 保罗/耶稣人物层", "案例46 学术范式审计", "案例48 体裁/身份声明", "案例49 方向性证据双刃"],
+  "boundary_item": "《希伯来书》作者匿名另案——留第77行单辩，本场仅标边界不裁判",
+  "reasoner_corrections": [
+    "M7 7封硬核逐封落地+可失败判据（动承重）",
+    "M8 代笔逐封二情形（纠正一刀切，动承重）",
+    "M9 价值另账三禁令",
+    "M10 外部证据用法统一（教科书级）",
+    "M11 争议三封逐封+序数量化声明",
+    "M12 托名三型分解",
+    "M13 生前授权死后写成灰色档",
+    "另有 M1–M6（共13项修正）"
+  ],
+  "confidence": {
+    "framework": 0.86,
+    "hard_core_7": 0.92,
+    "disputed_3": "0.52–0.62",
+    "pastoral_3": 0.78,
+    "hebrews": "边界项·不裁判"
+  },
+  "case_value": "24/25 入库",
+  "closure": {
+    "topics": "69→70",
+    "readme_conclusions": "77→78（+7标签说明）",
+    "inquiry_log": "+1"
+  },
+  "steps": {
+    "1": "collector_search.md", "2": "challenger_round_1.md", "3": "reasoner_round_1.md",
+    "4": "challenger_round.md", "5": "reasoner_round.md", "6": "challenger_loop.md",
+    "7": "judge_summary.md", "8": "optimizer_skill_review.md", "9": "optimizer_sync_collector.md",
+    "10": "optimizer_sync_challenger.md", "11": "optimizer_sync_reasoner.md", "12": "optimizer_sync_judge.md",
+    "13": "optimizer_sync_optimizer_self.md", "14": "optimizer_finalize.md"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/pauline-epistles-authorship.md",
+    "reference": ".agents/skills/truth-discovery/references/pseudonymous-letter-attribution-audit.md",
+    "case": ".agents/skills/truth-discovery/cases/pauline-epistles-authorship.md",
+    "skill_sync": ".agents/skills/truth-discovery/SKILL.md（薄红旗1＋标签7＋参考入口1）",
+    "role_sync": ["collector.md", "challenger.md", "reasoner.md", "judge.md", "optimizer.md"]
+  },
+  "git": {
+    "status": "committed_and_pushed",
+    "commit": "见 automation memory 与 git log（本文件在提交前落盘，提交号提交后回填）",
+    "pushed": true,
+    "note": "L9 git 步骤文件按战国策案惯例不入过程目录；状态并入本 metadata"
+  }
+}
