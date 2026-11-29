@@ -1,0 +1,63 @@
+{
+  "workflow": "truth-discovery",
+  "topic": "《启示录》的作者约翰是否为使徒约翰？",
+  "session": "truth-discovery-debate-2026-11-29-revelation-john-authorship",
+  "date": "2026-11-29",
+  "session_number": 72,
+  "domain": "宗教领域第九题",
+  "status": "completed",
+  "topology": "L1 collector+challenger_round_1 并行 → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 optimizer 六路并行 → L8 optimizer_finalize → L9 git",
+  "debate_rounds": 2,
+  "challenger_questions_round1": 5,
+  "challenger_rebuttals_round2": 4,
+  "reasoner_corrections": 9,
+  "textbook_corrections": ["M6 撤回'三线组合锚'重算为'单一B级负向线索＋两条零份额中性线'（教科书级·动承重，识别'组合锚掩盖单柱'防御模式并同步下调大结论）"],
+  "challenger_final": "无新问题，可结案",
+  "verdict": {
+    "judgment": "拒'自署约翰＝使徒亲笔'与'非使徒⇒教会冒名'两端；三层分裁（内发自署名A级已确认／'＝使徒亲笔'过度宣称／具体身份证据不可得型永久待证）；核心机制＝自署名身份指涉歧义＋外部限定/拒名（归名链镜像，与上场零署名归名方向反转）；框架0.86",
+    "framework_confidence": 0.86,
+    "specific_assertions": {
+      "内发自署名事实": 0.97,
+      "过度宣称裁决": 0.85,
+      "21:14负向线索": 0.80,
+      "文风方向中性": 0.85,
+      "归名链零份额": 0.88,
+      "具体身份": "证据不可得型永久待证（不可给值）"
+    }
+  },
+  "axis": {
+    "type": "判据簇子判据扩展（非新轴、非新簇、不新建case）",
+    "parent": "案例48 宗教文本体裁／身份声明审计判据簇",
+    "sub_criteria": ["内发自署名≠归名≠托名三分＋指涉零份额", "归名链镜像/方向反转（加冕→减名→正典性限定）", "单一负向线索 vs 零份额中性线＋组合锚诚实重算", "过度宣称⊥证据不可得型永久待证谓词边界"],
+    "extraction_test": "第八次非零残差（承JEDP一/耶稣二/福音书三/对观四/约翰五/书信集六/希伯来书七）",
+    "discipline": "全部并入案例48簇、不新轴不新簇、不新建case（复用案例48）、禁两头占禁吞没禁膨胀、与盖伦案配对保管、措辞不标'通用判据·教科书级'；与上场§十零署名归名方向反转禁匀质套用"
+  },
+  "reused_cases_no_reopen": ["案例47 人物层", "案例48 体裁身份声明", "案例51 署名书信集逐篇归属", "案例46 学术范式审计", "案例49 方向性证据", "案例48簇§十 归名审计（希伯来书）"],
+  "case_reuse": {
+    "decision": "复用案例48，不新建case文件",
+    "case_value_score": "23/25",
+    "reference": "references/gospel-genre-identity-claim-audit.md §十一"
+  },
+  "role_sync": {
+    "SKILL.md": "参考映射行1",
+    "collector": "话题来源表1行+审核标准1行",
+    "challenger": "红旗4条",
+    "reasoner": "案例48小节+第八次残差扩展条目（5点）",
+    "judge": "判断标签2行+专项裁判规则1行",
+    "optimizer": "增量表1行+检查清单1行+元事件续记补第八次"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/revelation-john-authorship.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-11-29-revelation-john-authorship/",
+    "steps": "1-14 齐全",
+    "topics": "第78行标✅，头部计数71→72",
+    "readme": "结案79→80，新增本场行",
+    "inquiry_log": "+1条"
+  },
+  "git": {
+    "status": "TODO_FILL_AFTER_COMMIT",
+    "main_commit": "TODO_FILL_AFTER_COMMIT",
+    "branch": "main",
+    "remote": "origin"
+  }
+}
