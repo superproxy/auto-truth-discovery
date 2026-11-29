@@ -1,0 +1,62 @@
+{
+  "workflow": "truth-discovery",
+  "topic": "《希伯来书》的作者是保罗还是其他人？",
+  "session": "truth-discovery-debate-2026-11-29-hebrews-authorship",
+  "date": "2026-11-29",
+  "session_number": 71,
+  "domain": "宗教领域第八题",
+  "status": "completed",
+  "topology": "L1 collector+challenger_round_1 并行 → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 optimizer 六路并行 → L8 optimizer_finalize → L9 git",
+  "debate_rounds": 2,
+  "challenger_questions_round1": 5,
+  "challenger_rebuttals_round2": 4,
+  "reasoner_corrections": 9,
+  "textbook_corrections": ["M6 来2:3证书降级（A级语法事实+B级解读+共识不回流+可失败判据，撤回A级强排除、改三线组合锚）"],
+  "challenger_final": "无新问题，可结案",
+  "verdict": {
+    "judgment": "拒'保罗亲笔/授权'与'具体作者可考'两端；三层分裁（文本匿名A级已确认／归给保罗近证伪三线组合锚／具体作者永久待证）；机制反转归名≠托名；框架0.86",
+    "framework_confidence": 0.86,
+    "specific_assertions": {
+      "匿名事实": 0.97,
+      "归名行为事实": 0.90,
+      "归属近证伪": 0.88,
+      "语言风格": 0.90,
+      "神学框架异质": 0.80,
+      "具体作者": "永久待证（不可给值）"
+    }
+  },
+  "axis": {
+    "type": "判据簇子判据扩展（非新轴、非新簇、不新建case）",
+    "parent": "案例48 宗教文本体裁／身份声明审计判据簇",
+    "sub_criteria": ["归名≠托名机制反转＋归名链考古", "归名理由元文本分层", "内部元文本自我排除等级重整", "两种假任务区分", "归属五档分层"],
+    "extraction_test": "第七次非零残差（承JEDP一/耶稣二/福音书三/对观四/约翰五/书信集六）",
+    "discipline": "全部并入案例48簇、不新轴不新簇、禁两头占禁吞没禁膨胀、与盖伦案配对保管、措辞不标'通用判据·教科书级'"
+  },
+  "reused_cases_no_reopen": ["案例47 人物层（保罗存在）", "案例48 体裁身份声明", "案例51 署名书信集逐篇归属", "案例46 学术范式审计"],
+  "case_reuse": {
+    "decision": "复用案例48，不新建case文件",
+    "case_value_score": "24/25",
+    "reference": "references/gospel-genre-identity-claim-audit.md §十"
+  },
+  "role_sync": {
+    "SKILL.md": "参考映射行1",
+    "collector": "话题来源表1行+审核标准1行",
+    "challenger": "红旗3条",
+    "reasoner": "案例48小节+5子判据",
+    "judge": "判断标签2行+专项裁判规则1行",
+    "optimizer": "增量表1行+检查清单1行+元事件续记补第七次"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/hebrews-authorship.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-11-29-hebrews-authorship/",
+    "steps": "1-14 齐全",
+    "topics": "第77行标✅，头部计数70→71",
+    "readme": "结案78→79，新增本场行",
+    "inquiry_log": "+1条"
+  },
+  "git": {
+    "status": "pending_L9",
+    "branch": "main",
+    "remote": "origin"
+  }
+}
