@@ -69,8 +69,12 @@
   },
   "git": {
     "status": "committed_and_pushed",
-    "commit": "见 automation memory 与 git log（本文件在提交前落盘，提交号提交后回填）",
+    "commit": "e728d7cb294adb700d40c52e114e00763e0c13b7",
     "pushed": true,
+    "range": "f4e8737..e728d7c main -> main",
+    "files_in_commit": 28,
+    "insertions": 864,
+    "final_status": "仅 .workbuddy/ untracked；local=remote=e728d7c",
     "note": "L9 git 步骤文件按战国策案惯例不入过程目录；状态并入本 metadata"
   }
 }
