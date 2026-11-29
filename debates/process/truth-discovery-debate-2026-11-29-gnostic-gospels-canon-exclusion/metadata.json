@@ -58,8 +58,8 @@
     "inquiry_log": "+1条"
   },
   "git": {
-    "status": "pending",
-    "main_commit": "",
+    "status": "committed_and_pushed",
+    "main_commit": "494393c",
     "branch": "main",
     "remote": "origin"
   }
