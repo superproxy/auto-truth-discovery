@@ -55,8 +55,8 @@
     "inquiry_log": "+1条"
   },
   "git": {
-    "status": "TODO_FILL_AFTER_COMMIT",
-    "main_commit": "TODO_FILL_AFTER_COMMIT",
+    "status": "committed_and_pushed",
+    "main_commit": "17d2fe7",
     "branch": "main",
     "remote": "origin"
   }
