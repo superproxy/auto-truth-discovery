@@ -1,0 +1,57 @@
+{
+  "workflow": "truth-discovery:全流程辩论工作流",
+  "topic": "《约翰福音》中的耶稣形象与对观福音为何差异巨大？",
+  "topic_source": "debates/topics.md 第75行（宗教领域第六题）",
+  "session": 69,
+  "domain": "宗教",
+  "date": "2026-11-29",
+  "datedir": "truth-discovery-debate-2026-11-29-johannine-vs-synoptics",
+  "concurrency": 6,
+  "execution_mode": "单进程内联化身角色（L1并行→辩论链2轮→裁判→六路优化并行→落盘）",
+  "topology": [
+    "L1: collector_search ∥ challenger_round_1",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop（无新问题，可结案）",
+    "L6: judge_summary",
+    "L7: 六路 optimizer 并行（skill_review + sync×5）",
+    "L8: optimizer_finalize（汇总落盘）",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "axis": {
+    "name": "comparative-portrait-divergence-audit",
+    "type": "判据簇·非新轴",
+    "nonzero_residual_count": 5,
+    "paired_with": "盖伦案（防过度保守吞真实增量）"
+  },
+  "reused_cases_not_reopened": ["案例47 耶稣存在", "案例48 福音书体裁/身份", "案例49 对观依赖方向"],
+  "reasoner_corrections": ["M1 描述事实⊥解释机制分账（动承重）", "M2 比较范畴自证陷阱新层", "M3 独立补证判过度宣称+考古两线均弱相容", "M4 射程分层表落地"],
+  "confidence": {
+    "framework": 0.86,
+    "difference_fact": 0.95,
+    "discourse_verbatim_zero_share": 0.85,
+    "crucifixion_exact_date": "待证"
+  },
+  "case_value": "24/25 入库",
+  "closure": {
+    "topics": "68→69",
+    "readme_conclusions": "76→77",
+    "inquiry_log": "+1"
+  },
+  "steps": {
+    "1": "collector_search.md", "2": "challenger_round_1.md", "3": "reasoner_round_1.md",
+    "4": "challenger_round.md", "5": "reasoner_round.md", "6": "challenger_loop.md",
+    "7": "optimizer_skill_review.md", "8": "optimizer_sync_collector.md", "9": "optimizer_sync_challenger.md",
+    "10": "optimizer_sync_reasoner.md", "11": "optimizer_sync_judge.md", "12": "optimizer_sync_optimizer_self.md",
+    "13": "optimizer_finalize.md", "14": "debate_git_publish.md"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/johannine-vs-synoptics-jesus-portrait.md",
+    "reference": ".agents/skills/truth-discovery/references/comparative-portrait-divergence-audit.md",
+    "case": ".agents/skills/truth-discovery/cases/johannine-vs-synoptics-jesus-portrait.md"
+  },
+  "git": {"status": "pending"}
+}
