@@ -53,5 +53,13 @@
     "reference": ".agents/skills/truth-discovery/references/comparative-portrait-divergence-audit.md",
     "case": ".agents/skills/truth-discovery/cases/johannine-vs-synoptics-jesus-portrait.md"
   },
-  "git": {"status": "pending"}
+  "git": {
+    "status": "committed_and_pushed",
+    "commit": "a6fe43d64dd7db0c71820893b8fec6fbad31e302",
+    "pushed": true,
+    "range": "a72ae03..a6fe43d main -> main",
+    "files_in_commit": 27,
+    "insertions": 859,
+    "final_status": "仅 .workbuddy/ untracked；local=remote=a6fe43d"
+  }
 }
