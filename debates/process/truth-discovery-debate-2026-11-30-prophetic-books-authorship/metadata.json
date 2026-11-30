@@ -1,0 +1,63 @@
+{
+  "workflow": "truth-discovery",
+  "topic": "《旧约》中先知书（以赛亚书、但以理书等）是单一作者还是多人编纂？",
+  "session": "truth-discovery-debate-2026-11-30-prophetic-books-authorship",
+  "date": "2026-11-30",
+  "session_number": 74,
+  "domain": "宗教领域第十一题",
+  "status": "completed",
+  "topology": "L1 collector+challenger_round_1 并行 → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 optimizer 六路并行 → L8 optimizer_finalize → L9 git",
+  "debate_rounds": 2,
+  "challenger_questions_round1": 5,
+  "challenger_rebuttals_round2": 4,
+  "reasoner_corrections": 6,
+  "textbook_corrections": [],
+  "challenger_final": "无新问题，可结案",
+  "verdict": {
+    "judgment": "拒'单一作者 vs 多人编纂'假二分；作者五义拆分（说话者/传统焦点/材料来源/执笔写定/正典署名）逐义定级无统一答案；跨范式硬核'非一人一次逐字写定'＝最窄否定命题⊥范式内模型（Duhm三分/马加比断代/波斯期选集）；核心增量＝分析单位(来源分层)⊥接受单位(正典分卷)正交双问、双向禁互推；但以理书＝真pseudonymous＋167–164BCE断代A级硬结论＋断代≠作者＋可证伪性分层；价值另账三禁令＋事实⊥意义双向闸；框架0.86",
+    "framework_confidence": 0.86,
+    "specific_assertions": {
+      "文本层": 0.92,
+      "分析⊥接受正交": 0.86,
+      "但以理断代": 0.90,
+      "断代≠作者": 0.85,
+      "价值另账": 0.90,
+      "双端前提诊断": 0.87
+    }
+  },
+  "axis": {
+    "type": "判据簇子判据扩展（非新轴、非新簇、不新建case）",
+    "parent": "案例46 学术范式历史性审计判据簇",
+    "sub_criteria": ["作者性五义拆分（宗教先知书版）", "跨范式硬核⊥范式内模型", "分析单位⊥接受单位正交双问", "但以理断代下限≠作者身份＋可证伪性分层"],
+    "extraction_test": "第十次非零残差（承JEDP一/耶稣二/福音书三/对观四/约翰五/书信集六/希伯来书七/启示录八/诺斯替九）",
+    "discipline": "全部并入案例46簇、不新轴不新簇、不新建case（复用案例46）、禁两头占禁吞没禁膨胀、与盖伦案配对保管、措辞不标'通用判据·教科书级'；与第九次分轴（第九次对象为接受史决策谓词，本案对象为经典编纂中'分析单位 vs 接受单位'的单位分层，系在案例46簇内从'范式内模型分档'延伸到'分析层⊥接受层正交'）"
+  },
+  "reused_cases_no_reopen": ["案例47 人物层", "案例46 学术范式审计", "案例48 体裁身份声明", "案例51 署名书信集逐篇归属", "案例45/47 宗教起源叙事双轨"],
+  "case_reuse": {
+    "decision": "复用案例46，不新建case文件",
+    "case_value_score": "23/25",
+    "reference": "references/academic-paradigm-audit.md §十"
+  },
+  "reasoner_corrections_detail": ["M1 说话者核心降B级相容线索（弱于护照、self-bootstrapping边缘），不写成'本人写了X章已确认'（动承重）", "M2 硬核命题降为最窄否定命题'非一人一次逐字写定'、禁光谱词冒充强结论（动承重）", "M3 现场抽掉测试→第十次残差归案例46簇、撤回'新变体'措辞（动承重）", "M4 但以理断代给可失败判据＋可证伪性分层（补充）", "M5 事实⊥意义双向闸逐条落地（开新层）", "M6 book-internal vs book-to-book 分界（补充）"],
+  "role_sync": {
+    "SKILL.md": "主干红旗1条＋判断标签2个＋参考映射行1",
+    "collector": "话题来源表1行+审核标准1段",
+    "challenger": "红旗3条",
+    "reasoner": "案例46簇第十次残差新小节5点",
+    "judge": "判断标签2行+专项裁判规则1行",
+    "optimizer": "增量表1行+检查清单1行+元事件续记补第十次"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/prophetic-books-authorship.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-11-30-prophetic-books-authorship/",
+    "steps": "1-14 齐全",
+    "topics": "第80行标✅，头部计数73→74",
+    "readme": "结案81→82，新增本场行＋2标签说明",
+    "inquiry_log": "+1条"
+  },
+  "git": {
+    "status": "pending",
+    "branch": "main",
+    "remote": "origin"
+  }
+}
