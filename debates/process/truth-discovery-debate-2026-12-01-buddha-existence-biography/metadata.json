@@ -1,0 +1,64 @@
+{
+  "workflow": "truth-discovery",
+  "topic": "佛陀（释迦牟尼）是否真实存在？其生平记载的可信度如何？",
+  "session": "truth-discovery-debate-2026-12-01-buddha-existence-biography",
+  "date": "2026-12-01",
+  "session_number": 75,
+  "domain": "宗教领域第十二题",
+  "status": "completed",
+  "topology": "L1 collector+challenger_round_1 并行 → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 optimizer 六路并行 → L8 optimizer_finalize → L9 git",
+  "debate_rounds": 2,
+  "challenger_questions_round1": 7,
+  "challenger_rebuttals_round2": 9,
+  "reasoner_corrections": 5,
+  "textbook_corrections": ["M1 撤回小数后验档位 0.85–0.90 降序数合理偏强并逐柱摊开承重", "M2 尴尬标准在叙事设计解释同等省备时降零正份额"],
+  "challenger_final": "无新问题，可结案",
+  "verdict": {
+    "judgment": "拒'人物存在即生平实录'与'细节后出即人物虚构'两端互推；收口为具名教法源头（高度可能）＋弱于护照的历史个体（合理偏强）＋层累生平叙事＋接受端品牌化的四层混合对象；纪念性硬锚双读分流、存在性⊥生平保真正交双问、双向闸、价值另账零回流；框架0.88",
+    "framework_confidence": 0.88,
+    "specific_assertions": {
+      "教法源头与僧团运动": 0.90,
+      "具名历史个体": "0.70–0.78（序数，非后验）",
+      "生平骨架": "0.60–0.70（相容待核）",
+      "生平细节实录": 0,
+      "信仰品牌化": 0.92,
+      "生卒年": "永久待证，不给插值"
+    }
+  },
+  "axis": {
+    "type": "判据簇子判据扩展（非新轴、非新簇、不新建case）",
+    "parent": "案例45 宗教起源叙事双轨审计判据簇",
+    "sub_criteria": ["纪念性硬锚双读分流", "非纪念性约束分流条件", "日期层永久待证反噬年龄骨架细节", "名号语义零份额而指称实践锚具体", "尴尬标准同等省备降零正份额"],
+    "extraction_test": "第十一次非零残差（承JEDP一/耶稣二/福音书三/对观四/约翰五/书信集六/希伯来书七/启示录八/诺斯替九/先知书十）",
+    "discipline": "七轴逐轴抽掉测试后一处残余落案例45簇、不新轴不新簇不新建case（复用案例45）、禁两头占禁吞没禁膨胀、与盖伦案配对保管、措辞不标'通用判据·教科书级'；与第十次分轴（第十次对象为经典编纂中'分析单位⊥接受单位'单位分层、系文本/编纂层，本案对象为外部纪念性实物在本体论双读下的证据能力分布、系物证/本体论层）"
+  },
+  "reused_cases_no_reopen": ["案例45 摩西出埃及双对象", "案例47 耶稣敌意旁证", "案例46 学术范式审计", "案例74 先知书作者归属（正交）"],
+  "case_reuse": {
+    "decision": "复用案例45，不新建case文件",
+    "case_value_score": "23/25",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十"
+  },
+  "reasoner_corrections_detail": ["M1 撤回0.85–0.90小数后验档位、降为合理偏强序数并逐根摊开三承重柱（动承重）", "M2 撤回尴尬标准B−正向份额、按叙事设计解释同等省备降零正份额（动承重）", "M3 Bairāṭ敕令射程重标：A级铭文事实/B级文本早于分裂推论/内容来源零正份额", "M4 名号语义改'指称实践锚'、名号对individuum升格权重0", "M5 现场七轴抽掉测试、二选一落判据簇并给三条可失败判据"],
+  "role_sync": {
+    "SKILL.md": "主干红旗1条＋判断标签1个＋参考映射行1",
+    "collector": "话题来源表1行+审核细则1条",
+    "challenger": "红旗3条+既有红旗子型补注3处",
+    "reasoner": "案例45簇第十一次残差扩展6点",
+    "judge": "判断标签1行+专项裁判规则1行",
+    "optimizer": "增量表既有行补句+检查清单1行+元事件续记补第十一次"
+  },
+  "deliverables": {
+    "conclusion": "debates/conclusions/buddha-existence-biography.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-01-buddha-existence-biography/",
+    "steps": "1-14 齐全",
+    "topics": "第81行标✅，头部计数74→75",
+    "readme": "结案82→83，新增本场行＋1标签说明",
+    "inquiry_log": "+1条"
+  },
+  "git": {
+    "status": "pending",
+    "main_commit": "",
+    "branch": "main",
+    "remote": "origin"
+  }
+}
