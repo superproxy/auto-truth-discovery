@@ -39,6 +39,6 @@
 - ✅ `debates/conclusions/README.md` 结案 81→82、新增本场行＋2标签说明
 - ✅ `docs/inquiry-log.md` 追加 +1 条
 - ✅ `metadata.json` 写入（git 字段提交后回填）
-- ⏳ L9 git 提交推送（roles/git.md）
+- ✅ L9 git 提交推送（roles/git.md）：主提交 `d4a4b9c`（26 files，894 insertions，4bef95f..d4a4b9c）＋ metadata 补录提交，均已 push；终态 local=remote
 
 要求复核：宁缺毋滥（23/25 达标）；`SKILL.md` 只保留主干（红旗1＋标签2＋参考行1，均为薄层）。
