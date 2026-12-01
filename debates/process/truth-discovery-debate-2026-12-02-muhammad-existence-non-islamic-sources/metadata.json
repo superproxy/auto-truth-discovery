@@ -1,0 +1,42 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 80,
+  "date": "2026-12-02",
+  "topic": "穆罕默德是否真实存在？非伊斯兰史料中的早期记载是否可靠？",
+  "slug": "muhammad-existence-non-islamic-sources",
+  "domain": "宗教文本与人物",
+  "topics_line": 86,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1","M2","M3","M4","M5","M6","M7","M8","M9"],
+  "load_bearing_corrections": ["M6","M7","M8"],
+  "judge": {
+    "frame_confidence": 0.86,
+    "layers": {
+      "narrative_person": 0.98,
+      "historical_individual": "0.80-0.88 (ordinal)",
+      "source_text_authenticity": 0.80,
+      "source_independence": "incompatible-pending (no independent value)",
+      "prophet_identity_historical_layer": 0,
+      "branding": 0.92
+    },
+    "primary_labels": ["双对象分层混合对象", "弱于护照", "敌意旁证弱合围", "两账分账", "点名⊥身份宣称谓词分离", "跨文本拼合谬误", "证据政策信号非S锚", "品牌化"]
+  },
+  "methodology": {
+    "residual_count": 16,
+    "cluster": "案例45簇（宗教起源叙事双轨审计）",
+    "decision": "判据簇内子判据扩展（判据十二），非新轴、不新建case、与盖伦案配对",
+    "case_value": 22,
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十二",
+    "skill_thin": {"red_flag": 1, "labels": 3, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/muhammad-existence-non-islamic-sources.md",
+    "topics_count": "79→80",
+    "readme_count": "87→88",
+    "inquiry_log": "+1"
+  },
+  "git": {"status": "pending"}
+}
