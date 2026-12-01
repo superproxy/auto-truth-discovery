@@ -1,0 +1,48 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "《心经》与《金刚经》的真实成书年代与作者是谁？",
+  "slug": "heart-diamond-sutras-dating-authorship",
+  "session_number": 78,
+  "domain": "宗教",
+  "date": "2026-12-01",
+  "topic_line": 84,
+  "topology": "L1(collector+challenger_round_1并行) → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 六路optimizer并行 → L8 optimizer_finalize → L9 debate-git-publish",
+  "debate_rounds": 2,
+  "conclusion_file": "debates/conclusions/heart-diamond-sutras-dating-authorship.md",
+  "process_dir": "debates/process/truth-discovery-debate-2026-12-01-heart-diamond-sutras",
+  "steps_completed": 14,
+  "reasoner_corrections": [
+    "M1 对象捆绑分裁/命题未成形(动承重)",
+    "M2 译者≠作者谓词隔离/回译模型中译出者再降级",
+    "M3 四层年代分账/层级越界纠正",
+    "M4 649译A级重标(流通A/译出动作B/回译反转不可核)",
+    "M5 作者谓词二选一=不适用型假任务(否定式收口/撤叠用)",
+    "M6 补齐《金刚经》对称5层拆分",
+    "M7 材料下限≠写定窗口/654-656降假说档",
+    "M8 分层收口+整体概率聚合0.87(框架)"
+  ],
+  "challenger_final": "无新问题，可结案",
+  "methodology_increment": {
+    "type": "案例45簇第十四次非零残差·判据簇内子判据·非新轴不新建case",
+    "core": "对象捆绑分裁+四层年代分账+作者谓词佛经否定式+发生地方向正交",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十三（判据十）",
+    "case_value": "24/25",
+    "reused_case": "cases/moses-exodus-archaeology.md"
+  },
+  "confidence": {
+    "framework": 0.87,
+    "note": "框架置信度针对对象分裁+作者谓词否定式+四层年代分账+回译方向范式内+双端同拆+价值另账，非任何具体年份/人名"
+  },
+  "closure": {
+    "topics": "77→78",
+    "readme_cases": "85→86",
+    "inquiry_log": "+1",
+    "skill_red_flag": "+1",
+    "roles_synced": 5
+  },
+  "git": {
+    "status": "pending",
+    "main_commit": null,
+    "pushed": false
+  }
+}
