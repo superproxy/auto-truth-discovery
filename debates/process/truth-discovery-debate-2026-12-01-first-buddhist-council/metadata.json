@@ -1,0 +1,32 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "佛经第一次结集是否真实发生？口传传统是否可靠？",
+  "slug": "first-buddhist-council-oral-transmission",
+  "session_number": 76,
+  "domain": "宗教",
+  "date": "2026-12-01",
+  "topic_line": 82,
+  "topology": "L1(collector+challenger_round_1并行) → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 六路optimizer并行 → L8 optimizer_finalize → L9 debate-git-publish",
+  "debate_rounds": 2,
+  "conclusion_file": "debates/conclusions/first-buddhist-council-oral-transmission.md",
+  "process_dir": "debates/process/truth-discovery-debate-2026-12-01-first-buddhist-council",
+  "steps_completed": 14,
+  "reasoner_corrections": ["M1 会诵整理撤为机制相容+具体事件永久待证", "M2 撤回长部33经等义偷渡/Gombrich降立场谱系", "M3 补制度自我合法化机制+事件/决策谓词分型", "M4 撤回功能保真0.75-0.80降相容待核(动承重)", "M5 结集三义拆分判命题未成形"],
+  "challenger_final": "无新问题，可结案",
+  "methodology_increment": {
+    "type": "案例45簇第十二次非零残差·判据簇内子判据·非新轴不新建case",
+    "core": "制度自证事件(self-bootstrapping制度版)+结集三义拆分+口传保真三义",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十一",
+    "case_value": "24/25",
+    "reused_case": "cases/moses-exodus-archaeology.md"
+  },
+  "confidence": {"framework": 0.88, "note": "框架置信度针对三义分裁+self-bootstrapping+同源回响解释框架，非任何具体断言"},
+  "closure": {
+    "topics": "75→76",
+    "readme_cases": "83→84",
+    "inquiry_log": "+1",
+    "skill_red_flag": "+1",
+    "roles_synced": 5
+  },
+  "git": {"status": "pending", "commit": null, "pushed": false}
+}
