@@ -41,8 +41,8 @@
     "roles_synced": 5
   },
   "git": {
-    "status": "pending",
-    "main_commit": null,
-    "pushed": false
+    "status": "committed_and_pushed",
+    "main_commit": "cdc1638",
+    "pushed": true
   }
 }
