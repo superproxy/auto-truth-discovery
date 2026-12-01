@@ -1,0 +1,24 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "《六祖坛经》是否确为慧能所说，还是神会一系的编纂？",
+  "date": "2026-12-01",
+  "session": 79,
+  "domain": "宗教文本与人物",
+  "steps_completed": 14,
+  "topology": "L1(collector+challenger_round_1并行) → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop → L6 judge_summary → L7 六路optimizer并行 → L8 optimizer_finalize → L9 git",
+  "debate_rounds": 3,
+  "loop_exit": "无新问题，可结案",
+  "verdict": {
+    "frame": "所说(口述来源)⊥编纂(文本写定)正交双问＋写定层神会系主导＋说法层相容偏强＋版本逐层增补＋动机不定罪",
+    "overall_confidence": 0.86,
+    "case_number": 45,
+    "residual_count": 15,
+    "labels": ["命题未成形（正交谓词捆绑）", "假二分拒斥", "双问分裁", "说法层相容偏强", "写定层最小核≠说法层基线", "同源互证谬误", "事后预言归位写定层", "内容注入弱否定", "动机不定罪", "序数量化取中"]
+  },
+  "files": {
+    "conclusion": "debates/conclusions/platform-sutra-authorship.md",
+    "process": "debates/process/truth-discovery-debate-2026-12-01-sixth-patriarch-sutra/",
+    "reference": ".agents/skills/truth-discovery/references/religious-origin-narrative-dual-track-audit.md §十四"
+  },
+  "git_publish": "pending"
+}
