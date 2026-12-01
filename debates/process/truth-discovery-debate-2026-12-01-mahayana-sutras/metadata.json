@@ -38,8 +38,8 @@
     "roles_synced": 5
   },
   "git": {
-    "status": "pending_commit",
-    "main_commit": null,
-    "pushed": false
+    "status": "committed_and_pushed",
+    "main_commit": "c3ce480",
+    "pushed": true
   }
 }
