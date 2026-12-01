@@ -1,0 +1,45 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "大乘佛经是否确为佛陀所说，还是后世发展？",
+  "slug": "mahayana-sutras-buddha-word",
+  "session_number": 77,
+  "domain": "宗教",
+  "date": "2026-12-01",
+  "topic_line": 83,
+  "topology": "L1(collector+challenger_round_1并行) → L2 reasoner_round_1 → L3 challenger_round → L4 reasoner_round → L5 challenger_loop(无新问题结案) → L6 judge_summary → L7 六路optimizer并行 → L8 optimizer_finalize → L9 debate-git-publish",
+  "debate_rounds": 2,
+  "conclusion_file": "debates/conclusions/mahayana-sutras-buddha-word.md",
+  "process_dir": "debates/process/truth-discovery-debate-2026-12-01-mahayana-sutras",
+  "steps_completed": 14,
+  "reasoner_corrections": [
+    "M1 F2由相容待核降功能宣称/不可核(动承重)",
+    "M2a 撤F3的0.80降合理",
+    "M2b F3开放语料库三型+锁定句钉死",
+    "M3 F2对F1零份额写死/功能典据作废/禁软着陆",
+    "M4 文本层⊥运动层正交双问+可失败判据+抽掉测试落簇"
+  ],
+  "challenger_final": "无新问题，可结案",
+  "methodology_increment": {
+    "type": "案例45簇第十三次非零残差·判据簇内子判据·非新轴不新建case",
+    "core": "权威归属谓词五义分裁+谓词偷渡诊断+文本层⊥运动层正交双问",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十二",
+    "case_value": "24/25",
+    "reused_case": "cases/moses-exodus-archaeology.md"
+  },
+  "confidence": {
+    "framework": 0.86,
+    "note": "框架置信度针对五义分裁+命题未成形+年代夹逼条件化+文本⊥运动正交+双端同拆+价值另账，非任何具体断言"
+  },
+  "closure": {
+    "topics": "76→77",
+    "readme_cases": "84→85",
+    "inquiry_log": "+1",
+    "skill_red_flag": "+1",
+    "roles_synced": 5
+  },
+  "git": {
+    "status": "pending_commit",
+    "main_commit": null,
+    "pushed": false
+  }
+}
