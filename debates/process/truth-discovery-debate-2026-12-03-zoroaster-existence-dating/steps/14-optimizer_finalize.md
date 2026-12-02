@@ -44,7 +44,7 @@
 7. ✅ `debates/conclusions/README.md` 加一行＋头部计数 90→91（与 topics 计数基线不同，按历史各轮口径分别记）
 8. ✅ `docs/inquiry-log.md` 追加一条"需求"记录
 9. ✅ `debates/process/.../summary.md`＋`metadata.json`（过程汇总）
-10. ⬜ L9 git 提交推送
+10. ✅ L9 git 提交推送（`bc5fbf7`，HTTP/1.1 push origin/main 成功）
 
 ## 闭环纪律
 - 宁缺毋滥：新增仅两处真实残余，全部挂靠既有家族，不膨胀。
