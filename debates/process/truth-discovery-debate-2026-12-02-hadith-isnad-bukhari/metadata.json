@@ -1,0 +1,50 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 82,
+  "date": "2026-12-02",
+  "topic": "圣训的认证体系（isnad）是否可靠？布哈里圣训的可信度如何？",
+  "slug": "hadith-isnad-bukhari-reliability",
+  "domain": "宗教文本与人物",
+  "topics_line": 88,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1","M2","M3","M4","M5","M6","M7"],
+  "load_bearing_corrections": ["M1","M2","M4","M5"],
+  "judge": {
+    "frame_confidence": 0.86,
+    "layers": {
+      "isnad_formal_completeness": 0.95,
+      "rijal_evaluation_history": 0.85,
+      "rijal_to_transmission_event_share": 0,
+      "7th_c_oral_transmission": "unverifiable-no-value",
+      "chain_topology_branch": "0.65-0.72 (ordinal, conditional)",
+      "chain_topology_to_prophetic_speech_share": 0,
+      "icma_scope_stops_at_common_link": 0.90,
+      "bukhari_selection_institution": 0.85,
+      "selection_to_content_truth_share": 0,
+      "firabri_dominant_recension": 0.90,
+      "manuscript_a1000_1155": "existence-only-zero-to-846-content",
+      "canonization_10th_to_13th_c": 0.90,
+      "canon_to_content_truth_share": 0,
+      "two_sided_branding": 0.88
+    },
+    "primary_labels": ["命题未成形（谓词歧义版）", "评链同源零份额", "链拓扑双刃", "制度筛选≠内容证书", "n=1幸存偏差", "时代倒错", "双端品牌同拆", "价值另账三禁令", "零正份额", "永久待证（不可得型）"]
+  },
+  "methodology": {
+    "residual_count": 18,
+    "cluster": "案例45簇（宗教起源叙事双轨审计）",
+    "decision": "判据簇内子判据扩展（判据十四），非新轴、不新建case、复用案例45、与盖伦案配对",
+    "case_value": 24,
+    "reference": "references/religious-origin-narrative-dual-track-audit.md 判据十四",
+    "skill_thin": {"red_flag": 1, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/hadith-isnad-bukhari-reliability.md",
+    "topics_count": "81→82",
+    "readme_count": "89→90",
+    "inquiry_log": "+1"
+  },
+  "git": {"status": "pending"}
+}
