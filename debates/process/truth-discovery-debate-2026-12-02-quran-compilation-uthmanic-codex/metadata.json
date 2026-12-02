@@ -1,0 +1,48 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 81,
+  "date": "2026-12-02",
+  "topic": "《古兰经》是如何编纂成书的？奥斯曼定本之前是否存在多个版本？",
+  "slug": "quran-compilation-uthmanic-codex",
+  "domain": "宗教文本与人物",
+  "topics_line": 87,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1","M2","M3","M4","M5","M6","M7","M8"],
+  "load_bearing_corrections": ["M3","M4","M5"],
+  "judge": {
+    "frame_confidence": 0.87,
+    "layers": {
+      "oral_transmission": "incompatible-pending (no value)",
+      "pre_death_writing": "0.70-0.78 (ordinal)",
+      "post_death_compilation": "incompatible-pending (no value)",
+      "standardization_event_details": "permanently-unverifiable (no value)",
+      "effect_to_event_share": 0,
+      "rasm_variant_existence": 0.90,
+      "common_orthographic_archetype": 0.85,
+      "structure_fixed_early": "0.70-0.78 (ordinal)",
+      "structure_to_verbatim_share": 0,
+      "seven_readings_10th_c": 0.92,
+      "seven_readings_7th_c_share": 0,
+      "two_sided_branding": 0.90
+    },
+    "primary_labels": ["命题未成形（谓词歧义版）", "制度自证事件", "效应物证非事件证书", "伪弱否定写死零", "基线解释优先", "结构⊥措辞零份额", "时代倒错", "双端品牌同拆", "价值另账三禁令"]
+  },
+  "methodology": {
+    "residual_count": 17,
+    "cluster": "案例45簇（宗教起源叙事双轨审计）",
+    "decision": "判据簇内子判据扩展（判据十三），非新轴、不新建case、与盖伦案配对",
+    "case_value": 24,
+    "reference": "references/religious-origin-narrative-dual-track-audit.md 判据十三",
+    "skill_thin": {"red_flag": 1, "labels": 3, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/quran-compilation-uthmanic-codex.md",
+    "topics_count": "80→81",
+    "readme_count": "88→89",
+    "inquiry_log": "+1"
+  },
+  "git": {"status": "pending", "commit": null, "branch": "main", "remote": "origin"}
+}
