@@ -1,0 +1,55 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 83,
+  "date": "2026-12-03",
+  "topic": "琐罗亚斯德是否真实存在？其生平年代争议如何解决？",
+  "slug": "zoroaster-existence-dating",
+  "domain": "宗教人物与年代",
+  "topics_line": 89,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1", "M2", "M3", "M4"],
+  "load_bearing_corrections": ["M1", "M2", "M3", "M4"],
+  "judge": {
+    "frame_confidence": 0.86,
+    "layers": {
+      "narrative_figure": 0.98,
+      "named_historical_individual": "0.62-0.70 (ordinal, weaker-than-passport)",
+      "community_transmission_to_individual_share": 0,
+      "M1_era_political_anchor_share": 0,
+      "M2_mythical_number_anchor_share": 0,
+      "M3_historical_identification_anchor_share": 0,
+      "M4_linguistic_stratum_relative": "0.70-0.78 (conditional, B-grade composite)",
+      "M4_linguistic_stratum_to_absolute_dates_share": 0,
+      "M5_social_ecology": "compatible-pending-check",
+      "M6_archaeological_culture": "compatible-pending-check",
+      "both_schools_absolute_dates": "jointly undecidable",
+      "meta_cause_anchor_layer_mismatch": 0.85,
+      "reception_branding": 0.92
+    },
+    "primary_labels": ["双对象分层混合对象", "弱于护照", "六锚层可判性分裁", "两派绝对生卒同归不可判", "锚层错位（元层）", "人物年代谓词原子化", "品牌化"]
+  },
+  "methodology": {
+    "residual_count": 19,
+    "cluster": "案例45簇（宗教起源叙事双轨审计）／dating-pincer 家族",
+    "decision": "判据簇内子判据扩展（dating-pincer §六＋案例45簇判据十五交叉引用），非新轴、不新建case、复用案例45、与盖伦案配对",
+    "case_value": 24,
+    "reference": "references/dating-pincer-and-citation-polarity.md §六；references/religious-origin-narrative-dual-track-audit.md 判据十五",
+    "skill_thin": {"red_flag": 1, "label": 1, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/zoroaster-existence-dating.md",
+    "topics_count": "82→83",
+    "readme_count": "90→91",
+    "inquiry_log": "+1"
+  },
+  "git": {
+    "status": "pending",
+    "commits": [],
+    "branch": "main",
+    "remote": "origin",
+    "push_transport": "HTTP/1.1"
+  }
+}
