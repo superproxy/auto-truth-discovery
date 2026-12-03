@@ -1,0 +1,56 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 84,
+  "date": "2026-12-03",
+  "topic": "《阿维斯塔》的现存文本与原始经典之间的差距有多大？",
+  "slug": "avesta-text-vs-original-gap",
+  "domain": "宗教经典文本",
+  "topics_line": 90,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1", "M2", "M3", "M4", "M5"],
+  "load_bearing_corrections": ["M1", "M2", "M3"],
+  "precision_corrections": ["M4", "M5"],
+  "judge": {
+    "frame_confidence": 0.87,
+    "numerical_question_confidence": 0,
+    "layers": {
+      "gap_predicate_share_fiction": "命题非法(数值问法0)",
+      "urtext_a_oral_prototype": "信仰对象/事实⊥意义",
+      "urtext_b_lost_written_base": "证据不可得型永久待证",
+      "urtext_c_reconstructed": "假设实体零份额+比对基准否定式",
+      "urtext_d_nask_corpus": "制度自证叙事产物/接受史",
+      "material_layer": "0.80 (B)",
+      "sasanian_redaction": "0.88 (A/B)",
+      "oral_fidelity_word_for_word": 0,
+      "catalog_denkard_to_this_question": 0,
+      "loss_direction": 0,
+      "early_layer_negative_exclusion": 0.85,
+      "dual_end_branding": 0.90
+    },
+    "primary_labels": ["双重命题未成形(份额假任务+假设实体本体)", "四本体分型", "层间分账(不可加总)", "否定式收口(作用域钉死)", "双端品牌化", "品牌化"]
+  },
+  "methodology": {
+    "residual_count": 20,
+    "cluster": "反伪精确主线(份额假任务第五变体)＋案例45簇文本批判家族",
+    "decision": "判据簇内子判据扩展，非新轴、不新建case(复用案例45与反伪精确主线)、与盖伦案配对、措辞不标教科书级",
+    "real_residuals": ["R1 文本残缺场景份额假任务变体(对象从人的贡献份额换为失传文本保存完整度、比对基准不存在)", "R2 ur-text比对基准资格否定＋证据不可得型⊥谓词不适用型两种假任务分型"],
+    "case_value": 24,
+    "reference": "references/text-gap-urtext-audit.md (新建)",
+    "skill_thin": {"red_flag": 1, "label": 0, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/avesta-text-vs-original-gap.md",
+    "topics_count": "83→84",
+    "readme_count": "91→92",
+    "inquiry_log": "+1"
+  },
+  "git": {
+    "status": "pending",
+    "branch": "main",
+    "remote": "origin",
+    "push_transport": "HTTP/1.1"
+  }
+}
