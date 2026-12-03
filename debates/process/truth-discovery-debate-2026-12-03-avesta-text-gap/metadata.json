@@ -48,9 +48,13 @@
     "inquiry_log": "+1"
   },
   "git": {
-    "status": "pending",
+    "status": "committed-and-pushed",
     "branch": "main",
     "remote": "origin",
-    "push_transport": "HTTP/1.1"
+    "commit": "c3c0093",
+    "commit_message": "debate: 《阿维斯塔》的现存文本与原始经典之间的差距有多大？",
+    "files_changed": 27,
+    "push_transport": "HTTP/1.1",
+    "push_result": "7e626a7..c3c0093 main -> main"
   }
 }
