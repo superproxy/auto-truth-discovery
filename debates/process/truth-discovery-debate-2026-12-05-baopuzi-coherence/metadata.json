@@ -1,0 +1,42 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "《抱朴子》葛洪的内丹与外丹理论是否自洽？",
+  "topic_line": 95,
+  "date": "2026-12-05",
+  "rounds": 2,
+  "exit_reason": "challenger_loop: 无新问题，可结案",
+  "engine": "RULES.md + debate-workflow.yaml 内嵌语义（上游 init-role-agents SKILL.md 缺失，历史各轮同此）",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "conclusion": {
+    "file": "debates/conclusions/baopuzi-neidan-waidan-coherence.md",
+    "framework_confidence": 0.87,
+    "core_judgment": "题面命题未成形：葛洪的内丹理论是隋唐范畴回投东晋文本的概念回灌对象、对葛洪本人零正份额，被问的内外丹自洽性是关系重构制造的人造张力；自洽压结构一致/论证可靠/经验有效/工夫论自足四义互斥不可聚合；可正份额窄命题为自述体系结构层a1自洽(A级)、核心类比论证a2不成立且与经验层b证据共享(金丹毒性已证伪S级)、工夫论层自足但不可外验；双端品牌(内丹祖谱vs纯外丹家)同拆价值另账",
+    "tags": ["命题未成形（对象捆绑假任务版）", "概念回灌（三阀·范畴时代倒错）", "零正份额", "关系重构（协作→对举）", "四义分裁", "a₂与b证据共享", "已证伪（经验层）", "双端品牌化", "价值另账三禁令", "范畴错置"]
+  },
+  "methodology": {
+    "residual_count": 25,
+    "merged_into_reference": "references/doctrinal-internal-coherence-audit.md（新建）",
+    "new_reference": true,
+    "new_case": false,
+    "new_axis_bucket": false,
+    "paired_with": "盖伦案（真增量不吞、轴不膨胀）",
+    "reasoner_corrections": 4,
+    "case_value": "24/25",
+    "residuals": {
+      "R1": "术语/范畴时代倒错的对象建构（后世范畴回投前代文本制造不存在的比较对象·真残余·新建reference）",
+      "R2": "自洽谓词四义分裁（结构一致⊥论证可靠⊥经验有效⊥工夫论自足）＋a₂/b证据共享（真残余·新建reference）",
+      "R3": "协作→对举的关系重构＋双端祖谱品牌（真残余·新建reference）"
+    },
+    "absorptivity_test": "抽掉测试逐轴：概念回灌三阀（残）/归因时点错配（残）/对象捆绑假任务（部分吸收）/价值重锚三禁令与零正份额（完全吸收复用）→ 三处真残余不可吸收，新建reference不新设轴桶"
+  },
+  "closure": {
+    "topics": "88→89",
+    "conclusions_readme": "96→97",
+    "inquiry_log": "+1"
+  },
+  "git": {
+    "status": "pending",
+    "note": "L9 待执行"
+  }
+}
