@@ -1,0 +1,36 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "道教神祇谱系是历史累积还是系统建构？",
+  "topic_line": 96,
+  "date": "2026-12-05",
+  "rounds": 2,
+  "exit_reason": "challenger_loop: 无新问题，可结案",
+  "engine": "RULES.md + debate-workflow.yaml 内嵌语义（上游 init-role-agents SKILL.md 缺失，历史各轮同此）",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "conclusion": {
+    "file": "debates/conclusions/daoist-pantheon-accumulation-vs-construction.md",
+    "framework_confidence": 0.87,
+    "core_judgment": "题面命题未成形：历史累积(成员来源时间分布)⊥系统建构(位阶结构编排行为)是两正交对象谓词被压成二选一，两端单端断言零正份额；成员来源轴=历代累积(A/B高度可能)、位阶结构轴=制度化编订事件(事件A/主体B高度可能,整体B级不外推局部A级证据);核心裁定=零份额闸双向边界(编订/封号对内容真值零份额但对谱系结构事实A级正份额);三清双源权重不对称(外源效释氏三身A⁻高度可能/内源玄元始三气B相容待核,'纯本土自生'零份额);门阀投影相容待核动机不定罪;双端品牌(活传统vs骗局)同拆价值另账;本场问集合体谱系生成机制与第85场单体神格化正交不重开",
+    "tags": ["命题未成形（对象捆绑假任务版）", "正交双问压单谓词", "零正份额（单端断言）", "成员来源⊥位阶结构正交双轴", "局部A级不外推整体", "制度自证事件", "零份额闸双向边界", "双源权重不对称", "动机不定罪", "相容待核", "双端品牌化", "价值另账三禁令", "集合体对象≠单体神格化"]
+  },
+  "methodology": {
+    "residual_count": 26,
+    "new_reference": "references/zero-scope-gate-dual-boundary-audit.md（新建判据簇·8节）",
+    "new_case": false,
+    "new_axis_bucket": false,
+    "paired_with": "盖伦案（真增量不吞、轴不膨胀、措辞不标教科书级）",
+    "reasoner_corrections": 4,
+    "case_value": "24/25",
+    "absorptivity_test": "抽掉测试逐轴：deification单体神格化（正交不重开）/品牌化（完全吸收）/对象捆绑假任务（部分吸收）/第85场三向零份额闸（真残余——只闸不给无开一侧）/religious-origin§十一制度自证（部分吸收）→ 真残余＝零份额闸双向边界＋正交双轴切分，新建reference不新设轴桶",
+    "core_increment": "零份额闸双向边界：同一制度自证事件按谓词分轴双向赋权——对内容真值零正份额、对谱系结构事实A级正份额（相对第85场三向零闸纯减法的真增量）"
+  },
+  "closure": {
+    "topics": "89→90",
+    "conclusions_readme": "97→98",
+    "inquiry_log": "+1"
+  },
+  "git": {
+    "status": "pending"
+  }
+}
