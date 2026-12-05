@@ -32,10 +32,10 @@
     "inquiry_log": "+1"
   },
   "git": {
-    "status": "pending",
-    "commit": null,
+    "status": "committed-and-pushed",
+    "commit": "5d01aef",
     "branch": "main",
     "remote": "origin",
-    "note": "占位符；提交后回填 commit 号与状态"
+    "note": "26 files 主提交；HTTP/1.1 参数规避 HTTP/2 超时"
   }
 }
