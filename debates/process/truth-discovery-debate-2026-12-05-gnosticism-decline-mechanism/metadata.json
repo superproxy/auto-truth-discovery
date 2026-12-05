@@ -1,0 +1,46 @@
+{
+  "topic": "诺斯替主义是被正统基督教压制还是自然消亡？",
+  "topic_line": 99,
+  "date": "2026-12-05",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "单进程内联化身（上游 init-role-agents 已更名 init-roles，依 paths.yaml 备注内联执行不阻塞）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/gnosticism-decline-mechanism.md",
+  "framework_confidence": 0.86,
+  "methodology_increment": {
+    "residual_number": 29,
+    "type": "判据簇·案例48簇扩展·非新轴不新建case",
+    "name": "因果机制谓词对称性审计（causal-predicate-symmetry-audit）＋自然化修辞剥离（naturalization-rhetoric-stripping）＋吸收转化第三范畴",
+    "reference": "references/gospel-genre-identity-claim-audit.md §十三",
+    "paired_with": "盖伦案（防过度保守吞真实增量）"
+  },
+  "closed_loop": {
+    "topics_check": "第99行标✅，头部计数 92→93",
+    "readme": "100场→101场，结案表格追加本场行",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "git": {
+    "status": "pending",
+    "main_commit": null,
+    "pushed": false
+  }
+}
