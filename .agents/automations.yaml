@@ -15,7 +15,7 @@ automations:
       执行一轮求真辨伪辩论工作流（见本文件 execution_prompt）。
 
     execution_prompt: |
-      在仓库根目录，按 .agents/RULES.md 与 .agents/debate-workflow.yaml 执行一整轮辩论（init-role-agents 解析步骤；不熟再 Read paths.yaml）。
+      在仓库根目录，按 .agents/RULES.md 与 .agents/debate-workflow.yaml 执行一整轮辩论（init-roles 解析步骤；不熟再 Read paths.yaml）。
       辩题：debates/topics.md 第一个行尾无 ✅；全无 ✅ 则结束。
       落盘、标 ✅、问询记录与 git（L9 roles/git.md）按工作流末步。
 

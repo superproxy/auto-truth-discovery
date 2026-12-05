@@ -35,8 +35,8 @@ docs/inquiry-log.md                # 问询分类记录
 
 ## 初始化来源
 
-本工程由 https://github.com/superproxy/skills 初始化（工作流 **`init-role-agents`**，调度 **`init-loop-agents`**），
-其 `patterns/loop-enginerring/` 为辩论工作流原型。项目初始化见根目录 [`AGENTS.md`](AGENTS.md)。
+本工程由 https://github.com/superproxy/skills 初始化（工作流 **`init-roles`**，调度 **`init-loop`**），
+其 `案例/roles/` 为辩论工作流案例（原 `patterns/loop-enginerring/`，上游 2026-12 重构更名）。项目初始化见根目录 [`AGENTS.md`](AGENTS.md)。
 
 ## 定时触发与 agent 执行
 

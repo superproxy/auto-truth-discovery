@@ -42,17 +42,17 @@ tests/                             # 场景与验收
 | 项 | 值 |
 |---|---|
 | 仓库 | https://github.com/superproxy/skills |
-| Pattern | `patterns/loop-enginerring/`（求真辨伪原型） |
-| 工作流引擎 skill | **`init-role-agents/SKILL.md`** |
-| 调度说明 skill | `init-loop-agents/SKILL.md`（通用 `/loop`，非 workflow 正文） |
+| Pattern | `案例/roles/`（求真辨伪辩论案例；原 `patterns/loop-enginerring/` 已被上游 2026-12 重构替换，commit `12ed924`） |
+| 工作流引擎 skill | **`init-roles/SKILL.md`**（原 `init-role-agents` 更名） |
+| 调度说明 skill | `init-loop/SKILL.md`（通用 `/loop`，非 workflow 正文；原 `init-loop-agents` 更名） |
 
 ### 上游 vs 本仓库
 
 | 层级 | 上游（superproxy-skills） | 本仓库（git） |
 |---|---|---|
-| 工作流引擎说明 | init-role-agents | 只读引用，无副本 |
+| 工作流引擎说明 | init-roles | 只读引用，无副本 |
 | 定时自动化实例 | — | `.agents/automations.yaml` |
-| Loop 能力 | init-loop-agents、Cursor `loop` skill、**本仓库** `.agents/cursor-loop.sh`（Cursor 专用） | 见「自动化」；与 WorkBuddy 互斥 |
+| Loop 能力 | init-loop、Cursor `loop` skill、**本仓库** `.agents/cursor-loop.sh`（Cursor 专用） | 见「自动化」；与 WorkBuddy 互斥 |
 | 工作流实例 | pattern yaml | `.agents/debate-workflow.yaml` |
 | 角色 | pattern roles | `.agents/roles/*.md` |
 | 执行规则 | pattern RULES | `.agents/RULES.md` |
@@ -63,16 +63,16 @@ tests/                             # 场景与验收
 
 1. Clone 本仓库。
 2. Clone 或已有上游目录（默认 `~/Desktop/superproxy-skills`）；可选 `export SUPERPROXY_SKILLS=/path/to/superproxy-skills`。
-3. **Read** `$SUPERPROXY_SKILLS/init-role-agents/SKILL.md`（跑辩论必须）。
+3. **Read** `$SUPERPROXY_SKILLS/init-roles/SKILL.md`（跑辩论必须）。
 4. 读本仓库：`.agents/RULES.md`、`debate-workflow.yaml`、`automations.yaml`；路径表见 `.agents/skills/paths.yaml`。
 
 勿在本仓库建 vendor / fetch 副本。上游协议变更在 superproxy 维护；本仓库只维护**实例**（yaml、roles、RULES）兼容性。
 
 ### Skill 命名分工
 
-- **init-role-agents** — 解析 yaml、化身 roles、Subagent 同层并行、步骤 `loop:`。
-- **init-loop-agents** — 调度语义（Read 引用）；本项目 tick 落地在 **`.agents/automations.yaml`**。
-- **Cursor `loop` skill** — IDE 内 `/loop` 机制（非本仓库文件）；配置定时时 Read 该 skill + init-loop-agents，再读本仓库 `automations.yaml`。
+- **init-roles** — 解析 yaml、化身 roles、Subagent 同层并行、步骤 `loop:`（原 init-role-agents）。
+- **init-loop** — 调度语义（Read 引用）；本项目 tick 落地在 **`.agents/automations.yaml`**（原 init-loop-agents）。
+- **Cursor `loop` skill** — IDE 内 `/loop` 机制（非本仓库文件）；配置定时时 Read 该 skill + init-loop，再读本仓库 `automations.yaml`。
 
 ## 工作流全景
 
@@ -123,7 +123,7 @@ tests/                             # 场景与验收
 用户说出「自动化执行」（或同义：跑一轮辩论 / 执行辩论工作流）时，agent **立即**按下列步骤执行，勿再问是否确认：
 
 1. Read `.agents/automations.yaml` → 取 `execution_prompt`
-2. 按 `execution_prompt`：读 `.agents/RULES.md` 与 `.agents/debate-workflow.yaml`，用 init-role-agents 跑一整轮
+2. 按 `execution_prompt`：读 `.agents/RULES.md` 与 `.agents/debate-workflow.yaml`，用 init-roles 跑一整轮
 3. 辩题 = `debates/topics.md` 第一个行尾无 ✅；若全无 ✅ 则报告结束并停止
 4. 落盘、标 ✅、问询记录、L9 git（`roles/git.md`）按工作流末步完成
 
@@ -228,4 +228,4 @@ tests/                             # 场景与验收
 3. `.agents/RULES.md` = 多角色辩论执行规则
 4. `.agents/automations.yaml` = Cursor/WorkBuddy 唤醒与 execution_prompt
 5. 本文件「项目初始化」= 上游对齐与新环境说明
-6. 外部 **init-role-agents**（`paths.yaml`）= 工作流引擎；**init-loop-agents** / Cursor **loop** = 调度能力（引用，非本仓库）
+6. 外部 **init-roles**（`paths.yaml`）= 工作流引擎；**init-loop** / Cursor **loop** = 调度能力（引用，非本仓库）
