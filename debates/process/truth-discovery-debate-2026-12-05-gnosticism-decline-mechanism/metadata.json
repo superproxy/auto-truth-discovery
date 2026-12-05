@@ -39,8 +39,8 @@
     "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"]
   },
   "git": {
-    "status": "pending",
-    "main_commit": null,
-    "pushed": false
+    "status": "committed_and_pushed",
+    "main_commit": "23d3e48",
+    "pushed": true
   }
 }
