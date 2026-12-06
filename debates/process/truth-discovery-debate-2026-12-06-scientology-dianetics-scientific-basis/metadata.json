@@ -1,0 +1,48 @@
+{
+  "topic": "山达基教义（戴尼提）是否具有科学依据？",
+  "topic_line": 101,
+  "date": "2026-12-06",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "单进程内联化身（上游 init-roles/SKILL.md 存在，依 RULES.md＋debate-workflow.yaml 内嵌语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/scientology-dianetics-scientific-basis.md",
+  "net_answer": "不具科学地位（0.90）＋有限科学成分对特异宣称零正份额；命题未成形为中间诊断非最终答案",
+  "framework_confidence": 0.87,
+  "methodology_increment": {
+    "residual_number": 31,
+    "type": "真增量·新建reference·非新轴不新建case",
+    "name": "科学地位宣称审计（R1六层分裁＋净答案／R2术语挪用贬值镀金／R3反向共识闸＋可失败判据对称化＋范式沉默降级）",
+    "reference": "references/scientific-status-claim-audit.md",
+    "paired_with": "盖伦案（防过度保守吞真实增量／防轴通货膨胀）",
+    "case_value": "24/25"
+  },
+  "closed_loop": {
+    "topics_check": "第101行标✅，头部计数 94→95",
+    "readme": "102场→103场，结案表格追加本场行",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "skill_md": "薄红旗1＋参考行1＋反模式1"
+  },
+  "git": {
+    "status": "pending",
+    "note": "L9 git 发布者执行后补录 hash 与 push 状态"
+  }
+}
