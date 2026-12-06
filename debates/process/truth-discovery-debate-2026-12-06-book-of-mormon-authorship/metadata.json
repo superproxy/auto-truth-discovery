@@ -1,0 +1,47 @@
+{
+  "topic": "《摩门经》是否为约瑟夫·斯密的原创，还是基于其他来源？",
+  "topic_line": 100,
+  "date": "2026-12-06",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "单进程内联化身（上游 init-roles/SKILL.md 实测存在，依 RULES.md＋debate-workflow.yaml 内嵌语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/book-of-mormon-authorship-origins.md",
+  "framework_confidence": 0.87,
+  "methodology_increment": {
+    "residual_number": 30,
+    "type": "真增量·新建reference·非新轴不新建case",
+    "name": "作者身份多注册层并存审计（三注册层并存R1＋护教旁证对称补全两处残余R2＋制度设计性不可得第三型R3）",
+    "reference": "references/authorship-multi-register-audit.md",
+    "paired_with": "盖伦案（防过度保守吞真实增量）",
+    "case_value": "24/25"
+  },
+  "closed_loop": {
+    "topics_check": "第100行标✅，头部计数 93→94",
+    "readme": "101场→102场，结案表格追加本场行",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "git": {
+    "status": "pending",
+    "main_commit": null,
+    "pushed": false
+  }
+}
