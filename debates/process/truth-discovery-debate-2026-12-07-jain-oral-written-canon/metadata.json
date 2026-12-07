@@ -45,7 +45,9 @@
     "skill_md": "薄红旗1＋参考行1＋反模式1"
   },
   "git": {
-    "status": "pending",
-    "note": "由 L9 git 角色执行后回填"
+    "status": "committed_and_pushed",
+    "main_commit": "1425716",
+    "pushed": true,
+    "note": "metadata git 段于主提交后补录，随补录提交推送；HTTP/1.1 参数规避超时；终态 local=remote=1425716（补录提交前的基线）"
   }
 }
