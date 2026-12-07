@@ -1,0 +1,51 @@
+{
+  "topic": "耆那教经典的口传与书写历史是否可靠？",
+  "topic_line": 104,
+  "date": "2026-12-07",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "L1-L6 单进程内联化身；L7 六路子智能体并行（init-roles/SKILL.md 存在，依 RULES.md＋debate-workflow.yaml 语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/jain-canon-oral-written-transmission.md",
+  "net_answer": "对象三分（白衣 corpus X₁／天衣 corpus X₂／源头 S＝假设实体零份额）＋可靠谓五档分裁（制度事件B／口传无内建检错码A否定观察·逐字对原初零份额／近古写本一致B同源＋幸存偏差折价·两派不等价／写定本对原初＝可判但上限极低的近证伪低限≠已证伪也禁完全无原初成分／所述史实零份额另账）；自承散佚闸按谓词双向赋权（原典完整可得零且否／方法性基准缺席正／其余保真零／全伪零，第90场换轴复用）；媒介转换三档禁回流（写本存在A／转录忠实B⁻／原初忠实近证伪低限）",
+  "framework_confidence": 0.87,
+  "reasoner_corrections": "首轮 Q1-Q3 处置＋次轮 M1-M6 共 6 项修正（M1③标签近证伪低限／M2 S钉死假设实体／M3散佚闸换轴复用诚实登记／M6抽掉测试判据簇非新轴，均动承重）",
+  "challenger_strongest": "R3合取式一基零则整体上限定（逼出③标签修正）；N1抽掉测试逼问（逼出换轴复用诚实登记与真残余收窄）；R1 S假设实体vs最小核二选一",
+  "methodology_increment": {
+    "residual_number": 34,
+    "type": "真增量·判据簇·非新轴不新建case·并入既有reference",
+    "name": "口传→书写媒介转换＋自承散佚叙事传承审计（真残余两子组件：emic 自承散佚叙事本体论独特＋媒介转换按谓词分轴三档verdict）",
+    "reference": "references/oral-fidelity-checksum-audit.md（新增§十）",
+    "paired_with": "盖伦案（防过度保守吞真实增量／防轴通货膨胀）",
+    "case_value": "24/25",
+    "abstraction_test": "完全吸收：第90场零份额闸双向边界／第96场O1O2O3禁回流／案例45簇制度自证·双端品牌·价值另账·书写中心主义；部分吸收留残余：第76场声明式口传／第88场三柱全抽／第84场etic失传四本体／第82场评人链"
+  },
+  "closed_loop": {
+    "topics_check": "第104行标✅，头部计数 97→98",
+    "readme": "105场→106场，结案表格追加本场行",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "skill_md": "薄红旗1＋参考行1＋反模式1"
+  },
+  "git": {
+    "status": "pending",
+    "note": "由 L9 git 角色执行后回填"
+  }
+}
