@@ -1,0 +1,51 @@
+{
+  "topic": "印度教的吠陀经典口传传统是否可靠？",
+  "topic_line": 102,
+  "date": "2026-12-07",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "L1-L6 单进程内联化身；L7 六路子智能体并行（init-roles/SKILL.md 存在，依 RULES.md＋debate-workflow.yaml 语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/vedic-oral-transmission-reliability.md",
+  "net_answer": "命题未成形（可靠谓词六档）：检错结构A／远古实施证据不可得型永久待证／近古一致B／原初忠实零份额／语义有限连续／史实零份额另账；结构强·近古可核·远古不可核·跨域零份额的混合对象",
+  "framework_confidence": 0.87,
+  "reasoner_corrections": "M1-M9（M5 撤回 D1→D3 跨域兑现、M8 比对基准 O1/O2/O3 分账禁回流，均动承重）",
+  "challenger_strongest": "N1 可检测性≠已实现保真；N2 比对基准未定则份额无锚；N3 多诵法同源冗余非独立见证",
+  "methodology_increment": {
+    "residual_number": 32,
+    "type": "真增量·新建reference·非新轴不新建case",
+    "name": "内建校验式口传保真审计（R1可检测性≠已实现保真／R2冗余编码≠独立见证双功能分裁／R3声明式vs内建校验式机制分型）",
+    "reference": "references/oral-fidelity-checksum-audit.md",
+    "paired_with": "盖伦案（防过度保守吞真实增量／防轴通货膨胀）",
+    "case_value": "24/25",
+    "abstraction_test": "完全吸收：第84场text-gap基准分型、第91场跨语忠实度、案例46学术范式、双端品牌/价值另账；部分吸收：第76场声明式口传、第82场isnad、第88场三柱全抽、案例45簇制度自证；真残余三处"
+  },
+  "closed_loop": {
+    "topics_check": "第102行标✅，头部计数 95→96",
+    "readme": "103场→104场，结案表格追加本场行",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "skill_md": "薄红旗1＋参考行1＋反模式1"
+  },
+  "git": {
+    "status": "pending",
+    "note": "metadata git 段于主提交后补录，随补录提交推送（历史惯例）"
+  }
+}
