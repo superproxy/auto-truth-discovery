@@ -41,11 +41,19 @@
     "topics_check": "第105行标✅，头部计数 98→99",
     "readme": "106场→107场，结案表格追加本场行，标签说明补4条",
     "inquiry_log": "+1 条需求记录",
-    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "role_sync": [
+      "collector",
+      "challenger",
+      "reasoner",
+      "judge",
+      "optimizer"
+    ],
     "skill_md": "薄参考行1＋反模式1"
   },
   "git": {
-    "status": "pending",
-    "note": "git 段于主提交后补录，随补录提交推送"
+    "status": "committed_and_pushed",
+    "main_commit": "444f810",
+    "pushed": true,
+    "note": "metadata git 段于主提交后补录，随补录提交推送；HTTP/1.1 参数规避超时；27 files 主提交"
   }
 }
