@@ -45,7 +45,9 @@
     "skill_md": "薄标签2＋参考映射行1＋反模式1"
   },
   "git": {
-    "status": "pending",
-    "note": "L9 git 发布者执行中，commit 号于发布后回填"
+    "status": "committed_and_pushed",
+    "main_commit": "f022cef",
+    "pushed": true,
+    "note": "metadata git 段于主提交 f022cef 后回填 commit 号，随补录提交推送；27 files 主提交；steps 1-14 齐全于 steps/ 子目录"
   }
 }
