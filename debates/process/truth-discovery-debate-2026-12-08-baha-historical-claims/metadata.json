@@ -46,8 +46,8 @@
   },
   "git": {
     "status": "committed_and_pushed",
-    "main_commit": "见 git log（本场主提交）",
+    "main_commit": "d965905",
     "pushed": true,
-    "note": "metadata git 段于主提交后回填 commit 号，随补录提交推送"
+    "note": "metadata git 段于主提交 d965905 后回填 commit 号，随补录提交推送；27 files 主提交；steps 1-14 齐全于 steps/ 子目录"
   }
 }
