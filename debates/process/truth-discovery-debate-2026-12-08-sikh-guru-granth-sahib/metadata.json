@@ -1,0 +1,51 @@
+{
+  "topic": "锡克教《古鲁·格兰特·萨希卜》的编纂过程是否可靠？",
+  "topic_line": 105,
+  "date": "2026-12-08",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "L1-L6 单进程内联化身；L7 六路子智能体并行（init-roles/SKILL.md 存在，依 RULES.md＋debate-workflow.yaml 语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/sikh-guru-granth-sahib-compilation-reliability.md",
+  "net_answer": "命题未成形（可靠未补宾语）＋五档分裁诊断后给净答案：编纂确有其事且gap小真实有效（事件骨架A/B）／今本与1604本逐字同一性不可靠（四版本系统＋持续修订至1606，版本层零份额互推）／Gurdas独抄已排除（多手参与B⁺、决策权不可判）／赞歌逐首归属零份额（Nanak共用署名套语）／1708封号对结构事实A级正份额而对保真归属零／真实性从未受疑为护教品牌化；核心裁定＝gap小与编纂现场复杂度负相关分账（gap小排除后代篡改却引入当代多元竞争）",
+  "framework_confidence": 0.87,
+  "reasoner_corrections": "首轮Q1-Q3处置＋次轮M1-M13共13项修正，其中7项动承重（M1 gap小收窄／M4封号零份额闸／M6粒度阶梯G0-G1-G2／M7可失败判据F1-F2／M10闸递归应用到1604本／M11负相关判据／M12净答案）",
+  "challenger_strongest": "N1 gap小打错靶/负相关（逼出M11升判据）；闸递归应用逼问（逼出M10）；抄手人数硬矛盾（逼出M3/M8不可判收口）",
+  "methodology_increment": {
+    "residual_number": 35,
+    "type": "真增量·判据簇·非新轴不新建case·新建reference·与盖伦案配对",
+    "name": "在世编纂的传承间隙射程审计（三处真残余：R1 gap射程粒度阶梯G0/G1/G2＋R2 gap小与编纂现场复杂度负相关分账＋R3 零份额闸递归应用到被权威背书的原本自身）",
+    "reference": "references/present-author-compilation-gap-audit.md（新建）",
+    "paired_with": "盖伦案（防过度保守吞真实增量／防轴通货膨胀）",
+    "case_value": "24/25",
+    "abstraction_test": "完全吸收：双端品牌／价值另账／动机不定罪／命题未成形纪律；部分吸收留残余：第94场署名来源宣称／第98场口传媒介转换／第81场定本三义／第90场零份额闸（R3为其递归换轴复用）；不吸收：第96场内建校验式口传（本案无检错码，分轴）"
+  },
+  "closed_loop": {
+    "topics_check": "第105行标✅，头部计数 98→99",
+    "readme": "106场→107场，结案表格追加本场行，标签说明补4条",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "skill_md": "薄参考行1＋反模式1"
+  },
+  "git": {
+    "status": "pending",
+    "note": "git 段于主提交后补录，随补录提交推送"
+  }
+}
