@@ -1,0 +1,53 @@
+{
+  "topic": "巴哈伊教的巴孛与巴哈欧拉的历史宣称是否可验证？",
+  "topic_line": 106,
+  "date": "2026-12-08",
+  "workflow": "debate-workflow.yaml",
+  "concurrency": 6,
+  "execution_mode": "L1-L6 单进程内联化身；L7 六路子智能体并行（init-roles/SKILL.md 存在，依 RULES.md＋debate-workflow.yaml 语义执行）",
+  "steps": {
+    "1-collector_search": "completed",
+    "2-challenger_round_1": "completed",
+    "3-reasoner_round_1": "completed",
+    "4-challenger_round": "completed",
+    "5-reasoner_round": "completed",
+    "6-challenger_loop": "completed",
+    "7-judge_summary": "completed",
+    "8-optimizer_skill_review": "completed",
+    "9-optimizer_sync_collector": "completed",
+    "10-optimizer_sync_challenger": "completed",
+    "11-optimizer_sync_reasoner": "completed",
+    "12-optimizer_sync_judge": "completed",
+    "13-optimizer_sync_optimizer_self": "completed",
+    "14-optimizer_finalize": "completed"
+  },
+  "debate_rounds": 2,
+  "exit_reason": "challenger: 无新问题，可结案",
+  "conclusion_file": "debates/conclusions/baha-historical-claims-verifiability.md",
+  "net_answer": "命题未成形（谓词歧义＋法庭错配）：宣称核心语义（超验指认）在历史法庭零正份额不可验证；周边四层（人物存在S/事件骨架B⁺/宣称行为B/社会后果A）可验证但不得回流核心背书。八层分账＋跨注册零传播；继承＝命题未成形（指定谓词三义：永久继承/保护性任命/首席副手）＋方法性不可得次生；双端品牌（真⇒神圣 vs 不可验⇒骗局）同拆共享真值决定价值前提＋价值另账三禁令＋社会成功≠真值",
+  "framework_confidence": 0.87,
+  "reasoner_corrections": "首轮Q1-Q5处置＋次轮M1-M6共6项修正，其中M1净答案核心不可验周边可验/M3继承改判命题未成形/M4双端品牌同拆/M5来源等级精确化/M6可失败判据动承重",
+  "challenger_strongest": "法庭错配假任务（逼出净答案）／taqiyya双向污染使来源独立性失效（逼出不可得三型）／双端品牌共享前提（逼出价值另账）",
+  "methodology_increment": {
+    "residual_number": 36,
+    "type": "判据簇·真增量一条（抽掉测试对象类型版）·非新轴不新建case不新建reference·并入既有reference·与盖伦案配对",
+    "name": "宣称对象可验证性审计（八层分账＋法庭错配＋跨注册零传播＋双向制度性污染＋不可得三型＋原则上封闭判据）",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md §十六（判据十六·并入既有reference）",
+    "paired_with": "盖伦案（防过度保守吞真实增量／防轴与对象通货膨胀）",
+    "case_value": "21/25",
+    "abstraction_test": "八层分账：换对象套旧工具（第28/30/33次＋第94场多注册层）判复用不入库；双向污染：旁证分账家族单向→双向延伸的薄残余；不可得三型＋原则上封闭判据：真残余但多为既有标签复用；真增量仅抽掉测试对象类型版一条（防对象通货膨胀≠轴通货膨胀）"
+  },
+  "closed_loop": {
+    "topics_check": "第106行标✅，头部计数 99→100",
+    "readme": "107场→108场，结案表格追加本场行，标签说明补入",
+    "inquiry_log": "+1 条需求记录",
+    "role_sync": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "skill_md": "薄标签3＋参考映射行1＋反模式1"
+  },
+  "git": {
+    "status": "committed_and_pushed",
+    "main_commit": "见 git log（本场主提交）",
+    "pushed": true,
+    "note": "metadata git 段于主提交后回填 commit 号，随补录提交推送"
+  }
+}
