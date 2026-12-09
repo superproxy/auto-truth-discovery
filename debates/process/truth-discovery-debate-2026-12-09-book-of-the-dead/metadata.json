@@ -1,0 +1,45 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "debate_index": 102,
+  "topic": "埃及《亡灵书》的版本演变与宗教功能如何理解？",
+  "topic_line": 108,
+  "date": "2026-12-09",
+  "domain": "宗教文本",
+  "status": "completed",
+  "framework_confidence": 0.87,
+  "net_answer": "题面＝对象未锁＋双复合谓词的命题未成形；《亡灵书》不是一部书而是无定本开放丧葬咒语池，版本是编辑构造、民主化是已死范式、功能是三层分裁，各层不可聚合",
+  "methodology_increment": {
+    "index": 38,
+    "name": "开放语料库的版本—功能分裁判据簇",
+    "type": "判据簇·非新轴·不新建case",
+    "reference": "references/open-corpus-version-function-audit.md",
+    "case_value": "24/25",
+    "pairing": "与盖伦案配对保管·措辞不标教科书级"
+  },
+  "debate": {
+    "rounds": 2,
+    "challenger_end": "无新问题，可结案",
+    "reasoner_corrections": ["M1 V1不偷换整体", "M2判据双向化", "M3去术语化", "M4 performative降级", "M5下行闸", "M6正面净答案封死拆分即免责"],
+    "challenger_strong_points": ["R6拆分即免责高阶形态", "R1 V1偷换问题", "R2判据单向化"]
+  },
+  "steps": {
+    "total": 14,
+    "completed": 14,
+    "topology": "L1(1-2并行)→L2(3)→L3-L5(4-6循环2轮)→L6(7)→L7(8-13六路并行)→L8(14)",
+    "files": [
+      "1-collector_search.md", "2-challenger_round_1.md", "3-reasoner_round_1.md",
+      "4-challenger_round.md", "5-reasoner_round.md", "6-challenger_loop.md",
+      "7-judge_summary.md", "8-optimizer_skill_review.md", "9-optimizer_sync_collector.md",
+      "10-optimizer_sync_challenger.md", "11-optimizer_sync_reasoner.md",
+      "12-optimizer_sync_judge.md", "13-optimizer_sync_optimizer_self.md", "14-optimizer_finalize.md"
+    ]
+  },
+  "closure": {
+    "conclusion_file": "debates/conclusions/book-of-the-dead-version-function.md",
+    "summary_file": "summary.md",
+    "topics_count": "101→102",
+    "readme_count": "109→110",
+    "inquiry_log_appended": true,
+    "skill_updated": ["SKILL.md", "references/open-corpus-version-function-audit.md", "roles/collector.md", "roles/challenger.md", "roles/reasoner.md", "roles/judge.md", "roles/optimizer.md"]
+  }
+}
