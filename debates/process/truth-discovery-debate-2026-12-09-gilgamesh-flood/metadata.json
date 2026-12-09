@@ -25,7 +25,11 @@
     "index": 39,
     "name": "跨文明叙事谱系链的节点定位与骨架—意义双单位正交判据簇",
     "type": "判据簇 (非新轴、不新建case)",
-    "residuals": ["T1 链节点拓扑⊥端点方向", "T2 残片沉默双型定级", "T3 文本间骨架⊥文本内意义双单位正交"],
+    "residuals": [
+      "T1 链节点拓扑⊥端点方向",
+      "T2 残片沉默双型定级",
+      "T3 文本间骨架⊥文本内意义双单位正交"
+    ],
     "reference": "references/cross-cultural-genealogy-node-audit.md",
     "case_value": "24/25",
     "pairing": "案例49端点方向 + 盖伦案(防吞真实增量)"
@@ -41,5 +45,12 @@
     "readme": "已结案 110→111, 未结案 1→0",
     "inquiry_log": "+1条"
   },
-  "git_publish": "pending"
+  "git_publish": {
+    "main_commit": "86e50ab",
+    "metadata_patch_commit": "pending",
+    "pushed": true,
+    "remote": "origin/main",
+    "range": "54102d9..86e50ab",
+    "final_head": "86e50ab"
+  }
 }
