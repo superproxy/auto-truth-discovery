@@ -51,6 +51,10 @@
     "inquiry_log": "+1条"
   },
   "git_publish": {
-    "status": "pending"
+    "main_commit": "a0e9683",
+    "pushed": true,
+    "remote": "origin/main",
+    "range": "bcbc7d4..a0e9683",
+    "final_head": "a0e9683"
   }
 }
