@@ -1,0 +1,53 @@
+{
+  "workflow": "truth-discovery-debate",
+  "session": "2026-12-10-kabbalah-origin-reliability",
+  "topic": "犹太教卡巴拉的神秘主义传统起源是否可靠？",
+  "topic_index": 107,
+  "domain": "宗教/秘传传统起源自我神话化审计",
+  "date": "2026-12-10",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "topology": [
+    "L1: collector_search + challenger_round_1 (parallel, inline)",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop (2 rounds total, exit: 无新问题)",
+    "L6: judge_summary",
+    "L7: 6x optimizer sync (parallel subagents)",
+    "L8: optimizer_finalize",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "framework_confidence": 0.87,
+  "core_verdict": "命题未成形（复合谓词'起源'压成二元）: 诊断后给净答案禁拆分免责; 卡巴拉是有真实中世纪文本史的神秘主义传统, 可考起源在12-13世纪文本/学派链(普罗旺斯-卡斯蒂利亚-萨费德); '2世纪 Shimon bar Yochai 一人秘传未断'是合法化神话对历史真相零正份额近证伪; 思想源头可上溯Merkabah/Hekhalot但精确年代方法性不可得不得充能; 整体=层累历史传统被后世神话化其起点, 既非纯事实亦非纯骗局。六层: L0术语A/L1文本写定B⁺强解释假说(学界共识不回流对象真相)/L2思想源头相容待核零份额(零≠不存在)/L3自我宣称过度宣称近证伪(托名=合法化型对作者真相零份额)/L4学术建构跨范式硬核A⊥范式内模型B(禁当事实用)/L5包装品牌化D双端同拆。",
+  "methodology_increment": {
+    "index": 43,
+    "name": "不可得谱系第四型（传承性/内传型）＋秘传传统起源自我神话化审计",
+    "full_name": "不可得谱系第四型传承性内传型判据轴与非对称纪律判据簇",
+    "type": "判据簇 (非新轴、不新建case、不新建reference、薄并入既有)",
+    "case_value": "22/25",
+    "core_residual": "真残余一条防残差通胀: 不可得谱系新增判据轴'有无被移走正向线索'(有→第94场制度设计性第三型/无+自然散佚→方法性/无+按设计内传→第四型/谓词未成形→第100场原则不可判) + 非对称纪律(只许消极辩护:无公开证据不构成反驳 / 禁积极主张:秘传即真, 封'无证据↔秘传为真'红利双收) + 撤回条件(发现秘传文本曾被系统销毁档案则改判第三型)。配套换轴复用不重复计增量: 净答案bankruptcy-proof=第95/97/99场, 托名三分legitimation变体+对称双向falsifier=案例48簇+第105场非空falsifier, 学界共识不回流A→B⁺=第91/103场, 双端品牌+价值另账+动机不定罪=既有家族。",
+    "numbering_fix": "裁判报告口语'第三型'落盘统一为第四型——与第94场'制度设计性不可得第三型'、第100场'不可得三型'冲突, 三路子智能体(Judge/Reasoner/Optimizer)独立指出; L8主责裁定统一编号并注明承接关系。",
+    "reference": "薄并入 references/oral-fidelity-checksum-audit.md §判据五（制度性不写型别待定）",
+    "pairing": "第94场制度设计性不可得(第三型·有过被移走) + 第100场不可得三型 + 第96场口传保真(主动不产生零承重) + 盖伦案(防吞真实增量)",
+    "adjudication": "L8主责统一六路口径: 采纳薄增量入库(沉淀审查判'完全吸收不入库'过保守, 防过度保守吞真实增量); 真残余只登记一条; 编号统一第四型; 案例价值取沉淀审查22/25; 5角色薄同步"
+  },
+  "reasoner_corrections": 7,
+  "bearing_corrections": ["M1 承认真问题新增不可得分型", "M2 托名从伪造收敛为合法化", "M3 (c)层不给伪精确数字", "M4 (c)思想源头层合理偏强→零份额(自我拆除)", "M5 托名对称双向falsifier", "M6 范畴错置一致化", "M7 写定层A→B⁺学界共识不回流"],
+  "strongest_challenges": ["R1 净答案缺席(逼出对象层结论)", "R2 (c)层两头占(逼自我拆除偏强主张)", "R3 托名判据循环(逼出对称falsifier)"],
+  "deliverables": {
+    "conclusion": "debates/conclusions/kabbalah-origin-reliability.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-10-kabbalah-origin-reliability/",
+    "reference": "薄并入 references/oral-fidelity-checksum-audit.md §判据五"
+  },
+  "closure": {
+    "topics_mark": "第113行✅, 头部计数 106→107",
+    "readme": "已结案 114→115, 结案表追加本场行",
+    "inquiry_log": "+1条"
+  },
+  "git_publish": {
+    "status": "pending_L9"
+  }
+}
