@@ -1,0 +1,53 @@
+{
+  "workflow": "truth-discovery-debate",
+  "session": "2026-12-10-manichaeism-rise-fall",
+  "topic": "摩尼教作为世界宗教的兴衰原因是什么？",
+  "topic_index": 105,
+  "domain": "宗教/跨区域思潮兴衰因果",
+  "date": "2026-12-10",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "topology": [
+    "L1: collector_search + challenger_round_1 (parallel)",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop (2 rounds total, exit: 无新问题)",
+    "L6: judge_summary",
+    "L7: 6x optimizer sync (parallel subagents)",
+    "L8: optimizer_finalize",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "framework_confidence": 0.86,
+  "core_verdict": "命题未成形（兴⊕衰两组非对称机制×跨区域异时×身份范畴）: 无统一兴衰曲线, 谱系同一S/A成立⊥曲线同步不成立; 兴因=充分性贡献, 衰因=必要性反转, 兴≠衰之反面; 身份范畴射程分账(普世宣称进兴因链⊕世界宗教分类元层零份额), 消亡前提对象分离(组织形态式微A/B⊥元素存续B/C另账, 直系传承至清洁派零份额), 双端品牌同拆",
+  "methodology_increment": {
+    "index": 41,
+    "name": "跨区域兴衰非对称因果⊕身份范畴射程分账判据簇",
+    "full_name": "跨区域思潮兴衰非对称因果⊕身份范畴射程分账审计判据簇",
+    "type": "判据簇 (非新轴、不新建case)",
+    "case_value": "23/25",
+    "core_residual": "R1 兴衰因果非对称性 (充分性贡献⊥必要性反转、兴≠衰之反面、主语本体从伞状范畴翻转为真实实体致因果工具重构) + R2 身份范畴射程分账 (同一标签内二层异射程、一层实质入链、一刀切元层=高阶分拆免责反模式)",
+    "coupling": "R1+R2耦合(身份范畴本身即兴因组件), 合并登记一次残差防通胀",
+    "reference": "references/rise-fall-asymmetric-causality-audit.md",
+    "pairing": "第93场 causal-predicate-symmetry(主语本体相反配对) + 第104场 + 案例49/50 + 盖伦案(防吞真实增量)",
+    "adjudication": "主责统一六路口径: 2真新红旗非3(空头falsifier降配套反模式), 新建reference独立裁决成立(第93场主语相反且文件已30KB/零份额闸只能吸收R2的份额面破坏耦合/符合第39·40次先例)"
+  },
+  "reasoner_corrections": 6,
+  "bearing_corrections": ["M1 兴衰非对称", "M3 范畴射程分账", "M6 非空falsifier"],
+  "strongest_challenges": ["兴衰四对四镜像对称偷懒", "一刀切元层=高阶分拆免责", "空头falsifier不可触发"],
+  "deliverables": {
+    "conclusion": "debates/conclusions/manichaeism-rise-fall-causes.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-10-manichaeism-rise-fall/",
+    "reference": ".agents/skills/truth-discovery/references/rise-fall-asymmetric-causality-audit.md"
+  },
+  "closure": {
+    "topics_mark": "第111行✅, 头部计数 104→105",
+    "readme": "已结案 112→113, 结案表追加本场行+9条标签说明",
+    "inquiry_log": "+1条"
+  },
+  "git_publish": {
+    "status": "pending"
+  }
+}
