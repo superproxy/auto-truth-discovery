@@ -1,0 +1,55 @@
+{
+  "workflow": "truth-discovery-debate",
+  "session": "2026-12-10-nestorian-tang-propagation",
+  "topic": "景教（聂斯托利派）在中国唐代的传播是否被后世夸大？",
+  "topic_index": 106,
+  "domain": "宗教/评价放大轴（传播规模对象版）",
+  "date": "2026-12-10",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "topology": [
+    "L1: collector_search + challenger_round_1 (parallel)",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop (2 rounds total, exit: 无新问题)",
+    "L6: judge_summary",
+    "L7: 6x optimizer sync (parallel subagents)",
+    "L8: optimizer_finalize",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "framework_confidence": 0.87,
+  "core_verdict": "命题未成形（幅度评价谓词＋传播未分词＋加冕时点未分三重叠）: 诊断后给净答案禁拆分免责; 净答案双层分账——接受史命题(相对1625年后护教/大众荣耀叙事)=是,实际规模被显著放大; 史实命题(相对现代学术共识)=否,学界本就持点状小规模+教阶完备; 题干'后世'一词措辞内部锁基准为接受端; 唐代史实层:入华A/B+官方认可A/B+立碑当地教阶S/A+点状分布B为真, 盛况规模'寺满百城'近证伪(A⁻,会昌八个月毁灭反证), 信徒数不可得; 加冕三段T1当事人自加冕781/T2后世接受端1625起/T3反向污名,对规模真值零份额但信息价值A/E/E分层; 声誉史持有者拆分(a教团自我认知A可用/b后世连续传统不存在→二次加冕); 双端品牌同拆强度不对称",
+  "methodology_increment": {
+    "index": 42,
+    "name": "评价放大轴传播规模对象版＋加冕三段零份额信息价值分层（并入既有）",
+    "full_name": "评价放大轴传播规模对象版加冕三段零份额信息价值分层与声誉史持有者拆分判据簇",
+    "type": "判据簇 (非新轴、不新建case、不新建reference、并入既有)",
+    "case_value": "18/25",
+    "core_residual": "三子判据合并一次残差防通胀: R1比较基准措辞内部锁定('后世'锁接受端→命题成形给净答案,补第40场'未锁'分支的对称面) + R2声誉史持有者拆分(教团自我认知A可用/后世连续传统不存在→断裂后征用=二次加冕,零正份额,连续性本体判据) + R3加冕三段份额0但信息价值A/E/E分层(禁匀质套用第56/58场放大轴、零份额≠零信息价值)",
+    "cross_validation": "四路(沉淀审查/Challenger/Reasoner/Judge)独立收敛于'声誉史持有者拆分'同一真残余",
+    "reference": "并入 references/reception-side-evaluative-amplification-audit.md §三 + evaluative-coronation-mechanisms.md 机制1交叉引用 + cross-cultural-influence-evaluative-predicate-audit.md B1半句",
+    "pairing": "第56/58场评价放大轴(对象换型非新轴) + 第104场比较谓词基准锁 + 第40场多元未锁分支 + 盖伦案(防吞真实增量)",
+    "adjudication": "主责统一六路口径: 薄增量, 不新建case/reference(与沉淀审查17→主责18案例价值、Optimizer自检、Reasoner一致); Collector话题来源行采纳但审核细则删optimizer元事件措辞; 5角色薄同步"
+  },
+  "reasoner_corrections": 5,
+  "bearing_corrections": ["M1 比较基准措辞内部锁定给净答案", "M2 教阶全境网络降B/C", "M3 声誉史持有者拆分撤回连续声誉史", "M4 会昌反证B→A⁻上界<1%", "M5 加冕三段份额0信息价值分层"],
+  "strongest_challenges": ["C3 来源等级≠条目等级(S级碑≠S级寺满百城)", "R3 声誉史高可用与传统断裂张力", "R4 会昌反证时序不相容被过度降级"],
+  "deliverables": {
+    "conclusion": "debates/conclusions/nestorian-tang-propagation-inflation.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-10-nestorian-tang-propagation/",
+    "reference": "并入三篇既有reference(不新建)"
+  },
+  "closure": {
+    "topics_mark": "第112行✅, 头部计数 105→106",
+    "readme": "已结案 113→114, 结案表追加本场行+标签说明补",
+    "inquiry_log": "+1条"
+  },
+  "git_publish": {
+    "main_commit": "pending",
+    "pushed": false,
+    "remote": "origin/main"
+  }
+}
