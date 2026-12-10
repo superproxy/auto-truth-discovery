@@ -48,8 +48,10 @@
     "inquiry_log": "+1条"
   },
   "git_publish": {
-    "main_commit": "pending",
-    "pushed": false,
-    "remote": "origin/main"
+    "main_commit": "9f8d139",
+    "pushed": true,
+    "remote": "origin/main",
+    "range": "0afab06..9f8d139",
+    "final_head": "9f8d139"
   }
 }
