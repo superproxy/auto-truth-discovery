@@ -1,0 +1,67 @@
+{
+  "workflow": "truth-discovery-debate",
+  "session": "2026-12-11-sufism-origin",
+  "topic": "苏菲派神秘主义的起源是伊斯兰内部发展还是外部影响？",
+  "topic_index": 110,
+  "domain": "宗教/神秘主义起源·归因内外二分",
+  "date": "2026-12-11",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "topology": [
+    "L1: collector_search + challenger_round_1 (parallel, inline)",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop (2 rounds total, exit: 无新问题)",
+    "L6: judge_summary",
+    "L7: 6x optimizer sync (parallel subagents)",
+    "L8: optimizer_finalize",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "framework_confidence": 0.86,
+  "core_verdict": "命题未成形（'起源'未分词＋'内部/外部'假二分）: 诊断后给净答案禁折中禁分拆免责。整体＝内源骨架＋外部元素相容待核的谱系性混合对象。①起源谓词三分: 普遍类起源(人类学常数无单一历史起点·零份额)／历史个例起源(8-10c伊斯兰语境内生成A/B)／组成要素起源(术语C/D·实践A/B·教义B⁻/C·制度A对7-8c零份额)三本体层verdict禁相加; ②不对称净答案: 内源骨架钉死制度—实践层(古兰经根基A＋9c体系化B＋12c教团化A)＋外部元素逐项给档(fanāʾ/nirvāṇa家族相似C·maʿrifa相容待核B⁻·tawba/tawakkul本土明证则外部说零份额·无一达B级已证影响), 重心偏内源禁折中; ③主语本体: 谱系同一S/A＋单范畴后出固化('苏菲'自称范畴9-10c硬化B), 非第109场双范畴关系性本体, silsila公开师承非卡巴拉传承性不可得第四型; ④方法: 相似证据方向双刃(parallelomania)＋confessional双向折价(东方学拆解冲动vs护教自足维护)＋归因时点隔离(14c Ibn Khaldun判断零份额于7-8c)＋双端品牌同拆＋价值另账三禁令＋对称可失败判据F1-F4。不存在'内源还是外源'二选一答案; 正确问法为'哪些层、哪些要素、在哪些时点、以什么份额内源生成或外部共振'。",
+  "methodology_increment": {
+    "index": 46,
+    "name": "起源谓词三分＋骨架/元素份额不对称梯度",
+    "full_name": "起源归因内外二分审计判据簇",
+    "type": "薄增量 (判据簇·新建reference·非新轴不新建case·与盖伦案配对·措辞不标教科书级)",
+    "case_value": "22/25",
+    "core_residual": "真残余R1+R2合一登记一次: R1起源谓词三分＝普遍类起源(人类学常数无单一历史起点·零份额)／历史个例起源(语境内生成A/B)／组成要素起源(术语/实践/教义/制度逐项给档), 跨本体论量词非同一对象义项分裁, 既有'谓词分义'家族(原意四义/权威归属五义/版本三义/记录三义)无此维度、非对象通货膨胀; R2骨架/元素份额不对称梯度＝内源骨架钉制度—实践层A＋外部元素B⁻/C/零·禁折中·重心偏内源。",
+    "abstraction_test": "七轴抽掉测试: 假二分破除被案例45簇/第41场吸收; 命题未成形被复合谓词分词家族吸收; 归因时点错配被第97/108/109场吸收; confessional双向污染被第104场taqiyya双向污染＋案例47吸收; 方向双刃被第104场＋案例49吸收; 双端品牌＋价值另账被既有完全吸收; 主语本体被第109场部分吸收(本案单范畴后出固化为换轴变体登记)。真残余仅'起源三分'一条不可完全吸收。",
+    "adjudication": "L8主责统一六路: 六路无实质分歧(Challenger判0真新红旗与沉淀审查判新建reference不矛盾——残余主表归Reasoner、红旗层不重复计增量); 案例价值统一取沉淀审查22/25。SKILL标签+3(起源谓词分层三分／骨架元素份额不对称梯度／单范畴后出固化)＋参考入口+1＋反模式+1; Collector加话题来源行与审核细则; Challenger判0真新红旗+3换轴注记; Reasoner第46次薄增补8点; Judge加1标签+1专项六步规则(不对称净答案不新设); Optimizer加增量类型行+审查维度+元事件第46次。",
+    "reference": "新建 references/origin-attribution-dichotomy-audit.md (六节)",
+    "pairing": "第104场跨文明影响⊕低估评价(本案无评价谓词) + 第107场卡巴拉传承性可靠(本案机制分型判非第四型) + 第109场双范畴genesis(本案单范畴固化) + 第90场零份额闸(换轴) + 案例49方向双刃 + 盖伦案(防吞真实增量)",
+    "distinction": "与第104次分轴＝本案为起源归因内外二分(无评价谓词)、第104次为影响份额⊕低估评价; 与第107次分轴＝本案为起源谓词分层、第107次为传承性可知边界; 与第109次分轴＝本案为单范畴后出固化、第109次为双范畴互为定义的关系性本体; 禁匀质套用"
+  },
+  "reasoner_corrections": 7,
+  "bearing_corrections": [
+    "M1 命题未成形诊断+六层谓词分裁(动承重)",
+    "M2 假二分破除+混合模型(承认内外不互斥)",
+    "M3 对称falsifier初版(方向双刃处理)",
+    "M4 falsifier可触发化(动承重): 撤空头判据, F1-F4正面可满足两端对称",
+    "M5 骨架钉死制度—实践层(动承重): 排除表述层范畴事实偷渡",
+    "M6 逐项给档+重心收窄(动承重): fanāʾ降C/maʿrifa B⁻/tawba零份额, 重心偏内源",
+    "M7 主语本体分型(动承重): 谱系同一+单范畴9-10c硬化, 非109场双范畴关系本体"
+  ],
+  "strongest_challenges": [
+    "Q(round1) 命题未成形: 五词未分词交叉数十组合, 无确定比较对象",
+    "Q(round2) falsifier不对称: 外源说falsifier被设成不可触发空头判据(给弱版本永久豁免)",
+    "Q(round2) 骨架未定义: '内源骨架'可能仅是表述层范畴事实偷渡",
+    "Q(round2) 主语本体+机制分型未落地: 苏菲谱系性主语、silsila vs卡巴拉第四型"
+  ],
+  "deliverables": {
+    "conclusion": "debates/conclusions/sufism-origin-internal-vs-external.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-11-sufism-origin/",
+    "steps": "steps 1-14 + summary.md + metadata.json 齐全",
+    "reference": ".agents/skills/truth-discovery/references/origin-attribution-dichotomy-audit.md",
+    "skill_sync": ".agents/skills/truth-discovery/SKILL.md 判断标签+3 参考入口+1 反模式+1",
+    "role_sync": "5 roles (collector/challenger/reasoner/judge/optimizer) 第46次同步"
+  },
+  "closure": {
+    "topics_mark": "第116行标✅, 头部计数 109→110",
+    "readme": "已结案 117→118, 结案表追加本场行+2条标签说明",
+    "inquiry_log": "+1条"
+  }
+}
