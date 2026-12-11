@@ -1,0 +1,64 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "藏传佛教的活佛转世制度是佛教原意还是西藏本土化创新？",
+  "topic_index": 117,
+  "session_number": 111,
+  "date": "2026-12-12",
+  "domain": "宗教",
+  "engine": "init-roles (superproxy-skills)",
+  "status": "completed",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "status": "completed"},
+    {"n": 8, "id": "optimizer_skill_review", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 9, "id": "optimizer_sync_collector", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 10, "id": "optimizer_sync_challenger", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 11, "id": "optimizer_sync_reasoner", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 12, "id": "optimizer_sync_judge", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 13, "id": "optimizer_sync_optimizer_self", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 14, "id": "optimizer_finalize", "role": "optimizer", "status": "completed"},
+    {"n": 15, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "exit_condition": "challenger declared 无新问题，可结案",
+  "judge": {
+    "verdict_type": "范畴错置混合对象",
+    "framework_confidence": 0.86,
+    "confidence_scope": "框架非具体断言",
+    "main_labels": [
+      "范畴错置混合对象（异谓词）",
+      "命题未成形（假二分·异谓词版）",
+      "三段分账（α认知/β制度/γ追认）",
+      "元素在场≠含蕴≠原意",
+      "双评价轴",
+      "双端品牌同拆"
+    ]
+  },
+  "methodology_increment": {
+    "ordinal": 47,
+    "type": "非零残差·判据簇·薄增量",
+    "core_residual": "异谓词错置（逻辑含蕴 entailment ⊥ 历史生成 genesis）＋配套三段分账/切断句",
+    "axis": "非新轴",
+    "case_value": "22/25",
+    "reference": "references/origin-attribution-dichotomy-audit.md §七（薄并入，非新建）",
+    "case_file": null,
+    "paired_with": "盖伦案（防过度保守吞真实增量）"
+  },
+  "outputs": {
+    "conclusion": "debates/conclusions/tulku-reincarnation-institution-origin.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-12-tulku-reincarnation",
+    "topics_marked": "line 117",
+    "topics_count": "110 -> 111",
+    "readme_count": "118 -> 119",
+    "inquiry_log": "+1"
+  },
+  "l8_arbitration": {
+    "dispute": "裁判原拟新建 reference vs 沉淀审查+reasoner自检主张薄并入既有",
+    "resolution": "采纳薄并入（真残余仅一处，避免对象/轴通货膨胀）"
+  }
+}
