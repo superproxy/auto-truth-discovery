@@ -1,0 +1,64 @@
+{
+  "workflow": "truth-discovery-debate",
+  "session": "2026-12-11-sunni-shia-split",
+  "topic": "伊斯兰教什叶派与逊尼派分裂的历史真相是什么？",
+  "topic_index": 109,
+  "domain": "宗教/教派分化·认同生成·现代投射",
+  "date": "2026-12-11",
+  "steps_total": 14,
+  "steps_completed": 14,
+  "topology": [
+    "L1: collector_search + challenger_round_1 (parallel, inline)",
+    "L2: reasoner_round_1",
+    "L3: challenger_round",
+    "L4: reasoner_round",
+    "L5: challenger_loop (2 rounds total, exit: 无新问题)",
+    "L6: judge_summary",
+    "L7: 6x optimizer sync (parallel subagents)",
+    "L8: optimizer_finalize",
+    "L9: debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "challenger_verdict": "无新问题，可结案",
+  "framework_confidence": 0.86,
+  "core_verdict": "命题未成形（真相单数预设＋'分裂'谓词未分词＋主语范畴后出回填）: 诊断后给三时点净答案禁拆分免责。整体＝关系性谱系混合对象。①事件骨架A级: 632继承权争议、656-661第一次内战、680卡尔巴拉确有其事, 是触发器非'分裂本身'; ②主语本体: 谱系同一成立S/A(阿里党人/多数派/政治阵营真实)⊥范畴边界7世纪不成立(9-11世纪硬化,A语文学/B文献)⊥两范畴互为定义(边界共生)＝关系性主语本体; ③竞争范式分档: 政治起源说硬核A(触发层)＋宗教起源说硬核A(体系化层), 强版本各B过度宣称, 射程分层表逐层发货权重不可还原但非空; ④归因时点隔离: 1979/2003现代教派化A级当代事实不得回填7世纪(零正份额)。不存在bounded的'分裂事件'或单一'历史真相'; 正确问法为'哪些政治事件、在哪些时段、通过什么认同生成机制把继承权争议变成两个互为定义的持久范畴, 又被现代政治如何重新征用'。",
+  "methodology_increment": {
+    "index": 45,
+    "name": "关系性主语本体＋归因时点隔离＋竞争范式射程分层表",
+    "full_name": "教派分化 genesis 审计（关系性双范畴主语本体）判据簇",
+    "type": "薄增量 (判据簇·新建reference·非新轴不新建case·与盖伦案配对·措辞不标教科书级)",
+    "case_value": "22/25",
+    "core_residual": "关系性主语本体一条（第四型主语本体: 谱系同一S/A⊥范畴边界后出A语文学/B文献⊥两范畴互为定义; 双向闸禁由谱系同一推出未分裂、禁由互为定义推出两端皆空、禁任一端更早更真）。前三型＝第93场伞状范畴主语单向消退／第105场真实实体主语兴衰非对称／第108场一因两对象O1⊥O2分账。",
+    "abstraction_test": "候选A(归因时点隔离)被第97场思想史断裂＋第108场归因时点错配完全吸收; 候选B(政治vs教义二选一破除)被第105场兴衰非对称＋第29次多因并释＋第41次谱系同一≠曲线同步完全吸收; 候选C(双端品牌同拆＋价值另账三禁令＋动机不定罪)被既有工具完全吸收; 真残余仅R1关系性主语本体一条, 合一登记第45次一次残差不拆分。",
+    "adjudication": "L8主责统一六路: 沉淀审查判'完全吸收不入库' vs 四路判'薄真残余入库'——依第42/43/44场'防过度保守吞真实增量'惯例统一为登记第45次薄增量并新建reference; 案例价值取沉淀审查22/25。Collector加话题来源行与审核细则; Challenger加1条真新红旗(关系性双实体回填)＋3条换轴注记; Reasoner第45次薄增补; Judge加2条新标签(关系性主语本体／归因时点错配现代投射回填版)＋1条专项六步规则; Optimizer加增量类型行＋审查维度＋元事件第四十五次。",
+    "reference": "新建 references/relational-subject-sect-formation-audit.md",
+    "pairing": "第93场伞状范畴主语单向消退 + 第105场真实实体兴衰非对称 + 第108场O1命题真值⊥O2制度成形双对象分账 + 第90场零份额闸双向边界(主闸) + 第97场思想史断裂 + 穆罕默德存在案(人物层只复用不重开) + 盖伦案(防吞真实增量)",
+    "distinction": "与第93次分轴＝本案为关系性双范畴 genesis 审计(两范畴互为定义、边界共生、谱系真实但范畴后出), 第93次为单区域单向消退的伞状范畴, 第105次为单一真实实体双向兴衰, 第108次为单一教义原意vs产物双对象分账; 禁匀质套用"
+  },
+  "reasoner_corrections": 5,
+  "bearing_corrections": [
+    "M1 净答案明确化(动承重): 诊断后给三时点净答案禁分拆免责",
+    "M2(承重) 关系性主语本体判据簇登记第45次残差: 谱系同一⊥范畴后出⊥互为定义＋双向闸",
+    "M3 竞争范式射程分层表: 政治/宗教各层逐层发货禁二选一禁镜像",
+    "M4 可触发双向falsifier F1-F4(禁不可触发的万能豁免)",
+    "M5 叙事双向闸: 事件骨架⊥emic意义建构不虚无化不回流"
+  ],
+  "strongest_challenges": [
+    "Q1 '真相'单数＋'分裂'谓词未分词, 逼出命题未成形",
+    "Q2 主语本体: 两派7世纪非既成实体、范畴后出回填, 逼出关系性本体审计",
+    "N2 关系性主语本体抽掉测试, 逼出第45次真残余"
+  ],
+  "deliverables": {
+    "conclusion": "debates/conclusions/sunni-shia-split-historical-truth.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-11-sunni-shia-split/",
+    "steps": "steps 1-14 + summary.md + metadata.json 齐全",
+    "reference": ".agents/skills/truth-discovery/references/relational-subject-sect-formation-audit.md",
+    "skill_sync": ".agents/skills/truth-discovery/SKILL.md 判断标签+2 参考入口+1 反模式+1",
+    "role_sync": "5 roles (collector/challenger/reasoner/judge/optimizer) 第45次同步"
+  },
+  "closure": {
+    "topics_mark": "第115行标✅, 头部计数 108→109",
+    "readme": "已结案 116→117, 结案表追加本场行",
+    "inquiry_log": "+1条"
+  }
+}
