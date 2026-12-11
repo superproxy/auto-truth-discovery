@@ -22,7 +22,7 @@
     {"n": 12, "id": "optimizer_sync_judge", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
     {"n": 13, "id": "optimizer_sync_optimizer_self", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
     {"n": 14, "id": "optimizer_finalize", "role": "optimizer", "status": "completed"},
-    {"n": 15, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 15, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "f7fa14d", "pushed": true}
   ],
   "debate_rounds": 2,
   "exit_condition": "challenger declared 无新问题，可结案",
