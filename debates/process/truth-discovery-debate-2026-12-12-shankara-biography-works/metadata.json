@@ -1,0 +1,42 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 114,
+  "date": "2026-12-12",
+  "domain": "宗教",
+  "topic": "印度教商羯罗的生平与著作是否可靠？",
+  "topic_source": "debates/topics.md 第120行",
+  "trigger": "WorkBuddy recurring automation (4a6fcce1-04f3-4552-a2ef-fefc8363ab49)",
+  "engine": "init-roles",
+  "concurrency": 6,
+  "steps_total": 15,
+  "steps_executed": ["collector_search", "challenger_round_1", "reasoner_round_1", "challenger_round", "reasoner_round", "challenger_loop", "judge_summary", "optimizer_skill_review", "optimizer_sync_collector", "optimizer_sync_challenger", "optimizer_sync_reasoner", "optimizer_sync_judge", "optimizer_sync_optimizer_self", "optimizer_finalize", "debate_git_publish"],
+  "debate_loops": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "result": {
+    "verdict": "分层混合对象：注疏核B级强解释假说（弱于护照）＋生平零正份额圣传＋著作三级递减梯度＋头衔化归名池开放",
+    "framework_confidence": 0.86,
+    "labels": ["命题未成形", "强解释假说·弱于护照", "头衔化指称稀释·归名池开放", "一名三指", "生平⊥著作双谓词", "著作三级递减梯度", "证据政策信号", "品牌化·三层加冕", "价值另账", "动机不定罪"]
+  },
+  "methodology_increment": {
+    "residual_count": 50,
+    "type": "判据簇·非新轴·新建reference",
+    "reference": ".agents/skills/truth-discovery/references/title-dilution-attribution-pool-audit.md",
+    "case_value": 24,
+    "l8_arbitration": "新建reference（真残余方向与所有候选既有轴相反、前提与第49场相反）",
+    "paired_with": "盖伦案（防吞真实增量）+第49次残差"
+  },
+  "outputs": {
+    "conclusion": "debates/conclusions/shankara-biography-works-reliability.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-12-shankara-biography-works/",
+    "steps_files": 15,
+    "summary": true,
+    "metadata": true
+  },
+  "closure": {
+    "topics_check": "第120行标✅，头部计数113→114",
+    "readme": "结案121→122，追加本场结案行+4条标签说明",
+    "inquiry_log": "+1条",
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"]
+  },
+  "git": {"status": "pending L9"}
+}
