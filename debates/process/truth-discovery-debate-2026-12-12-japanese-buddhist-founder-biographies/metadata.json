@@ -1,0 +1,68 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "日本佛教各宗派（天台、真言、净土、日莲、禅）的开山祖师传记是否可靠？",
+  "topic_index": 119,
+  "session_number": 113,
+  "date": "2026-12-12",
+  "domain": "宗教",
+  "engine": "init-roles (superproxy-skills)",
+  "status": "completed",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "status": "completed"},
+    {"n": 8, "id": "optimizer_skill_review", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 9, "id": "optimizer_sync_collector", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 10, "id": "optimizer_sync_challenger", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 11, "id": "optimizer_sync_reasoner", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 12, "id": "optimizer_sync_judge", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 13, "id": "optimizer_sync_optimizer_self", "role": "optimizer", "status": "completed", "parallel_group": "optimizer_post_judge"},
+    {"n": 14, "id": "optimizer_finalize", "role": "optimizer", "status": "completed"},
+    {"n": 15, "id": "debate_git_publish", "role": "git", "status": "completed"}
+  ],
+  "debate_rounds": 2,
+  "exit_condition": "challenger declared 无新问题，可结案",
+  "judge": {
+    "verdict_type": "分层混合对象（人物/骨架/制度创立已确认＋神异/荣誉品牌零正份额另账）",
+    "framework_confidence": 0.86,
+    "confidence_scope": "框架非具体断言",
+    "main_labels": [
+      "命题未成形（传记/可靠/开山三重复合谓词未分词）",
+      "分层混合对象（骨架已确认＋神异荣誉另账）",
+      "早期层负向排除（殁传锚点）",
+      "形象流变地层学＋可靠谓词三域分裁",
+      "开山谓词三分 K1/K2/K3",
+      "A级信仰史事实回流双闸",
+      "求法事实⊥法脉正统宣称（第112场换轴）",
+      "双端品牌同拆（神圣整块vs虚无整块）"
+    ]
+  },
+  "methodology_increment": {
+    "ordinal": 49,
+    "type": "非零残差·判据簇·新建reference",
+    "core_residual": "传记体裁分层可靠性审计·存在已锁定型：殁传锚点（近同时代殁传记普通死亡作后世神异层可证伪起点）＋形象流变地层学（殁传→追谥→缘起→绘卷逐层塑形）＋可靠谓词三域分裁（史实/信仰意义/品牌价值禁互推）＋开山谓词三分 K1时间第一零份额/K2制度创立正份额/K3荣誉追认品牌零份额",
+    "axis": "非新轴",
+    "case_value": "23/25",
+    "reference": "references/hagiography-biography-strata-audit.md（新建）",
+    "case_file": null,
+    "paired_with": "案例45簇（镜像分轴·存在存疑vs存在已锁定）＋盖伦案（防过度保守吞真实增量）",
+    "boundary": "与案例45簇前提类型相反、第112场传承谱系焊接层、第107场内传型、第111场异谓词错置钉死分界"
+  },
+  "outputs": {
+    "conclusion": "debates/conclusions/japanese-buddhist-founder-biographies-reliability.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-12-japanese-buddhist-founder-biographies",
+    "topics_marked": "line 119",
+    "topics_count": "112 -> 113",
+    "readme_count": "120 -> 121",
+    "inquiry_log": "+1"
+  },
+  "l8_arbitration": {
+    "dispute": "沉淀审查判新建reference vs Reasoner/Optimizer自检判薄并入既有reference不新建",
+    "resolution": "采纳新建 references/hagiography-biography-strata-audit.md——本案与案例45簇（存在存疑靠纪念性硬锚双读）为镜像分轴、前提类型相反，薄并入会污染该簇工具逻辑；依第45/46/48场真残余不可吸收→新建reference先例，区别于第47场同族薄并入",
+    "case_value": "取沉淀审查 23/25"
+  }
+}
