@@ -1,0 +1,92 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 115,
+  "date": "2026-12-13",
+  "domain": "宗教",
+  "topic": "基督教修道制度的起源是自发的还是受佛教影响？",
+  "topic_source": "debates/topics.md 第121行",
+  "trigger": "WorkBuddy recurring automation (4a6fcce1-04f3-4552-a2ef-fefc8363ab49)",
+  "engine": "init-roles",
+  "concurrency": 6,
+  "steps_total": 15,
+  "steps_executed": [
+    "collector_search",
+    "challenger_round_1",
+    "reasoner_round_1",
+    "challenger_round",
+    "reasoner_round",
+    "challenger_loop",
+    "judge_summary",
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self",
+    "optimizer_finalize",
+    "debate_git_publish"
+  ],
+  "debate_loops": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "result": {
+    "verdict": "分层混合对象：内源骨架A/B硬锚（殉道转型＋旷野模本＋帕科缪本土制度工程）＋外部元素证据层面零正份额（非历史绝无）＋成因唯一性过度宣称；佛教影响说证据打在代理靶Therapeutae而非目标对象3-4c修道制度，传承链每环无同时代硬证据",
+    "framework_confidence": 0.86,
+    "labels": [
+      "命题未成形",
+      "起源谓词三分",
+      "证据靶层错位（代理靶⊥目标对象）",
+      "内源骨架A/B硬锚",
+      "外部元素证据层面零正份额（非历史绝无）",
+      "成因唯一性过度宣称",
+      "双对象分账（独修⊥集体院）",
+      "早期层负向排除",
+      "伪语言学锚（Therapeutae≠Theravāda）",
+      "n=1孤证零份额",
+      "parallelomania更近来源稀释",
+      "刺激传播论自我消解",
+      "伪证据生态污染·举证责任反转",
+      "双端品牌同拆",
+      "价值另账",
+      "动机不定罪"
+    ]
+  },
+  "methodology_increment": {
+    "residual_count": 51,
+    "type": "判据簇·非新轴·薄并入既有reference",
+    "reference": ".agents/skills/truth-discovery/references/origin-attribution-dichotomy-audit.md §八",
+    "case_value": 23,
+    "l8_arbitration": "薄并入§八（否决新建 evidence-target-layer-misalignment-audit.md 轴桶：本案题型正是该reference核心题型同谓词内外二分、代理靶为同族新维、真残余为薄增量亲缘强；依第47次薄并入先例＋防对象/轴通胀）；沉淀审查计数误写第48次→核定第51次（HEAD=46a08f9、上场第50次）；案例价值取沉淀审查23/25",
+    "paired_with": "盖伦案（防吞真实增量）+第50次残差+第110/111场同族换轴"
+  },
+  "outputs": {
+    "conclusion": "debates/conclusions/christian-monasticism-buddhist-influence.md",
+    "process_dir": "debates/process/truth-discovery-debate-2026-12-13-christian-monasticism-origin/",
+    "steps_files": 14,
+    "summary": true,
+    "metadata": true
+  },
+  "closure": {
+    "topics_check": "第121行标✅，头部计数114→115",
+    "readme": "结案122→123，追加本场结案行+5条标签说明",
+    "inquiry_log": "+1条",
+    "roles_synced": [
+      "collector",
+      "challenger",
+      "reasoner",
+      "judge",
+      "optimizer"
+    ],
+    "skill_updated": [
+      ".agents/skills/truth-discovery/SKILL.md（标签入口/路由表/反模式三处）",
+      ".agents/skills/truth-discovery/references/origin-attribution-dichotomy-audit.md（§八）"
+    ]
+  },
+  "git": {
+    "status": "pending",
+    "commit": null,
+    "push": null,
+    "local_equals_remote": false,
+    "files_changed": null,
+    "insertions": null
+  }
+}
