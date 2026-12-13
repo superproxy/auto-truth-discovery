@@ -84,8 +84,8 @@
   },
   "git": {
     "status": "committed and pushed",
-    "commit": "61c512e",
-    "push": "1ca2267..61c512e main->main",
+    "commit": "61c512e + 84d73d8 (metadata patch)",
+    "push": "1ca2267..84d73d8 main->main",
     "local_equals_remote": true,
     "files_changed": 27,
     "insertions": 775
