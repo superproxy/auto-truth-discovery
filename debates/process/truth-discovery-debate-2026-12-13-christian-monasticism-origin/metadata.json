@@ -82,11 +82,11 @@
     ]
   },
   "git": {
-    "status": "pending",
-    "commit": null,
-    "push": null,
-    "local_equals_remote": false,
-    "files_changed": null,
-    "insertions": null
+    "status": "committed and pushed",
+    "commit": "495c21a",
+    "push": "46a08f9..495c21a main->main",
+    "local_equals_remote": true,
+    "files_changed": 27,
+    "insertions": 973
   }
 }
