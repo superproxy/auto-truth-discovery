@@ -29,7 +29,7 @@
 | topics.md | 第123行标✅，头部 116→117 |
 | README.md | 已结案 124→125，追加本场行＋4条标签说明 |
 | inquiry-log.md | +1 条需求记录 |
-| git | 见 metadata.json git 字段（L9 回填） |
+| git | 主提交 `45c6eba`（27 files，798 insertions，d093acb..45c6eba）已 push；终态 local=remote=`45c6eba`，工作区仅 `.workbuddy/` untracked |
 
 ## 步骤清单（14 步）
 1. collector_search 🔍 · 2. challenger_round_1 🔴 · 3. reasoner_round_1 🟢 · 4. challenger_round 🔴 · 5. reasoner_round 🟢 · 6. challenger_loop 🔴（无新问题结案）· 7. judge_summary ⚖️ · 8. optimizer_skill_review 🛠️ · 9. optimizer_sync_collector 🛠️ · 10. optimizer_sync_challenger 🛠️ · 11. optimizer_sync_reasoner 🛠️ · 12. optimizer_sync_judge 🛠️ · 13. optimizer_sync_optimizer_self 🛠️ · 14. optimizer_finalize 🛠️ · 15. debate_git_publish 📤

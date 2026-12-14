@@ -53,8 +53,14 @@
     "inquiry_log": "+1"
   },
   "git": {
-    "status": "pending",
+    "status": "committed_and_pushed",
     "branch": "main",
-    "remote": "origin"
+    "remote": "origin",
+    "main_commit": "45c6eba",
+    "commit_message": "debate: 宗教裁判所的规模与残酷程度是否被后世夸大或缩小？",
+    "push_result": "d093acb..45c6eba main -> main",
+    "files_changed": 27,
+    "insertions": 798,
+    "deletions": 5
   }
 }
