@@ -1,0 +1,72 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 118,
+  "date": "2026-12-15",
+  "topic": "巫术审判（猎巫运动）的受害者数量争议如何解决？",
+  "slug": "witch-trial-victim-count-dispute-resolution",
+  "domain": "宗教",
+  "topics_line": 124,
+  "predicate_type": "元层谓词（争议如何解决·裁决路径与收口机制）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1撤量级收敛B→数量级稳健B⁻", "M2撤E标B→B⁻", "M3撤0.8/0.88伪精确", "M4撤Levack归因信号", "M5纳入分场域裁决", "M6补学术建制端双向动机", "M7承认上轮换壳"],
+  "load_bearing_corrections": ["M1数量级稳健B⁻", "M5分场域裁决", "M7承重柱真实替换"],
+  "challenger_questions_all_answered": 13,
+  "judge": {
+    "frame_confidence": "高度可能（序数·未校准·非贝叶斯后验·伪精确小数已撤）",
+    "two_arbitrations": {
+      "arbitration_1": "解决/不可解决假二分不成立——按层给解决度向量、拒全域二值 verdict",
+      "arbitration_2": "分场域裁决正式纳入收口"
+    },
+    "resolution_degree_vector": {
+      "definition_layer": "命题未成形须消解（计数对象无共同单位·份额假任务）",
+      "negative_proposition_layer": "已解决（排除10⁶百万量级·学术场·高度可能B）",
+      "magnitude_layer": "部分解决·区间化（10⁴稳健B⁻·3.5万–6万·下限未定·折价非零不归零）",
+      "exact_total_layer": "永久待证（散佚幅度/采样率不可计量·方法性不可得）",
+      "zombie_end": "已死亡限学术场（900万·数字命题证伪E＋传播品牌化D）",
+      "consensus_layer": "范式内工作假说B⁻可回摆",
+      "public_acceptance_layer": "未解决（学术裁决无自动执行力）"
+    },
+    "primary_labels": [
+      "命题未成形", "假二分已破", "假对称消解", "否定式收口", "数量级稳健B⁻",
+      "折价非零不归零", "同源回响/合围独立性折价", "证据等级通胀已撤", "归因变量错配已撤",
+      "序数量化伪精确已撤", "方法性不可得·永久待证", "已证伪（900万·学术场）", "品牌化",
+      "归属错误＋归因时点错配", "范式内工作假说", "学术范式历史性", "分场域裁决",
+      "双端品牌同拆＋价值另账", "动机不定罪（双向设闸）", "防御换壳已修正", "载体折价"
+    ]
+  },
+  "optimizer": {
+    "residual_count": 54,
+    "decision": "新建 thin reference·判据簇·非新轴·不新建case",
+    "reference": "references/dispute-resolution-degree-audit.md",
+    "case_value": 19,
+    "case_value_breakdown": {"reusability": 4, "transferability": 4, "counterexample": 4, "pedagogical": 4, "precision": 3},
+    "true_residual": ["解决度按层向量化", "分场域裁决纳入收口"],
+    "thin_residual": "同源≠收敛/折价非零不归零（挂靠①②簇不单列）",
+    "role_sync": {
+      "collector": "无需更新",
+      "challenger": "0真新红旗·7点换轴注记防通胀",
+      "reasoner": "第54次薄增补3要点",
+      "judge": "2真新标签＋1结论轴约定＋1专项六步",
+      "optimizer": "增量类型行＋审查维度＋元事件54"
+    },
+    "l8_arbitration": "采纳新建reference（与第53场幅度偏转异质谓词·薄并入会污染幅度评价逻辑）"
+  },
+  "closure": {
+    "topics": "117→118（第124行标✅）",
+    "conclusions_readme": "125→126",
+    "inquiry_log": "+1条需求记录",
+    "git": "待L9填写"
+  }
+}
