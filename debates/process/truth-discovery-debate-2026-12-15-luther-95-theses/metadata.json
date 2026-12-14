@@ -1,0 +1,93 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 120,
+  "date": "2026-12-15",
+  "topic": "马丁·路德的《九十五条论纲》是否确为\"张贴\"在教堂门上？",
+  "slug": "luther-95-theses-posting",
+  "domain": "宗教",
+  "topics_line": 126,
+  "predicate_type": "单一事件史实性审计（仪式化场景层＋物证置换＋文本版本第六义）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "reasoner_corrections": [
+    "M1公示降B⁻相容待核＋拆程序动作⊥后续事件两问（无辩论不否公示）",
+    "M2重要性归因与钉门真伪正交设限（靶层工具只用于解释叙事遮蔽）",
+    "M3补文本版本第六义（五义→六义）",
+    "M4双端动机强度不对称标注（Iserloh天主教身份反缺编造动机＋晚年两度改口）",
+    "M5物证置换精确标签（vs案例45正交）＋可失败判据（出土1517带钉痕门板）"
+  ],
+  "load_bearing_corrections": ["M1公示降级＋程序动作两分", "M3文本版本第六义", "M5物证置换正名"],
+  "distinguishing_from_prior_sessions": {
+    "session_115": "制度起源证据靶层错位（问影响来源）——本问单一动作史实性，仅复用靶层工具且自我设限",
+    "case_45": "人物存在＋事件考古双对象、纪念性硬锚双读（共时同物两读）——本案物证置换（历时异物置换），正交",
+    "session_119": "运动性质归属（一场过程属何性质）——本问单一动作是否发生，异轴",
+    "session_86": "文本身份转换⊥原意——本问动作史实，异轴",
+    "session_113": "殁传锚点传记分层——本问事件动作非人物传记，异轴"
+  },
+  "judge": {
+    "frame_confidence": "高度可能（序数·未校准·非贝叶斯后验·针对分层框架非具体断言）",
+    "two_arbitrations": {
+      "arbitration_1": "命题未成形与分层作答并置不矛盾——前者裁原问句（六义未分词＋四层未分）非法，后者答重构子问，标准两步消解→重构",
+      "arbitration_2": "方法论增量＝第56次真残余，L8裁定薄并入判据十七，驳回裁判初拟新建reference"
+    },
+    "layered_verdict": {
+      "predicate_validity": "命题未成形（张贴六义未分词＋四层未分裁）",
+      "event_core": "致阿尔布雷希特寄信＋学术辩论提纲＋数周内印刷传播（A/S·已确认·真正硬锚）",
+      "posting_public": "以某种形式公示于教堂门（大学公告板惯例·B⁻相容待核·非目击非证成）",
+      "strong_version_scene": "本人10·31城堡教堂大门锤钉＋当场轰动＝证据层零正份额（钉死证据层不作历史绝无宣称）＋史实永久待证（方法性不可得）",
+      "material_evidence_layer": "原木门1760焚毁＋1858青铜门重铸＝物证置换·纪念物冒充原始物证（对史实零/对记忆史A双账）",
+      "true_cause_target": "印刷＋寄信制度路径＝重要性归因、与钉门真伪正交",
+      "brand_layer": "双端同拆零正份额（第一锤英雄叙事 vs 纯属传说·共享钉门＝起源合法性标志）·动机强度不对称·价值另账",
+      "positive_core": "宗教改革起于制度内学术—书信事件、非一记戏剧性锤击"
+    },
+    "primary_labels": [
+      "命题未成形", "假二分已破", "事件核已确认", "相容待核（公示于门·B⁻）",
+      "零正份额（证据层·不作历史绝无宣称）", "永久待证（方法性不可得）",
+      "应有而无负证（路德＋同时代沉默）", "物证置换·纪念物冒充原始物证",
+      "证据靶层错位已设限", "文本版本同一性待证（第六义）", "双端品牌同拆",
+      "动机强度不对称·动机不定罪", "价值另账三禁令", "非品牌化正面内核",
+      "框架置信度针对框架非具体断言"
+    ]
+  },
+  "optimizer": {
+    "residual_count": 56,
+    "decision": "薄增量·判据簇·非新轴·不新建case/reference·薄并入既有reference",
+    "reference": "references/religious-origin-narrative-dual-track-audit.md 判据十七",
+    "case_value": 22,
+    "case_value_breakdown": {"typicality": 4, "debate_quality": 5, "conclusion_clarity": 5, "educational": 4, "reusability": 4},
+    "true_residual": "仪式化场景地层学＋物证置换（纪念物冒充原始物证）合一（同属动作场景／物证层对象族、耦合不可拆）",
+    "ablation_tests_all_absorbed_by": [
+      "举证阈值分流（应有而无负证家族＋常规行为零份额侧）",
+      "文本版本第六义（命题未成形／版本三义家族）",
+      "靶层自我设限（第51次）",
+      "动机强度不对称（第52/53次）",
+      "全知禁令两句（零份额闸＋方法性不可得家族）"
+    ],
+    "role_sync": {
+      "collector": "需更新（新对象类型＋审核细则两行）",
+      "challenger": "1真新红旗（物证身份置换红旗）＋4换轴注记",
+      "reasoner": "第56次薄增补8点",
+      "judge": "1真新标签＋1专项六步＋5换轴注记·0阶梯补档",
+      "optimizer": "增量类型行＋审查维度＋元事件续记56"
+    },
+    "l8_arbitration": "采纳第56次真残余薄并入判据十七——驳回裁判初拟新建event-factuality-ritual-scene-audit.md（亲缘性最高／防轴膨胀／防吞真实增量，依第47/51/55次先例）；计数核定第56次（三路一致）；案例价值取沉淀审查22/25（唯一逐五维度打分）；登记侧（Collector/Challenger/Judge）与位置侧（Reasoner/沉淀审查）不冲突"
+  },
+  "closure": {
+    "topics": "119→120（第126行标✅）",
+    "conclusions_readme": "127→128",
+    "inquiry_log": "+1条需求记录",
+    "git": "见 steps/9-git_publish.md"
+  }
+}
