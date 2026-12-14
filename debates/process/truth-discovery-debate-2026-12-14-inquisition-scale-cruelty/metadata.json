@@ -1,0 +1,60 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 117,
+  "date": "2026-12-14",
+  "topic": "宗教裁判所的规模与残酷程度是否被后世夸大或缩小？",
+  "slug": "inquisition-scale-cruelty-amplification",
+  "domain": "宗教",
+  "topics_line": 123,
+  "steps_completed": 14,
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "reasoner_corrections": ["M1", "M2", "M3", "M4", "M5"],
+  "load_bearing_corrections": ["M1", "M2", "M3"],
+  "precision_corrections": ["M4", "M5"],
+  "judge": {
+    "frame_confidence": 0.87,
+    "hardest_line_confidence": 0.93,
+    "softest_line_confidence": 0.85,
+    "layers": {
+      "institution_body": "四机构分立非单一对象",
+      "scale_predicate_share_fiction": "四计数对象不可加总，逐行判",
+      "executions_inflation": "夸大成立约1-2数量级(3,000-5,000 vs 数十万)",
+      "torture_rate": "真实但地方差异7-25%不可加总",
+      "structural_terror": "真实暴行内核(秘密程序/没收/早期高密度)",
+      "fact_vs_evaluation": "规模⊥残酷正交双问双向禁互推",
+      "apologist_self_audit": "2004梵蒂冈报告对真值零正份额",
+      "hostile_canon_discount": "敌意宣传两账分账+同源回响抽前提",
+      "dual_end_branding_strength_asymmetry": "缩小端学术建制胜利/夸大端公共存续",
+      "measurement_sensitive_interval": "同期同源2.5倍差→序数量化方向稳健"
+    },
+    "primary_labels": ["命题未成形（多对象压缩＋假二分）", "同维度双向幅度偏转", "护教自审零正份额", "规模⊥残酷正交双问", "真实暴行内核", "价值另账三禁令", "第53次非零残差判据簇"]
+  },
+  "methodology": {
+    "residual_count": 53,
+    "cluster": "评价放大轴·同维度双向幅度偏转（对象：机构司法镇压规模与残酷评价）",
+    "decision": "判据簇内真残余·归入评价放大轴不新设轴桶·新建reference不新建case·与盖伦案及第52次残差配对·措辞不标教科书级",
+    "real_residuals": [
+      "R1 同维度双向幅度偏转（夸大端与缩小端指向同一属性、'或'字假二分；与功过双端不同维度/双极品牌相反称号分界）",
+      "R2 护教自审＝制度自证事件跨域版（对真值零正份额、只锚再叙述行为、功劳归档案）",
+      "R4 双端制度化强度不对称（学术建制vs公共想象＋可失败判据）",
+      "R5 计量口径敏感区间（同期同源2.5倍差→序数量化、方向稳健）"
+    ],
+    "case_value": 24,
+    "reference": "references/bidirectional-amplitude-deflection-audit.md (新建)",
+    "skill_thin": {"red_flag": 1, "label": 3, "reference_row": 1},
+    "roles_synced": ["collector", "challenger", "reasoner", "judge", "optimizer"],
+    "l8_arbitration": "六路4新建vs2薄并入，依第48-50场先例（结构相反会污染判据3）采纳新建reference"
+  },
+  "closure": {
+    "conclusion": "debates/conclusions/inquisition-scale-cruelty-amplification.md",
+    "topics_count": "116→117",
+    "readme_count": "124→125",
+    "inquiry_log": "+1"
+  },
+  "git": {
+    "status": "pending",
+    "branch": "main",
+    "remote": "origin"
+  }
+}
