@@ -1,0 +1,85 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 119,
+  "date": "2026-12-15",
+  "topic": "宗教改革是神学运动还是政治经济运动？",
+  "slug": "reformation-theology-vs-political-economy",
+  "domain": "宗教",
+  "topics_line": 125,
+  "predicate_type": "运动性质归属（对象单位建构性＋异谓词错置）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "reasoner_corrections": [
+    "M1撤韦伯命题→史学史标本零份额",
+    "M2命题未成形裁定（对象单位未指定＋谓词非法）",
+    "M3谓词分词＋撤独特语言A级断言→B可失败弱假说",
+    "M4补第三集群（教派化进程框架）",
+    "M5跨范式硬核降格为工作假说下限＋可失败判据",
+    "M6撤中性/对等→分层非对称＋非品牌化正面内核"
+  ],
+  "load_bearing_corrections": ["M1撤韦伯命题", "M2命题未成形", "M3谓词分词", "M6非对称＋正面内核"],
+  "distinguishing_from_prior_sessions": {
+    "session_116": "个体内在动机权重（宗教vs世俗孰重·份额假任务对象类型版）——本问运动性质归属，异轴",
+    "session_111": "制度起源异谓词错置（原意entailment⊥创新genesis）——本问历史过程复数簇性质谓词适用，异轴",
+    "session_117": "规模/残酷幅度偏转评价——本问性质归属，异轴",
+    "session_118": "元层谓词裁决路径（争议如何解决）——本问实体性质谓词，异轴"
+  },
+  "judge": {
+    "frame_confidence": "高度可能（序数·未校准·非贝叶斯后验·针对分层框架非具体断言）",
+    "two_arbitrations": {
+      "arbitration_1": "命题未成形与分层作答并置不矛盾——前者裁原问句非法，后者答重构子问，标准两步消解→重构",
+      "arbitration_2": "方法论增量交L7抽掉测试，L8裁定第55次真残余薄并入§九"
+    },
+    "layered_verdict": {
+      "predicate_validity": "命题未成形（对象单位未指定＋神学/政治经济异谓词错置）",
+      "question_A_self_understanding": "神学（因信称义/唯独圣经/两个国度论·A/S）",
+      "question_B_institutional_conditions": "政治经济（诸侯保护/赎罪券财政链/教产没收/教随君定·A/S）",
+      "third_cluster": "教派化进程框架（近代性果实不必专归新教·B·高度可能）",
+      "historiography_layer": "五范式各生产不同运动对象（A/B·学术范式历史性）",
+      "cross_paradigm_hardcore": "工作假说下限＋可失败判据（禁范式产物仲裁范式）",
+      "brand_layer": "双端同拆零正份额（神圣叙事vs政治阴谋/阶级框架）·动机不定罪·价值另账",
+      "positive_core": "多中心改革进程簇（分层混合对象·非单一性质词）"
+    },
+    "primary_labels": [
+      "命题未成形", "假二分已破", "异谓词错置", "谓词分词", "份额假任务权重拒答",
+      "第三集群检出", "跨范式硬核降格·工作假说下限", "学术范式历史性", "归因污染梯度双向闸",
+      "双端品牌同拆＋价值另账", "动机不定罪", "可失败弱假说", "分层非对称",
+      "多中心改革进程簇", "证据靶层错位已撤", "框架置信度针对框架"
+    ]
+  },
+  "optimizer": {
+    "residual_count": 55,
+    "decision": "薄增量·判据簇·非新轴·不新建case/reference·薄并入既有reference",
+    "reference": "references/origin-attribution-dichotomy-audit.md §九",
+    "case_value": 22,
+    "case_value_breakdown": {"typicality": 4, "debate_quality": 5, "conclusion_clarity": 5, "educational": 4, "reusability": 4},
+    "true_residual": "对象单位建构性审计（历史过程复数簇上的性质谓词适用前提闸门）",
+    "ablation_tests_all_absorbed_by": ["份额假任务（量化单位）", "分析单位⊥接受单位（文本组织）", "比较范畴自证（范畴建构）", "§七异谓词错置（制度起源谓词）", "主语本体分裁（服务因果问）"],
+    "role_sync": {
+      "collector": "无需更新（第116/93/111/108场条款已覆盖）",
+      "challenger": "0真新红旗·7组换轴注记防通胀",
+      "reasoner": "第55次薄增补（谓词分词、去品牌后正面内核）",
+      "judge": "1真新（运动性质归属阶梯）·6换轴注记·0新标签行",
+      "optimizer": "增量类型行＋审查维度＋元事件55"
+    },
+    "l8_arbitration": "采纳第55次真残余薄并入§九——驳回Optimizer自检零残余说（防吞真实增量纪律＋第118场方法自省）／驳回新建reference（与§七亲缘最高、防对象/轴通胀）／案例价值取沉淀审查22/25（唯一逐五维度打分）"
+  },
+  "closure": {
+    "topics": "118→119（第125行标✅）",
+    "conclusions_readme": "126→127",
+    "inquiry_log": "+1条需求记录",
+    "git": "见 steps/9-git_publish.md"
+  }
+}
