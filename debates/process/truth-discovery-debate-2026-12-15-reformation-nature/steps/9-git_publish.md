@@ -17,6 +17,7 @@
 5. 推送：`git push origin main`（有 origin）。
 
 ## 输出
-- 是否提交：已提交（主体 da9465b ＋ L9 补录）
-- 是否 push：见下方推送结果行（实跑后回填）
+- 是否提交：已提交（主体 da9465b ＋ L9 补录 aa00cb7）
+- 是否 push：已推送 origin/main，输出 `65e90ec..aa00cb7  main -> main`（HTTP 直推成功，未触发超时）
+- 终态：local=remote=`aa00cb7`；工作区仅 `.workbuddy/` untracked（automation 记忆不入 git）
 - 失败时完整错误与建议：无
