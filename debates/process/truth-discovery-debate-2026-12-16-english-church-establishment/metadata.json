@@ -1,0 +1,64 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 122,
+  "date": "2026-12-16",
+  "topic": "英国国教的建立是神学分歧还是亨利八世的政治需要？",
+  "slug": "english-church-establishment-attribution",
+  "domain": "宗教",
+  "topics_line": 128,
+  "predicate_type": "制度建立归因审计（主体-时点-谓词三重错置＋意图⊥后果正交）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1政治近因承认（明确政治需要对脱罗马是充分近因·钉死作用域）",
+    "M2意图账⊥后果账一致规则（非意图后果只记后果账·撤回两头占·承重）",
+    "M3政治说排序三条可证伪判据（时序/立场一致性/应有而无负证·承重）",
+    "M4撤回史学不可通约作为增量理由",
+    "M5政治端主体对称多主体化（修复对称破缺·承重）",
+    "M6价值另账三禁令"
+  ],
+  "challenger_key_attacks": [
+    "归因时点倒灌（后朝神学后果回投前朝脱罗马成因）",
+    "人物神学立场硬反证（1521捍卫七圣事·1539六信条）",
+    "对称破缺（神学端多主体而政治端单主体锚）"
+  ],
+  "verdict": "分层混合对象：制度脱罗马（1534政治近因S/A）＋教义新教化（1547-63多主体非意图后果A/S）＋身份定型（1559-63 via media）；框架高度可能（序数·针对框架）",
+  "methodology_increment": {
+    "sequence": 58,
+    "type": "判据簇·非新轴·新建薄reference·不新建case",
+    "core": "制度建立归因的主体-时点-谓词三重错置＋意图⊥后果正交双问",
+    "tools": ["建立事件分词", "归因主体对称多主体化", "意图⊥后果正交双问", "归因时点倒灌闸", "政治近因三条可证伪判据", "价值另账三禁令"],
+    "reference": ".agents/skills/truth-discovery/references/institutional-establishment-attribution-audit.md",
+    "case_value": 22,
+    "l8_ruling": "新建reference（驳回Reasoner薄并入§十主张——意图⊥后果无主场、时点倒灌与§四.3方向相反）"
+  },
+  "closure": {
+    "conclusion_file": "debates/conclusions/english-church-establishment-attribution.md",
+    "topics_check": "第128行标✅，头部计数121→122",
+    "readme": "已结案129→130，结案表追加本场行＋标签说明",
+    "inquiry_log": "+1条",
+    "skill_sync": "SKILL.md四处＋5角色第58次薄同步",
+    "git": "见 steps/9-git_publish.md"
+  }
+}
