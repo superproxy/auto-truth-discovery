@@ -1,0 +1,71 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 121,
+  "date": "2026-12-16",
+  "topic": "加尔文的日内瓦神权政治是乌托邦还是专制？",
+  "slug": "calvin-geneva-theocracy-utopia-or-despotism",
+  "domain": "宗教",
+  "topics_line": 127,
+  "predicate_type": "政体性质评价二分＋术语语义漂移审计（异轴评价极化·评价层份额假任务＋义项偷渡）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1义项诊断更换（乌托邦取广义→撤回异轴可同真→改评价份额假任务→命题未成形）",
+    "M2人物层义项对齐（撤回影响力对神权零份额绝对化，宽义正份额/严格义零份额）",
+    "M3引入Watt说切断纪律严苛→整体专制推理桥（停圣餐双重定性）",
+    "M4第三集群非换壳判据（经验内容连续≠所指命题保留）",
+    "M5自标签降格（纪律型宗教共和国降为描述性短语非政体类型标签）",
+    "M6双端品牌解释层拆事实层留证据强度表",
+    "M7可失败判据结构性＋档案实质排除双重负证"
+  ],
+  "load_bearing_corrections": ["M1义项诊断更换", "M2人物层义项对齐", "M3 Watt切断推理桥", "M4第三集群非换壳判据"],
+  "challenger_final": "无新问题，可结案（八问全获回应：乌托邦义项/自标签抽测/人物层矛盾/Watt冲击/纠偏具体化/可失败判据/换壳/增量定性）",
+  "distinguishing_from_prior_sessions": {
+    "session_117": "同维度双向幅度偏转（同一属性夸大端与缩小端反向）——本案异轴评价极化＋术语层，结构相反",
+    "session_111": "制度起源异谓词错置（含蕴⊥生成）——本案评价层份额假任务，对象不同",
+    "session_116": "个体内在动机权重份额假任务——本案评价单位份额假任务，缺失单位类型不同",
+    "session_86": "经典身份转换⊥原意术语漂移——本案政体评价术语宽窄义漂移，对象不同",
+    "session_119": "运动性质归属（一场过程属何性质）——本案一政体的术语义项＋评价极化，对象不同",
+    "case_45_cluster": "双极品牌化/双端品牌同拆只覆盖品牌层——本案覆盖评价层＋术语层，品牌工具仅换轴复用"
+  },
+  "judge": {
+    "frame_confidence": "高度可能（序数·未校准·非贝叶斯后验·针对分层框架非具体断言）",
+    "net_answer": "分层混合对象：世俗共和议会掌权＋社会高度宗教化＋高强度含挽回功能的属灵纪律＋加尔文道德权威；严格义神权近证伪、宽义神治仅信仰理解层成立；乌托邦/专制异轴不可压单值",
+    "ladder": "政体性质分层判定阶梯（术语层/制度权力层/纪律实践层/人物地位层/评价层/史学品牌层）——非新第三条归属阶梯，以专项六步入库"
+  },
+  "methodology_increment": {
+    "residual_number": 57,
+    "carrier": "判据簇·非新轴不新建case·新建薄reference·与盖伦案及第56次配对·措辞不标教科书级",
+    "true_residual": "同一共同体被异轴评价极化＋核心术语语义漂移复合结构（评价层份额假任务＋义项偷渡合一登记）",
+    "reference_created": ".agents/skills/truth-discovery/references/evaluation-polarization-term-drift-audit.md",
+    "case_value": "22/25",
+    "l8_ruling": "六路新建vs薄并入分歧——采纳新建薄reference（与双向幅度偏转结构相反、与异谓词家族题型错配，薄并入会污染两族核心逻辑，依第48-50/53/54场先例，须真薄）；案例价值取沉淀审查22/25；残差计数六路一致第57次"
+  },
+  "closure": {
+    "topics_mark": "第127行标✅，头部计数120→121",
+    "conclusion_file": "debates/conclusions/calvin-geneva-theocracy-utopia-or-despotism.md",
+    "readme": "已结案128→129，追加结案行＋4条标签说明",
+    "inquiry_log": "+1条需求记录"
+  }
+}
