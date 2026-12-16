@@ -1,0 +1,55 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 134,
+  "date": "2026-12-17",
+  "topic": "牛顿的\"苹果落地\"故事是史实还是晚年自我神话化？",
+  "slug": "newton-apple-story-factuality-vs-self-mythologization",
+  "domain": "科学优先权争议",
+  "topics_line": 134,
+  "predicate_type": "单一事件史实性审计（当事人晚年自述型·因果方向永久待证＋符号化压缩·对沉默型方向反转）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 E4/E5 同柱（证据同源不可分·命题逻辑可分·禁讲述行为高分回流内容）",
+    "M2 删除'朴素弱于编造'弱否定充电",
+    "M3 符号化压缩 A 级包装事实下作用因果层 E6",
+    "M4 因果方向 α/β 三可失败判据 fc-α1/β1/α2 全不可得→永久待证（动承重核心）",
+    "M5 E3 置信度下修为低（相容待核）"
+  ],
+  "challenger_key_findings": [
+    "设闸必答：砸头 vs 苹果落地＋触发思考证据结构同源·封死'承认小错坚持大结论'退守",
+    "E4/E5 同源不可分：讲述行为与讲述内容同一批证据、切出高分是观察行为≠观察陈述镜像",
+    "α/β 因果方向双刃：真触发 vs 事后回填起点无判据（本场最深追问）"
+  ],
+  "methodology_increment": {
+    "residual_count": 61,
+    "type": "判据簇·薄并入判据十八·非新轴·不新建case/reference",
+    "core": "因果方向永久待证（α/β双刃＋fc-α1/β1/α2三可失败判据·方法性不可得·双向禁越闸）＋当事人晚年自述型（对第120场沉默型方向反转）＋符号化压缩（A级包装事实下作用因果层）",
+    "case_value": "21/25",
+    "reference_decision": "L8主责裁决采纳沉淀审查薄并入 religious-origin-narrative-dual-track-audit.md 判据十八（同族方向反转·对象族同一·骨架可借·防碎片化），驳回Judge初拟新建与四路并入priority-dispute（异质会污染先后裁决主线）"
+  },
+  "verdict": "假二分＋命题未成形→分层混合对象：自然事件合理偏强·被观察相容待核·自述事实合理（三证同源并一柱）·内容相容待核·因果方向永久待证·当场顿悟过度宣称（符号化压缩）·砸头零正份额·理论真因二十余年累积A/S另账·纪念物品牌化。框架高度可能（序数·针对框架）",
+  "judgment_tags": ["假二分已破", "命题未成形", "相容待核", "因果方向永久待证", "过度宣称", "零正份额", "同源互证谬误", "符号化压缩", "品牌化", "价值另账"],
+  "conclusion_file": "debates/conclusions/newton-apple-story-factuality-vs-self-mythologization.md"
+}
