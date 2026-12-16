@@ -1,0 +1,56 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 124,
+  "date": "2026-12-16",
+  "topic": "微积分发明优先权——牛顿与莱布尼茨谁先发明？",
+  "slug": "calculus-priority-newton-leibniz",
+  "domain": "科学优先权争议",
+  "topics_line": 133,
+  "predicate_type": "优先权谓词未成形（发明五义复合＋P2单基线＋P1记载≠发现）＋裁决自证零份额＋独立共同发明",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 层内分期二维表（谓词×时间二维拆解）",
+    "M2 功劳归属修正（莱布尼茨记号标准化原创归位）",
+    "M3 范式依赖零回流（后世范式不回投优先权判定）",
+    "M4 禁聚合硬禁令（五义不可聚合成单一赢家）"
+  ],
+  "challenger_key_findings": [
+    "发明五义复合谓词偷渡（概念/算法/发表/记号/传播压成一词）",
+    "P2 单基线伪精确（两根时间轴压成一根）",
+    "1712 皇家学会裁决＝当事方自证零独立份额",
+    "法律标准越界冒充科学标准（剽窃已裁是误读）"
+  ],
+  "methodology_increment": {
+    "residual_count": 60,
+    "type": "判据簇·新建薄reference·非匀质套用",
+    "core": "R1谓词分词→单赢家非法（序位版）＋R2裁决自证零份额＋功劳归位窄宽剪切＋R3法律≠科学双法庭闸",
+    "case_value": "23.5/25",
+    "reference_decision": "L8主责裁决采纳新建 references/priority-dispute-audit.md（科学优先权对象族在既有reference无主场，薄并入污染宿主；驳回Reasoner不新建主张）"
+  },
+  "verdict": "命题未成形→分层混合对象：牛顿概念/算法先（1664–66 A/S）、莱布尼茨发表/记号/传播先（1684/86 A/S）不可压单一赢家；1712裁决自证零份额；正面内核＝独立共同发明累积—接力过程簇。框架高度可能（序数·针对框架）",
+  "judgment_tags": ["命题未成形", "单基线伪精确", "记载≠发现", "裁决自证零份额", "法律≠科学标准", "独立共同发明", "累积发明", "双端品牌化", "功劳归位"],
+  "conclusion_file": "debates/conclusions/calculus-priority-newton-leibniz.md",
+  "publish_note": "L9 git 发布于下一轮唤醒补跑（本场 L1–L8 完成后会话中断）"
+}
