@@ -1,0 +1,81 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 127,
+  "date": "2026-12-17",
+  "topic": "进化论——达尔文与华莱士的贡献应如何分配？",
+  "slug": "darwin-wallace-contribution-allocation",
+  "domain": "科学优先权争议",
+  "topics_line": 136,
+  "predicate_type": "贡献份额分配审计（份额假任务新变体·并集谬误·并集⊥分割→总量本体不存在＋分配主体缺位＋事实⊥规范双问·对第124场先后§二、第126场来源§六正交第三问）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 独立硬核分界：从笼统A/S升级为高度可能近已确认，给第126场观察等价降档的S级实物手稿分界理由（动承重）",
+    "M2 并集谬误定性：从悬置候选落定为份额假任务家族新变体·判据簇·薄增量，现场抽掉测试六轴二选一给死（动承重）",
+    "M3 不可通约证明：从笼统六义不同收紧为两组具体不可加总证明并诚实标注非全面不可比（动承重）",
+    "M4 阴谋强版本逐条定级表、承认证据强度不对称（配套）",
+    "M5 规范闸三段显式化（配套）"
+  ],
+  "challenger_key_findings": [
+    "份额假任务预设可加总总量、两人贡献是并集非分割（核心质疑）",
+    "逼现场抽掉测试、识破全接受后增量被放水风险",
+    "双端品牌共享零和份额观、证据强度不对称须如实标注",
+    "窄宽命题剪切：同意缺位A级事实⊥阴谋宽命题，压信说已证伪仍流通"
+  ],
+  "verdict_layering": {
+    "可证伪硬核": "两人各自独立：A/S（S级实物手稿＋时间锚＋邮运研究），高度可能近已确认，比第126场高一档（承重）",
+    "六维事实账": "机制原创并集/证据体系达尔文压倒性A-S/机制细节互补不可通约/人类纳入各归各/发表传播分层/命名归名华莱士让渡——逐维给账禁加权总贡献",
+    "林奈事件账": "窄命题同意缺位A级成立 vs 宽命题阴谋剽窃强版本近证伪；弱版本记忆中心化D/B接受史层对1858归属零正份额",
+    "规范账": "应如何分配荣誉＝价值判断另账不答，证据量≠贡献大跨轴零份额",
+    "正面内核": "独立双重发现分层因果过程簇（贡献是并集不是分割）"
+  },
+  "methodology_increment": {
+    "residual_count": 63,
+    "type": "判据簇·非新轴·薄并入",
+    "landing": "references/priority-dispute-audit.md §七（贡献份额分配审计：并集谬误＋分配主体缺位＋事实⊥规范双问）",
+    "case_value": "23/25",
+    "paired_with": ["盖伦案", "第60次残差", "第61次残差", "第62次残差"],
+    "skill_updates": ["判断标签+2", "常见红旗+第63次", "参考入口表§七摘要"],
+    "role_sync": {
+      "collector": "话题来源行＋审核细则（贡献份额分配亚型·并集谬误）",
+      "challenger": "0真新红旗＋8换轴注记",
+      "reasoner": "第63次薄增补4点（并集谬误判定/强度分档/事实规范/种差vs换皮）",
+      "judge": "1新标签＋0新专项步骤（六步换轴）＋0阶梯",
+      "optimizer": "增量类型行＋审查维度＋元事件63＋L8裁决留痕"
+    }
+  },
+  "consensus": {
+    "optimizer_routes_aligned": false,
+    "residual_count_unanimous": 63,
+    "landing_dispute": "Reasoner主张薄并入§六 vs 五路主张新增§七",
+    "l8_ruling": "采纳新增§七（§六为第62次因果来源专属主题闭合、塞入会污染主线、无法钉死三问并列设闸）；Reasoner『真残余不得吞没须实薄』纪律保留",
+    "no_new_reference_dispute": true
+  },
+  "closure": {
+    "topics_marked": "126→127",
+    "conclusions_readme": "134→135",
+    "inquiry_log": "+1条需求记录"
+  },
+  "execution_mode": "automation（WorkBuddy recurring）·单会话内L7六路用子智能体并行·其余逐步执行"
+}
