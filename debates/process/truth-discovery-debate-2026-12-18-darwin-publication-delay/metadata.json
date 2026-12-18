@@ -1,0 +1,91 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 128,
+  "date": "2026-12-18",
+  "topic": "达尔文是否延迟发表《物种起源》以规避争议？",
+  "slug": "darwin-publication-delay",
+  "domain": "科学优先权争议",
+  "topics_line": 137,
+  "predicate_type": "发表时序归因审计（延迟三义分词＋规范基线不可得·命题未成形＋史学史建构层＋空档无订名／时序外衣二分·对第124场先后§二、第126场来源§六、第127场份额§七正交第四问）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 延迟三义分词＋三基线逐条给账（动承重）",
+    "M2 恐惧证据分档＋强弱不对称如实标注＋应有而无负证双向设闸（动承重）",
+    "M3 史学史建构层＋解构≠取消空档＋分场域双向闸（动承重·本场核心增量）",
+    "M4 三动机类并释＋份额假任务＋双端品牌（配套）",
+    "M1′ 撤回『按计划推进＝无延迟』事实裁决→空档中性事实＋两件外衣皆非事实本身（第二轮动承重）",
+    "M2′ 补记 Richards/Bowlby A级七人通信网证据并按方向双刃折价→落点选择性公开（第二轮动承重）",
+    "M3′ 谓词分域→对象分裁＋跨域弱相容线索B⁻（不发货不归零）＋上行/下行双向闸（第二轮动承重）"
+  ],
+  "challenger_key_findings": [
+    "自述循环：基线1/2依赖当事人自述，用自证给自己设尺子再让其及格",
+    "Richards A级七人通信网证据漏记，反向沉默D级被高估、强弱账漏记对方一栏",
+    "换壳：『延迟』建构被拆后『按计划』作为同一空档外衣回流",
+    "分拆即免责：谓词分域可能把不利证据赶到人类起源域外"
+  ],
+  "verdict_layering": {
+    "可证伪硬核": "1837–1859约22年客观空档＝A/S中性事实（无订名），不自带延迟或按计划评价",
+    "谓词合法性": "延迟命题未成形（三义未分＋规范基线不可得＋规避宾语缺位）；否定式『无延迟』仍预设框架合法=框架内充电",
+    "史学史层": "延迟叙事1940s成型1948集齐要素·归因时点错配＋比较范畴自证·解构叙事≠取消空档（第三端虚无陷阱设闸）",
+    "通信公开层": "选择性公开（同行核心圈vs公众权威）·方向双刃折价·两端完全秘密/毫无顾虑同降档",
+    "动机层": "三动机类并释·份额假任务·动机不定罪·规避争议B⁻相容偏强假说弱于护照·反向A硬与正向B软不对称收窄仍存",
+    "跨域线索层": "人类起源明确推迟自述给物种理论域B⁻相容，不发货不归零＋上/下行双向闸",
+    "分场域层": "学术场仍在竞/公共场神话活跃，各给账不穿透",
+    "规范层": "是否本应更早发表＝价值判断另账不答，证据量≠动机强度",
+    "正面内核": "长期分层发表时序过程簇（贝格尔号出版计划→藤壶专著→证据与理论完备→1858华莱士触媒加速·期间选择性公开）"
+  },
+  "methodology_increment": {
+    "residual_count": 64,
+    "type": "判据簇·非新轴·薄·一处合一·新增§八",
+    "landing": "references/priority-dispute-audit.md §八（发表时序归因审计：规范基线不可得＋空档无订名＋时序外衣二分＋跨域/分场域双向闸）",
+    "case_value": "21/25",
+    "paired_with": ["盖伦案", "第60次残差", "第61次残差", "第62次残差", "第63次残差"],
+    "true_residual": "规范时间基线不可得→命题未成形＋空档无订名／时序外衣二分（抽掉后§二/§六/§七无主场）",
+    "exchange_axis_not_counted": ["延迟三义的分词动作本身", "史学史建构层", "选择性公开", "跨域B⁻线索", "分场域双向闸"],
+    "skill_updates": ["判断标签+1", "常见红旗+1", "参考入口表§八摘要", "反模式+1"],
+    "role_sync": {
+      "collector": "话题来源行＋审核细则（发表时序归因亚型·基线方法性不可得·被解释对象晚近建构）",
+      "challenger": "0真新红旗＋6组换轴注记",
+      "reasoner": "0新证据模式＋1薄纪律（命题未成形时否定式亦非法）",
+      "judge": "0新标签＋0新专项步骤＋0阶梯＋六步换轴＋L8裁决留痕",
+      "optimizer": "增量类型行＋审查维度＋元事件64＋L8裁决留痕"
+    }
+  },
+  "consensus": {
+    "landing_unanimous": true,
+    "landing": "新增 priority-dispute-audit.md §八（与§二/§六/§七并列的科学优先权正交第四问）",
+    "no_new_reference_dispute": true,
+    "residual_count_unanimous": 64,
+    "qualification_dispute": "沉淀审查/Collector/Challenger/Reasoner/自检判第64次非零薄残差 vs Judge路判零真新残差·四问谱系收口",
+    "l8_ruling": "采纳非零薄残差（一处合一）——两处真残余在§二/§六/§七无主场且抽掉后仍在；Judge路角色层0新标签/0新步骤/0阶梯、Challenger 0真新红旗、Reasoner 0新证据模式同时采纳；措辞纠正为『新增§八』（非『薄并入§八』）",
+    "case_value_source": "沉淀审查唯一逐五维自扣打分21/25"
+  },
+  "closure": {
+    "topics_marked": "127→128",
+    "conclusions_readme": "135→136",
+    "inquiry_log": "+1条需求记录"
+  },
+  "execution_mode": "automation（WorkBuddy recurring）·单会话内L7六路用子智能体并行·L8主责裁决汇总落盘·其余逐步执行"
+}
