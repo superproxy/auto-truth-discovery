@@ -1,0 +1,90 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 129,
+  "date": "2026-12-18",
+  "topic": "拉马克的\"用进废退\"是否被后世过度简化与贬低？",
+  "slug": "lamarck-use-disuse-reception-distortion",
+  "domain": "科学优先权争议",
+  "topics_line": 138,
+  "predicate_type": "接受端再现保真⊥评价贬低异谓词捆绑审计（简化＝再现保真谓词⊥贬低＝评价谓词·命题未成形＋过度基线不可得·压缩vs机制要件替换＋同刀对称·科学优先权正交五问谱系第五问·对第124/126/127/128场四问正交第五问）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 异谓词分词＋'过度'三基线不可得（动承重·题面命题未成形）",
+    "M2 断尾靶层错位（窄命题A级成立·对原命题零正份额·种质论另账）",
+    "M3 表观遗传概念回灌三阀＋相容待核B⁻（动承重）",
+    "M4 双端品牌同拆＋非品牌化正面内核承诺",
+    "M1′ 取消'交叠处双轴共裁'第三态→两轴分别给账、命题未成形射程收窄为'仅题面捆绑问法非法'（第二轮动承重）",
+    "M2′ '部分失真'中性化为描述三元组（删哪些要件/是否承重/是否改预测）＋确立'是否改变承重机制与可导出预测'为压缩vs实质改变分界（第二轮动承重）",
+    "M3′ 同刀对称撤出种质论解释变量、改三变量同时代重建（思想史相容性/著作可读性/达尔文范式效应）（第二轮动承重·本场核心增量）",
+    "M4′ 兑现非品牌化正面内核三项（分类学贡献正交于机制对错/原著三要件复杂性/问题史延续B⁻）（第二轮动承重）"
+  ],
+  "challenger_key_findings": [
+    "同刀对称：推理者用种质论（20世纪初）解释19世纪贬低，与'表观遗传平反论'犯同一归因时点错配——真正承重一击，迫使M3′撤出该变量",
+    "换壳检测：'交叠处双轴共裁'变相恢复统一值、'部分失真'把'过度简化'换皮偷渡回评价框架",
+    "轴内主场：'再现保真⊥评价贬低'捆绑结构在既有接受端评价放大轴（只处理评价单一谓词）无完整主场，是真残余而非换轴复用"
+  ],
+  "verdict_layering": {
+    "命题合法性": "简化（再现保真谓词）⊥贬低（评价谓词）异谓词捆绑、可同真可反向→命题未成形；'过度'三基线皆退化→比较范畴自证、禁否定式充电",
+    "再现轴核心": "以'是否改变承重机制与可导出预测'分教学压缩vs机制要件替换；教科书'长颈鹿伸脖'漫画把'内在趋于完善的力量'替换为'主观意愿努力'、丢神经/体液中介＝实质改变（描述性结构判断非贬词）、幅度序数化禁百分比",
+    "断尾实验层": "魏斯曼断尾21代窄命题'人为损伤不遗传'A级成立、对拉马克原命题零正份额（靶层错位：代理靶≠目标对象）",
+    "同刀对称层": "批评表观遗传'平反'时点错配却自己用种质论解释19世纪贬低→撤出改三变量同时代重建，两端同罚",
+    "评价轴分场域": "学术场持续承认无脊椎动物学奠基与术语创制A/B／公共场压缩失败者漫画＋李森科连坐污染B/C/D/E，各给账不穿透、强度不对称如实标注、动机不定罪",
+    "平反层": "表观遗传跨代效应给相容线索B⁻、命中概念回灌三阀（语境剥离/精度跃迁/方向检测）、不构成平反证书亦不归零",
+    "品牌层": "失败者vs被平反先知共享'单一固定内涵可被单一判决确定真伪'前提同拆不折中、拆后禁推虚无第三端",
+    "规范层": "教科书该不该讲漫画/该不该平反＝价值判断另账不答",
+    "正面内核": "可判历史过程簇（提出三要件理论→分类学贡献学术场持续承认→机制要件公共场压缩替换/学术场范式替代→'环境诱导可遗传改变'问题以新机制延续、未获平反亦未归零）"
+  },
+  "methodology_increment": {
+    "residual_count": 65,
+    "type": "判据簇·非新轴·一处合一·薄并入新增§七",
+    "landing": "references/reception-side-evaluative-amplification-audit.md §七（接受端再现保真⊥评价贬低异谓词捆绑审计：压缩vs机制要件替换＋同刀对称）",
+    "case_value": "21/25",
+    "paired_with": ["盖伦案", "第60次残差", "第61次残差", "第62次残差", "第63次残差", "第64次残差"],
+    "true_residual": "接受端再现保真极＋压缩vs实质改变分界（是否改变承重机制与可导出预测）＋同刀对称纪律（抽掉后第56/58/117/121/111/128场无主场）",
+    "exchange_axis_not_counted": ["异谓词捆绑骨架", "过度基线不可得/比较范畴自证", "靶层错位零份额", "分场域双向闸", "概念回灌三阀", "相容待核B⁻", "双端品牌同拆", "动机不定罪/价值另账"],
+    "skill_updates": ["判断标签+3", "常见红旗+1", "参考入口表§七摘要+1", "反模式+2"],
+    "role_sync": {
+      "collector": "话题来源行＋审核细则（正交第五问·落点按L8纠正为reception-side §七）",
+      "challenger": "0真新红旗＋6组换轴注记",
+      "reasoner": "0新证据模式＋2薄纪律（描述三元组中性化纪律＋同刀对称纪律）",
+      "judge": "1新标签（压缩vs实质改变）＋0新专项步骤＋0阶梯＋8换轴",
+      "optimizer": "增量类型行＋审查维度＋元事件65＋L8裁决留痕"
+    }
+  },
+  "consensus": {
+    "residual_count_unanimous": 65,
+    "case_value_unanimous": "21/25（沉淀审查唯一逐五维自扣）",
+    "landing_dispute": "沉淀审查/Optimizer自检主张薄并入reception-side §七 vs Collector/Judge主张并入priority-dispute §九（正交第五问）",
+    "l8_ruling": "采纳薄并入 reception-side-evaluative-amplification-audit.md §七（4:2），驳回priority-dispute §九——理由：领域归属≠方法论落点，priority-dispute §二/六/七/八皆归属裁决谓词、主体为'发现本身的归属'，本题主体为'归属已确定理论的后世再现与评价'，塞入污染归属裁决主线（承第61场牛顿苹果案先例）；本轴判据1'事实⊥评价正交双问'本即'再现⊥评价'骨架、把描述极从生产端事实细化为接受端再现属同族深化、非结构相反（区别第63/64场归属裁决家族内部新增§七/§八）",
+    "role_layer_conclusions_kept": "Judge 1新标签＋Challenger 0真新红旗（6换轴）＋Reasoner 0新证据模式（2薄纪律）＋Collector话题行（落点纠正）",
+    "no_new_reference_dispute": true
+  },
+  "closure": {
+    "topics_marked": "128→129",
+    "conclusions_readme": "136→137",
+    "inquiry_log": "+1条需求记录"
+  },
+  "execution_mode": "automation（WorkBuddy recurring）·单会话内L7六路用子智能体并行·L8主责裁决汇总落盘·其余逐步执行"
+}
