@@ -1,0 +1,88 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 130,
+  "date": "2026-12-18",
+  "topic": "孟德尔的遗传学发现是否被当时科学界故意忽视？",
+  "slug": "mendel-neglect-deliberate-ignored",
+  "domain": "科学优先权争议",
+  "topics_line": 139,
+  "predicate_type": "接受端忽视／压制归因审计（忽视五义分词＋施动者缺位否定式收口＋沉默举证双型分账＋传播⊥理解正交＋规范性回填vs解释性回填·科学优先权正交第六问·对第124/126/127/128/129场五问正交第六问）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 忽视五义分词＋'故意'施动者缺位→命题未成形（动承重）",
+    "M2 沉默举证双型分账：应有而无B⁻弱否定⊥方法性不可得零份额（动承重）",
+    "M3 传播⊥理解正交＋共因不可分→N4由强降序数中（动承重）",
+    "M4 否定式收口为'未在1866–1900共同体生态中被有效采用／理解'（动承重）",
+    "M5 受益审计升格条件（内部文件改变证据取舍→接受史层正份额、事实层零）",
+    "M6 撤回序数0.86与'罕见文体'同一理由两用，只保留弱否定合法用途（自我推翻）"
+  ],
+  "challenger_key_findings": [
+    "施动者缺位：'科学界故意'无施动者／时点／程序，关系谓词不适用→否定式收口，禁换施动者名或'无答案'两逃",
+    "同刀对称：禁止用1900后建构叙事回灌1866–1900同时代接受端，两端同罚",
+    "回填区分存在真残余：既有工具只部分吸收，无'以谓词类型可证伪性差异划两型分界'的完整判据"
+  ],
+  "verdict_layering": {
+    "命题合法性": "忽视五义互斥＋故意施动者／时点／程序三要素缺位＋内心不可直证→命题未成形；禁统一verdict、禁折中配比、禁'举证不能即结案'、禁'分拆即免责'",
+    "N1传播层": "完全未传播近证伪（会刊交换100+机构、40单行本）→有限传播A；'充分传播'亦过度宣称",
+    "N2引用层": "引用稀少成立B⁻序数强；同期杂交文献引用基线不可得→幅度序数化禁百分比伪精确",
+    "N4理解层": "极少读者理解到最窄最小命题；与传播面窄共因不可分、权重不可分配→序数中；Focke 1881引18次同时是N1反证与N4正证",
+    "沉默分账层": "Nägeli 1884巨著沉默＝应有而无B⁻弱否定、只阻升格、限个体层；多数读者内心＝方法性不可得、零份额、举证在主张方",
+    "个体层": "Nägeli回避引用＋1884沉默经判据检验落'中性的判断分歧＋认识论上正当的学术谨慎'；'冷处理'标签撤回；α山柳菊反证解释比β故意压制更省备但只作解释排序不下行",
+    "共同体故意层": "谓词不适用；动机零份额；分布式生态无中央机构可承载'故意'",
+    "史学史层": "'35年'＝P1记载≠发现＋P2单基线伪精确E；'1900后回溯建构'降为待证假说（无最早出处锚＋罕见文体两用）；正统与修正派双端品牌同拆、禁推虚无第三端",
+    "规范层": "教科书该不该讲、该不该平反＝价值另账不答",
+    "正面内核": "最强解释框架，非可证事实簇（有限传播→极少理解〔共因不可分〕→1900后被某群体纳入谱系叙事〔时点待证〕）；序数中—高仅针对框架"
+  },
+  "methodology_increment": {
+    "residual_count": 66,
+    "type": "判据簇·非新轴·一处合一·新增§八（非薄并入§八）",
+    "landing": "references/reception-side-evaluative-amplification-audit.md §八（接受端忽视／压制归因审计：忽视五义分词＋施动者缺位否定式收口＋沉默举证双型分账＋规范性回填vs解释性回填；正交第六问）",
+    "case_value": "22/25",
+    "paired_with": ["盖伦案", "第60次残差", "第61次残差", "第62次残差", "第63次残差", "第64次残差", "第65次残差"],
+    "true_residual": "一处合一＝规范性回填vs解释性回填的谓词类型可证伪性分界（元层约定＋M10条件式＋fc-α/β＋四方对称）＋沉默举证双型分账＋施动者缺位否定式收口；抽掉测试四组各只部分吸收、无一完整吸收",
+    "exchange_axis_not_counted": ["忽视五义分词骨架", "比较范畴自证", "双端品牌同拆", "动机不定罪／价值另账", "幅度序数化禁小数", "靶层错位", "相容≠核对", "第三端虚无设闸", "可失败判据"],
+    "skill_updates": ["判断标签+3", "常见红旗+1", "参考入口表§八摘要+1", "反模式+1"],
+    "role_sync": {
+      "collector": "话题来源行＋审核细则（第66次薄同步）",
+      "challenger": "0真新红旗＋7组换轴注记（科学优先权家族连续第六场红旗层饱和）",
+      "reasoner": "0新证据模式＋1真薄纪律（回填处置的可证伪性分界：谓词类型定globally禁vs B级假说允许）",
+      "judge": "0新标签＋0新专项步骤＋0阶梯补档＋14换轴＋漏检纠正（规范主张谓词不适用已覆盖规范回填半边）",
+      "optimizer": "增量类型行＋审查维度＋元事件66＋L8裁决留痕"
+    }
+  },
+  "consensus": {
+    "residual_count_unanimous": 66,
+    "case_value": "22/25（沉淀审查唯一逐五维自扣：冗余1＋抽象1＋射程1）",
+    "landing_dispute": "无（六路一致主张新增 reception-side §八；第64场'薄并入§八'措辞教训已规避）",
+    "dispute_resolved_by_l8": "Judge路判'回填两型区分＝换轴复用'vs沉淀审查/Reasoner/Optimizer判'真薄增量'：采纳Judge漏检纠正（规范主张谓词不适用已覆盖规范半边、须列吸收源防虚计），但不推翻第66次残差（解释半边仍无完整主场）；角色层计数不强求一致",
+    "no_new_reference_dispute": true
+  },
+  "closure": {
+    "topics_marked": "129→130",
+    "conclusions_readme": "137→138",
+    "inquiry_log": "+1条需求记录"
+  },
+  "execution_mode": "automation（WorkBuddy recurring）·单会话内L7六路用子智能体并行·L8主责裁决汇总落盘·其余逐步执行"
+}
