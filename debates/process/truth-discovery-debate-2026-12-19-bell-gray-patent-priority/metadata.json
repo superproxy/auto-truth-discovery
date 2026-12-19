@@ -1,0 +1,87 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "session": 131,
+  "date": "2026-12-19",
+  "topic": "电话发明——贝尔与格雷谁先提交专利申请？",
+  "slug": "bell-gray-patent-application-priority",
+  "domain": "科学优先权争议",
+  "topics_line": 140,
+  "predicate_type": "先后序位审计（比较项异质＋多基线伪精确＋法域基线自废·科学优先权正交第七问·对第124/126/127/128/129/130场六问正交第七问）",
+  "steps_completed": 14,
+  "step_artifacts": [
+    "steps/1-collector_search.md",
+    "steps/2-challenger_round_1.md",
+    "steps/3-reasoner_round_1.md",
+    "steps/4-challenger_round.md",
+    "steps/5-reasoner_round.md",
+    "steps/6-challenger_loop.md",
+    "steps/7-judge_summary.md",
+    "steps/8-optimizer_finalize.md",
+    "steps/9-git_publish.md"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题",
+  "concurrency": 6,
+  "optimizer_parallel_substeps": [
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self"
+  ],
+  "reasoner_corrections": [
+    "M1 提交谓词分词(a完整申请/b caveat/c任何文书)→比较项异质·严格读法无对称比较类（动承重）",
+    "M2 五基线×先者表＋禁计数当加权，基线按谓词分三组跨组不可加总→无统一先者（动承重）",
+    "M3 法域基线自废登记为§二新注记点（first-to-invent使提交先后零份额·与§三.4并列）（动承重）",
+    "M4 正面内核重写为中性过程簇、显式切割'正当在先'暗示（动承重·本轮核心）",
+    "M5 E8靶层错位隔离→对本题零正份额、移出证据表（动承重）",
+    "M6 法域自废→因果切割纪律：'早两小时险胜'降已证伪因果宣称（配套纪律）"
+  ],
+  "challenger_key_findings": [
+    "比较项异质：Bell完整申请vs Gray caveat占位文书非同类，严格读法下比较类不对称",
+    "法域基线自废：first-to-invent使提交先后对授权零份额，民间'早两小时致胜'因果故事被E3+E9证伪",
+    "靶层错位：E8水银杯是代理靶，对'谁先提交'零正份额；正面内核是否偷渡先在暗示的元问题"
+  ],
+  "verdict_layering": {
+    "事件锚": "1876.2.14两文书同日递交USPTO（Bell完整申请第5号／Gray caveat第39号）A/S已确认",
+    "谓词层": "提交三义：a完整申请=Bell唯一主体／b caveat=Gray唯一主体／c任何文书=同日需基线；比较项异质→严格读法无对称比较类",
+    "基线层": "组Ⅰ递交流程（时钟-Gray先／费用入账-Bell先／送审-Bell先）／组Ⅱ申请日锚（公证-Bell先）／组Ⅲ构思锚（E8-Bell先·属发明非提交移出）；跨组不可加总→无统一先者",
+    "法域层": "first-to-invent使提交先后对授权零份额·法域基线自废；'早两小时险胜'=已证伪因果宣称（法条+E9放弃预告联合反证）",
+    "裁决层": "专利174,465归Bell法律层已确认、对科学归属零独立份额；Wilber 1886宣誓书利益污染使保管链降为相容待核",
+    "靶层": "E8(1875.2.25水银杯)对本题零正份额（靶层错位）、仅解释审查流程事件",
+    "动机层": "受贿叙事限'保管链可靠性'窄用途、动机不定罪、不外推第141题剽窃；IEEE 2020 Brown三组独立证据判未剽窃",
+    "包装层": "双端品牌（唯一天才vs被窃天才共享'单一递交事件决定单一赢家'错误前提）同拆、价值另账",
+    "正面内核": "1870s电气通信生态多发明家沿声电转换共享问题各自推进、以不同专利进入策略于2.14同日递交的中性分层过程簇，切割'正当在先'、无单一赢家"
+  },
+  "methodology_increment": {
+    "residual_count": 67,
+    "type": "判据簇·非新轴·两处合一·薄并入（不新建case/reference）",
+    "landing": "references/priority-dispute-audit.md §二.6（比较项外延对称性／比较项异质）＋§三.5（法域基线自废＋民间因果故事证伪纪律）",
+    "case_value": "21/25",
+    "paired_with": ["盖伦案", "第60次残差", "第61次残差", "第62次残差", "第63次残差", "第64次残差", "第65次残差", "第66次残差"],
+    "true_residual": "两处合一：①比较项异质（comparison-class asymmetry：两造做异类动作→谓词分词前置比较项外延对称性审查）；②法域基线自废（self-disqualifying legal baseline：一条基线在本域内被法域标准自我作废→派生民间因果故事证伪＋正面内核切割正当在先纪律）；抽掉测试八行各只部分吸收、无一完整吸收",
+    "exchange_axis_not_counted": ["谓词三义分词", "五基线伪精确P2", "单赢家非法", "裁决法律层有效对科学归属零份额", "E8靶层错位", "双端品牌同拆", "动机不定罪", "相容待核", "价值另账", "正面内核过程簇"],
+    "skill_updates": ["判断标签+2", "常见红旗+1", "参考入口表§二.6/§三.5摘要", "反模式+1"],
+    "role_sync": {
+      "collector": "话题来源行＋审核细则（第67次）",
+      "challenger": "0真新红旗＋7组换轴注记（科学优先权家族连续第七场红旗层饱和）",
+      "reasoner": "0新证据模式＋2薄纪律（比较项外延对称性审查／法域基线自废→因果切割）",
+      "judge": "0新标签＋0新专项步骤＋0阶梯补档＋16换轴（换轴复用第124场六步）",
+      "optimizer": "增量类型行＋审查维度＋元事件67＋L8主责裁决留痕"
+    }
+  },
+  "consensus": {
+    "residual_count_unanimous": 67,
+    "case_value": "21/25（沉淀审查唯一逐五维自扣：辩论迭代1＋密度边界1＋薄增量1＋射程1）",
+    "landing_dispute": "无（六路一致主张薄并入priority-dispute-audit.md §二.6＋§三.5；无新建reference/case分歧）",
+    "dispute_resolved_by_l8": "Judge路主张角色层零新增标签/步骤/阶梯（16换轴复用第124场六步）与其余五路不冲突（判据簇落reference、角色层零新增是既有discipline）；L8采纳，真增量全部落reference＋SKILL最小配套＋Collector话题行＋Reasoner 2薄纪律＋Optimizer增量类型/审查维度/元事件；角色层计数不强求一致",
+    "no_new_reference_dispute": true
+  },
+  "closure": {
+    "topics_marked": "130→131",
+    "conclusions_readme": "138→139",
+    "inquiry_log": "+1条需求记录"
+  },
+  "execution_mode": "automation（WorkBuddy recurring）·单会话内L7六路用子智能体并行·L8主责裁决汇总落盘·其余逐步执行"
+}
