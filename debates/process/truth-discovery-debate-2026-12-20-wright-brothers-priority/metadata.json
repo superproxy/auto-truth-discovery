@@ -1,0 +1,69 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "飞机发明——莱特兄弟的优先权是否无可争议？",
+  "session": 136,
+  "date": "2026-12-20",
+  "domain": "科学优先权争议",
+  "orthogonal_index": 12,
+  "head_start": "fb5df50",
+  "status": "completed",
+  "steps_executed": [
+    "collector_search",
+    "challenger_round_1",
+    "reasoner_round_1",
+    "challenger_round",
+    "reasoner_round",
+    "challenger_loop",
+    "judge_summary",
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self",
+    "optimizer_finalize",
+    "debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "conclusion": {
+    "verdict": "命题未成形（优先权多义/飞机功能性门槛/无可争议是共识状态谓词）；描述性无可争议已证伪、制度性无可争议已确认；事实层F近已确认、门槛函数；裁决应然零份额⊥实然高份额双向张力场；Whitehead相容待核",
+    "positive_core": "以三轴气动控制为关键跃迁、以专利与制度加冕为叙事、以百年解构为张力场的分层优先权过程簇",
+    "framework_confidence": "高度可能（序数·针对分层框架）",
+    "file": "debates/conclusions/wright-brothers-priority-undisputed.md"
+  },
+  "methodology_increment": {
+    "index": 72,
+    "type": "判据簇·一处合一·非新轴·新增reference节",
+    "core": "制度建构的共识状态谓词（描述性共识已证伪⊥制度性共识已确认·真值条件被合同从共识事实偷换为制度裁定状态）",
+    "supporting": ["自反性铁证（合同禁止争议＝争议存在证据）", "单制度合同封锁争议（与§九.2多法域加冕方向相反）", "实然账双向张力场＋类型不对称", "制度性不可得可解除vs方法性不可得永久"],
+    "landing": "references/priority-dispute-audit.md §十",
+    "l8_ruling": "采纳新增§十（驳回L7e薄并入§九：正交新问非同族延伸·置§九.2混轴·方向相反污染多法域加冕主线·§九已拥挤）；L7e角色层0新标签＋1换轴注记同时采纳、与reference新增不冲突",
+    "case_value": "22/25",
+    "numbering_ruling": "本场正交第十二问（第135场已占正交第十一问；L8统一修正全过程中误写的正交第十一问）",
+    "differentiation": "与§二谓词分词/§三裁决自证/§九.1功能性门槛/§九.2多法域加冕/第133场§九硬锚反证极/§六.5双向污染钉死分界，各只部分吸收",
+    "pairing": "与盖伦案及第60-71次配对保管"
+  },
+  "role_sync": {
+    "collector": "1话题来源行＋1审核细则（八维度不新增维度仅改判据）",
+    "challenger": "0真新红旗＋5换轴注记（连续第十二场饱和）",
+    "reasoner": "0新证据模式＋1薄纪律（共识状态谓词真值条件偷换审计）",
+    "judge": "0新标签＋0步骤＋0阶梯＋14换轴＋1换轴注记",
+    "optimizer": "增量类型行+1／审查维度检查项+1／元事件第72次／L8留痕",
+    "skill_md": "判断标签+1／常见红旗+1／参考入口§十摘要+1／反模式+1"
+  },
+  "closure": {
+    "topics_count": "135→136",
+    "topics_line": 146,
+    "readme_count": "143→144",
+    "inquiry_log": "+1条需求记录",
+    "git": "PENDING_L9"
+  },
+  "search_anchors": [
+    "1903.12.17 Kitty Hawk 首次持续可控动力飞行（S：实物＋照片＋5见证＋Orville日记，第4次59秒852英尺）",
+    "专利 US 821,393（1903.3.23申请、1906.5.22授权）＝三轴操纵系统（翘翼＋联动方向舵＋前升降舵），图纸为1902滑翔机",
+    "竞争者：Langley Aerodrome A（1903.12.8失败）、Penaud 1871、Lilienthal 1891–96、Whitehead 1901、Santos-Dumont、Ader/Mozhaiskii/Pearse",
+    "史密森尼1914 Langley capable声明→1942认错→1943道歉→1948.11.23合同1美元＋第2(d)条禁止认定更早飞行器",
+    "1914.1联邦法院判莱特胜诉（20%专利费）→Curtiss改兰利机35处→28年专利战→1917罗斯福斡旋专利池"
+  ]
+}
