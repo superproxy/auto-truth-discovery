@@ -1,0 +1,64 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "电灯泡发明——爱迪生与斯旺谁先发明实用电灯？",
+  "session": 134,
+  "date": "2026-12-20",
+  "domain": "科学优先权争议",
+  "orthogonal_index": 10,
+  "head_start": "e8564d2",
+  "status": "completed",
+  "steps_executed": [
+    "collector_search",
+    "challenger_round_1",
+    "reasoner_round_1",
+    "challenger_round",
+    "reasoner_round",
+    "challenger_loop",
+    "judge_summary",
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self",
+    "optimizer_finalize",
+    "debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "conclusion": {
+    "verdict": "命题未成形＋分层混合对象；先者＝门槛函数（T2 Swan先／T3 Edison先）；裁决双账并存",
+    "positive_core": "门槛依赖的先者漂移＋累积发明链上的分层技术跃迁",
+    "framework_confidence": "高度可能（序数·针对分层框架）",
+    "file": "debates/conclusions/edison-swan-practical-lamp-priority.md"
+  },
+  "methodology_increment": {
+    "index": 70,
+    "type": "判据簇·两处合一·非新轴·新增reference节",
+    "core": "功能性门槛谓词（前置过滤门槛＋门槛依赖先者漂移）",
+    "supporting": ["裁决双账并存（应然零份额⊥实然高份额）", "多法域各自加冕"],
+    "landing": "references/priority-dispute-audit.md §九",
+    "case_value": "22/25"
+  },
+  "optimizer_routes": {
+    "skill_review": "第70次非零残差·22/25·新增§九",
+    "collector": "1话题行+1审核细则",
+    "challenger": "0真新红旗+3换轴注记·连续第十场饱和",
+    "reasoner": "0新证据模式+1薄纪律（要件完备性划档）",
+    "judge": "1新标签（门槛依赖的先者漂移）+0步骤+0阶梯+16换轴",
+    "optimizer_self": "1增量类型行+1审查维度+元事件70+L8留痕"
+  },
+  "l8_rulings": [
+    "落点分歧采纳沉淀审查新增§九（驳回薄并入§二.7/§三.6）：谱系一致性／逻辑位置倒置／整体被拆散／§二§三已拥挤",
+    "残差计数第70次六路一致（Judge路笔误第69次已校正）",
+    "案例价值取沉淀审查22/25",
+    "Judge路1新标签经抽掉测试确为标签表空白，采纳",
+    "角色层计数不强求一致"
+  ],
+  "closure": {
+    "topics": "✅ 第144行，头部133→134",
+    "readme": "结案表追加本场行+2条标签说明，计数141→142",
+    "inquiry_log": "+1需求记录",
+    "skill_roles_updated": ["SKILL.md（4处）", "priority-dispute §九", "collector.md", "reasoner.md", "judge.md", "optimizer.md", "challenger.md"]
+  }
+}
