@@ -1,0 +1,69 @@
+{
+  "workflow": "求真辨伪：全流程辩论工作流",
+  "topic": "爱迪生的\"发明工厂\"模式——其名下专利有多少是个人发明？",
+  "session": 135,
+  "date": "2026-12-20",
+  "domain": "科学优先权争议",
+  "orthogonal_index": 11,
+  "head_start": "e8c843c",
+  "status": "completed",
+  "steps_executed": [
+    "collector_search",
+    "challenger_round_1",
+    "reasoner_round_1",
+    "challenger_round",
+    "reasoner_round",
+    "challenger_loop",
+    "judge_summary",
+    "optimizer_skill_review",
+    "optimizer_sync_collector",
+    "optimizer_sync_challenger",
+    "optimizer_sync_reasoner",
+    "optimizer_sync_judge",
+    "optimizer_sync_optimizer_self",
+    "optimizer_finalize",
+    "debate_git_publish"
+  ],
+  "debate_rounds": 2,
+  "loop_exit": "challenger_output contains 无新问题，可结案",
+  "conclusion": {
+    "verdict": "命题未成形＋分层混合对象；代理量错配（可数法律单位测法律归属≠谓词所指认知贡献）；法律确权署名≠品牌化署名三层分界；计量框架盲区",
+    "positive_core": "以工业研究实验室为组织形态、法律署名集中于一人、认知贡献分布于协作生态、核心贡献不可专利的分层发明过程簇",
+    "framework_confidence": "高度可能（序数·针对分层框架）",
+    "file": "debates/conclusions/edison-invention-factory-patent-share.md"
+  },
+  "methodology_increment": {
+    "index": 71,
+    "type": "判据簇·一处合一·非新轴·新增reference节",
+    "core": "代理量错配（份额假任务家族第四变体：有可数法律单位但测量对象≠谓词所指认知贡献）",
+    "supporting": ["法律确权署名≠品牌化署名三层分界", "确权范围膨胀中间地带", "计量框架盲区"],
+    "landing": "references/editor-signature-collaborative-share.md §十一",
+    "l8_ruling": "采纳新增§十一；驳回并入priority-dispute §七（并集型主场方向相反）与新建reference（同族第四变体碎片化）",
+    "case_value": "21/25",
+    "differentiation": "与第115场靶层错位抽掉测试钉死种差（证据打错对象 vs 单位测错对象）；与无单位型/并集型/注疏体型/门槛型钉死分界",
+    "pairing": "与盖伦案及第60-70次配对保管"
+  },
+  "role_sync": {
+    "collector": "1话题来源行＋1审核细则",
+    "challenger": "0真新红旗＋6换轴注记（连续第十一场饱和）",
+    "reasoner": "0新证据模式＋4薄纪律（第七十一次薄增补）",
+    "judge": "1新标签＋0步骤＋0阶梯＋6换轴",
+    "optimizer": "增量类型+1／审查维度+1／元事件第71次／L8留痕",
+    "skill_md": "判断标签+3／常见红旗+1／参考入口+1／反模式+1"
+  },
+  "closure": {
+    "topics_count": "134→135",
+    "topics_line": 145,
+    "readme_count": "142→143",
+    "inquiry_log": "+1条需求记录"
+  },
+  "search_anchors": [
+    "Rutgers/Menlo Park Museum：1093项美国专利（1868.10.13首项）",
+    "Stress：约20项联合署名；'claim earth'与联邦法官训斥；'no compunction about claiming credit for assistants'",
+    "Dickson 1888-93 co-invention 却 sole credit（Rutgers明确）",
+    "John Ott 功劳约定（大部分归爱迪生、少数署己名）",
+    "律师代笔（Kara Swanson：patent practitioners as ghostwriters）",
+    "Menlo Park/West Orange 50-60人实验室规模",
+    "'最重要的发明不可专利＝现代发明流程本身'"
+  ]
+}
