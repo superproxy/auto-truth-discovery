@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "桑托斯-杜蒙对航空的贡献是否被英语世界忽视？",
+  "topic_line": 148,
+  "date": "2026-12-21",
+  "field": "科学优先权争议领域第十五题",
+  "orthogonal_index": 14,
+  "conclusion_file": "debates/conclusions/santos-dumont-anglophone-neglect.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1硬锚场域匹配（§九适用条件）", "M2+M6第六义归名旁落描述化＋优先权题正交分界", "M5三条R-测量尺＋描述性比较基线", "M7场域边界按信息流通渠道＋FAI两角色分账", "M8公平性规范谓词移出真伪域"],
+  "net_verdict": "强命题被英语世界忽视不成立、命题未成形；中性事实层成立（场域内低度呈现＋归名旁落描述性、场域外高度承认、两账正交禁串账）；公平性规范谓词移出；分层混合对象",
+  "boundary": "与第130场§八contemporaneous忽视、第133场§九系统性低估钉死分界：本场问场域指定（英语世界）接受端忽视，硬锚场域匹配为§九适用条件；第六义归名旁落与第124/136场生产端优先权题正交不重开",
+  "methodology_increment": "第74次非零残差·一处合一·判据簇·正交第十四问：硬锚场域匹配（§九反证极适用条件：场域外硬锚对场域内命题零反证份额）＋忽视第六义归名旁落（描述化、与优先权题正交分界）",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "落点分歧采纳薄并入§八N6/§九（驳回新增§十）：机制同源不可割裂/补义不另立节/正交第十四问是题域编号非方法论落点/非横切工具/案例价值22/25薄残差；守盖伦案防吞增量须实薄登记",
+  "case_value": "22/25"
+}
