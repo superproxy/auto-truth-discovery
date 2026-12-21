@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "计算机发明——图灵、冯·诺依曼、阿塔纳索夫的贡献如何排序？",
+  "topic_line": 149,
+  "date": "2026-12-21",
+  "field": "科学优先权争议领域第十六题",
+  "orthogonal_index": 15,
+  "conclusion_file": "debates/conclusions/computer-invention-contribution-ranking.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1判决双账（零证据份额/高因果份额）", "M2形式化独著≠概念独原创、观察等价不给借鉴正份额", "M3规范层移出真伪域", "M4抽掉测试判据簇非新轴", "M5序轴翻转事实层vs选轴元层约定", "M6四环节过程簇正面内核", "M7防回灌闸", "M8 fc-形式化可失败判据"],
+  "net_verdict": "题面命题未成形（排序假任务·序轴依赖全序翻转）；分层混合对象——序是轴的函数、无普遍序轴（可证伪）；事实层确定结论/元层选轴约定/规范层应得次序移出；1973判决双账（零证据份额/高因果份额+防回灌闸）；First Draft形式化独著A+概念群体共建；三之父品牌三层同拆；正面内核=四环节分层累积过程簇",
+  "boundary": "正交第十五问；与第124先后§二/第126来源§六/第127份额§七基数/第128时序§八/第131比较项异质/第132因果来源/第133评价极性/第134功能性门槛§九/第135代理量错配§十一/第136共识状态§十/第137证据生产链/第138硬锚场域匹配钉死分界；序数⊥基数分界与份额假任务家族各变体禁互推",
+  "methodology_increment": "第75次非零残差·一处合一·判据簇·非新轴：排序假任务·序轴依赖全序翻转（份额假任务家族序数变体，内含序数⊥基数分界注记）；抽掉测试六轴各只部分吸收无一完整",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "落点分歧采纳新增 references/priority-dispute-audit.md §十一（驳回L7b薄并入editor-signature/L7c薄并入§七/L7d仅应用注记）：谱系一致性/逻辑位置序数⊥基数主场方向相反/整体拆散/§二–§十拥挤/非无处安放；角色层计数不强求一致——Judge 1新标签+Challenger 0真新红旗连续第十五场饱和均采纳；案例价值23/25",
+  "case_value": "23/25"
+}
