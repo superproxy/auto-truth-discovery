@@ -1,0 +1,25 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "古斯塔夫·怀特海德是否在莱特兄弟之前实现了动力飞行？",
+  "topic_line": 147,
+  "date": "2026-12-21",
+  "field": "科学优先权争议领域第十四题",
+  "orthogonal_index": 13,
+  "conclusion_file": "debates/conclusions/whitehead-prior-powered-flight.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1撤零份额柱", "M2相容待核→举证不能→假说（核心选边）", "M3补双向fc", "M4明确四要件门槛"],
+  "net_verdict": "举证不能→最强解释假说倾向未达成在先（非已证伪，保留fc升回）；制度加冕零份额",
+  "boundary": "与第136场共识状态元命题正交：本场问具体先后序位事实命题，不重开共识状态结论"
+}
