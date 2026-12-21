@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "92d36f0", "push": "4b24d97..92d36f0 main -> main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": ["M1判决双账（零证据份额/高因果份额）", "M2形式化独著≠概念独原创、观察等价不给借鉴正份额", "M3规范层移出真伪域", "M4抽掉测试判据簇非新轴", "M5序轴翻转事实层vs选轴元层约定", "M6四环节过程簇正面内核", "M7防回灌闸", "M8 fc-形式化可失败判据"],
