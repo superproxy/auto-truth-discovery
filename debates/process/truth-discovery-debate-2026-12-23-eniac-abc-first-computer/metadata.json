@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "1ca4524", "push": "5a8645a..1ca4524 main -> main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": ["M1要件完备性独立划档＋fc-档", "M2枚举封闭独立于门槛过滤＋两问分账", "M3 1973判决双账＋防回灌闸＋异常聚类不合围", "M4三级阶梯逐级给账＋跨轴闸", "M5存储器件⊥存储程序七要件分账", "M6双端品牌共同地基拆除", "M7抽掉测试二选一判据簇换轴复用·留薄残差", "M1′第76次残差二选一选(b)＋§九.1′可写入文本＋术语钉死", "M2′约定D前件化＋T2′Colossus合法verdict撤虚账档", "M3′R-测量尺换轴＋描述性基线", "M4′双层防回灌闸＋fc-保管链", "M5′三级阶梯三维中间极钉死＋fc-borrow/fc-plag分层", "M6′拆品牌后主张挂D前件＋删全称"],
