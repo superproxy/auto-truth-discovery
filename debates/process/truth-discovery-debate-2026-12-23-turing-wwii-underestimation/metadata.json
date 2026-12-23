@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "65e035f", "pushed_to": "origin/main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": ["M1命题形式四维未锁＋Q1/Q2拆分", "M2场域匹配×事由可见性四格表（后撤回）", "M3节点分解＋R-三判据描述性基线", "M4双端错误类型不对称", "M5集体保密施动⊥个体定向压制两笔分账", "M6正面内核替换为可判过程簇", "M1′术语钉死新轴⊥真残余＋Q-A⊥Q-B两问正交", "M2′撤回四格表与弱反证残值＋真残余迁移至§九判据二时间轴条件化", "M3′撤回专业史归名充分总判＋归纳集＝验证集", "M4′同步下调大结论＋摊开五根真承重柱", "M5′可解除≠经验否决器＋否定式收口即终局与fc-系统性新场重开钉死", "M6′正面内核分层关键节点过程簇＋框架高度可能序数"],
