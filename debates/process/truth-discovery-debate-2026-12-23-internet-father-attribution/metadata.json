@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "b0bbded", "pushed_to": "origin/main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": ["M1 Q-N/Q-D/Q-F三问分账＋规范谓词逐出", "M2 1997九人合著双栏分账", "M3 制度承认硬锚逐条事由×场域×两账＋fc-制度", "M4 Berners-Lee靶层错位双向闸＋两问分账", "M5 九格二维先者表禁加权＋分层累积过程簇", "M6 传承链三级阶梯逐环表", "M1′ 撤回候选薄残差＋自我裁定0真新残差（四轴抽掉）", "M2′ 补对象资格层O0–O3＋逐格标份额类型", "M3′ 逐格证据等级重标＋格3/4降B/B⁻＋承重迁移", "M4′ 靶层错位vs宽义分义操作分界判据", "M5′ D内条件并列先者（给定D下·A/S双人共获）＋与全域无唯一先者射程分离"],
