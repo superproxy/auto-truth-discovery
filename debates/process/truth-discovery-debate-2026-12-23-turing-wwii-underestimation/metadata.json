@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "图灵在二战密码破译中的贡献是否被长期低估？",
+  "topic_line": 151,
+  "date": "2026-12-23",
+  "field": "科学优先权争议领域第十八题",
+  "orthogonal_index": 17,
+  "conclusion_file": "debates/conclusions/turing-wwii-codebreaking-underestimation.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1命题形式四维未锁＋Q1/Q2拆分", "M2场域匹配×事由可见性四格表（后撤回）", "M3节点分解＋R-三判据描述性基线", "M4双端错误类型不对称", "M5集体保密施动⊥个体定向压制两笔分账", "M6正面内核替换为可判过程簇", "M1′术语钉死新轴⊥真残余＋Q-A⊥Q-B两问正交", "M2′撤回四格表与弱反证残值＋真残余迁移至§九判据二时间轴条件化", "M3′撤回专业史归名充分总判＋归纳集＝验证集", "M4′同步下调大结论＋摊开五根真承重柱", "M5′可解除≠经验否决器＋否定式收口即终局与fc-系统性新场重开钉死", "M6′正面内核分层关键节点过程簇＋框架高度可能序数"],
+  "net_verdict": "题面命题未成形（伪统一主体＋长期无时段＋低估极性单边＋贡献无加总单位＋系统性施动者缺位）；分层混合对象拒二选一/折中/虚无——S/A过程簇高度可能～已确认；1946–1973公共场未见公开再现（B⁻相容待核→最强解释假说倾向成立，不得柔化为低估已证）；Q-A描述性⊥Q-B归因性两问正交，Q-B谓词不适用→否定式收口即终局；逐锚分账（OBE事由不可见、FRS/图灵奖/2009/2016/2017场外零份额、2013仅话语层一格、Hinsley＋2012同生态两柱折价）；1974后同一档案开闭阀双向供给纠偏与神化，§九判据四降描述性时序注记；正面内核＝分层关键节点过程簇；框架高度可能（序数·针对分层框架）",
+  "boundary": "正交第十七问；与第124–140场十六问谱系钉死分界——尤其第133场§九评价极性（硬锚反证极/双端错误类型不对称/时序钟摆）、第138场§八N6与§九硬锚场域匹配（空间条件化）、第130场§八忽视归因、第136场§十制度性不可得可解除",
+  "methodology_increment": "第77次非零薄残差·一处合一·判据簇·非新正交提问轴：档案开闭阀时间轴条件化（承认史⊥可见性史＋回溯性承认禁回投封闭期＋同一史料池双向释放），为§九判据二配套①空间条件化补时间条件；含防膨胀适用门槛、fc-阀/fc-回投、与§九判据四段间禁互锚回投分账；薄并入 references/reception-side-evaluative-amplification-audit.md §九判据二配套④；抽掉测试七轴各只部分吸收无一完整",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①落点薄并入§九判据二配套④（原配套①②③保留避碰撞，驳回新增§九判据五与新建reference）；②编号漂移纠正统一写§九判据二配套①／④、§九判据四，禁§九.1/§九.2；③与判据四段间禁互锚回投分账；④案例价值取沉淀审查23/25（L7f保守21–22/25不采纳）；⑤M2四格表撤回后仍采纳第77次真残余（依盖伦案防吞增量＋防膨胀）；⑥措辞锁Q-A停倾向成立不得柔化为低估已证、Q-B终局与fc-系统性新场重开分层；⑦角色层计数不强求一致——Judge 1新标签、Reasoner 0新证据模式＋1薄纪律、Challenger 0真新红旗（连续第十七场饱和）、Collector 1话题行＋1审核细则、Optimizer增量类型/审查维度/元事件77均采纳",
+  "case_value": "23/25"
+}
