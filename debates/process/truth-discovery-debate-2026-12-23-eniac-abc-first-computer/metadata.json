@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "第一台电子计算机是ENIAC还是ABC（阿塔纳索夫-贝瑞计算机）？",
+  "topic_line": 150,
+  "date": "2026-12-23",
+  "field": "科学优先权争议领域第十七题",
+  "orthogonal_index": 16,
+  "conclusion_file": "debates/conclusions/eniac-abc-first-computer.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1要件完备性独立划档＋fc-档", "M2枚举封闭独立于门槛过滤＋两问分账", "M3 1973判决双账＋防回灌闸＋异常聚类不合围", "M4三级阶梯逐级给账＋跨轴闸", "M5存储器件⊥存储程序七要件分账", "M6双端品牌共同地基拆除", "M7抽掉测试二选一判据簇换轴复用·留薄残差", "M1′第76次残差二选一选(b)＋§九.1′可写入文本＋术语钉死", "M2′约定D前件化＋T2′Colossus合法verdict撤虚账档", "M3′R-测量尺换轴＋描述性基线", "M4′双层防回灌闸＋fc-保管链", "M5′三级阶梯三维中间极钉死＋fc-borrow/fc-plag分层", "M6′拆品牌后主张挂D前件＋删全称"],
+  "net_verdict": "题面命题未成形（定指槽位谓词未订名＋专名析取枚举封闭候选集）；分层混合对象——给定论域约定D下T1 ABC先/T2 ENIAC先/T2′ Colossus专用档/T3 EDSAC先/T4 First Draft先，禁跨档排单一总先后；事实先者⊥被承认的第一台两账正交；1973判决法律层A级/科学首创证据账零份额/实然接受史账高份额＋双层防回灌闸；三级阶梯access A/borrowing相容待核/plagiarism举证不能→假说倾向未成立且⊥序位；异常聚类加严不定罪；双端品牌同拆；正面内核=分层累积过程簇",
+  "boundary": "正交第十六问；与第124–139场十五问谱系钉死分界——尤其第134场§九功能性门槛（门槛过滤在枚举封闭下游）、第139场§十一排序假任务（多人全序 vs 机器定指槽位）、§二.4单赢家非法、§二.6比较项异质、第93场假二分第三范畴、§十共识状态",
+  "methodology_increment": "第76次非零薄残差·一处合一·判据簇·非新正交提问轴：枚举封闭候选集＋定指槽位未订名（§九.1前置句法层操作，含防膨胀适用门槛＋fc-枚举＋术语钉死）；薄并入 references/priority-dispute-audit.md §九.1′；抽掉测试六轴各只部分吸收无一完整",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①残差定位采纳第76次真残余（驳回L1 Collector零残差预判，依盖伦案防吞增量）；②落点薄并入§九.1′（驳回新增§十二与新建reference：正交第十六问是题域编号非落点要求/§九.1′在§九.1.3之前操作独立成节反结构倒置/主场全在priority-dispute/§二–§十一拥挤）；③SKILL采纳最小四处薄同步（L7a主张不改，依RULES.md同步飞轮采纳）；④角色层计数不强求一致——Judge 1新标签＋Reasoner 0新证据模式＋3薄纪律＋Challenger 0真新红旗（连续第十六场饱和）＋Collector 1话题行＋1审核细则均采纳；案例价值取沉淀审查22/25",
+  "case_value": "22/25"
+}
