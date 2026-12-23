@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "互联网的发明——谁应被归功为互联网之父？",
+  "topic_line": 152,
+  "date": "2026-12-23",
+  "field": "科学优先权争议领域第十九题",
+  "orthogonal_index": 18,
+  "conclusion_file": "debates/conclusions/internet-father-attribution.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1 Q-N/Q-D/Q-F三问分账＋规范谓词逐出", "M2 1997九人合著双栏分账", "M3 制度承认硬锚逐条事由×场域×两账＋fc-制度", "M4 Berners-Lee靶层错位双向闸＋两问分账", "M5 九格二维先者表禁加权＋分层累积过程簇", "M6 传承链三级阶梯逐环表", "M1′ 撤回候选薄残差＋自我裁定0真新残差（四轴抽掉）", "M2′ 补对象资格层O0–O3＋逐格标份额类型", "M3′ 逐格证据等级重标＋格3/4降B/B⁻＋承重迁移", "M4′ 靶层错位vs宽义分义操作分界判据", "M5′ D内条件并列先者（给定D下·A/S双人共获）＋与全域无唯一先者射程分离"],
+  "net_verdict": "题面命题未成形（规范「应」混入事实归属＋「之父」定指槽位未订名＋发明压平多栈层累积过程＋单赢家提问非法＋Internet本体与WWW应用层未分账）；Q-N规范主张谓词不适用移出真伪域须描述化；Q-D头衔化归名池开放、制度并授不给事实首创加权；Q-F先锁对象资格层O0–O3再给谓词×锚点期二维先者表、全域无唯一先者，仅D＝TCP/IP互联协议体系下Cerf&Kahn为A/S条件并列先者（双人共获、不发无条件证书）；Q-T 1997/2004/2005/2013并授＋2012 ISOC多人同入＝S/A反证极同证伪被埋没与唯一加冕、图灵奖引文窄宽剪切、应然零正份额⊥实然高份额；1997九人合著技术段A/B归名段自证零份额功劳归原作者；Berners-Lee的WWW属O3另账零正份额（靶层错位或宽义分义＋双向闸）；正面内核＝1961–1983分层累积过程簇＋WWW应用层另账；框架高度可能（序数·针对分层框架）",
+  "boundary": "题域正交第十八问；与第124–141场十七问谱系钉死分界——尤其第139场排序假任务（序数⊥基数）、第140场枚举封闭（专名析取＋定指槽位未订名）、第141场档案开闭阀时间轴条件化（法定保密阀）",
+  "methodology_increment": "0真新红旗（连续第十八场饱和）／0真新残差（L7六路一致＋L8主责裁决采纳；判据簇换轴复用＋§九.1′配置配对注记，不占第78次编号）；开放疑问代词＋规范「应被归功」＋头衔归名池开放＋制度并授为第140场专名析取封闭之反向配置，澄清「本节不适用」仅指枚举封闭诊断失效、不解除操作①定指槽位未订名与D前件化",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①采纳六路一致0真新残差，驳回第78次薄残差与新增§十二／新建reference；②references/priority-dispute-audit.md §九.1′末补配置配对注记（术语澄清非原则增量）；③案例价值取沉淀审查21/25（L7f 22/25不采纳）；④角色层同步Collector 1话题行＋1审核细则，Challenger 0真新红旗（9换轴）、Reasoner 0新证据模式（3薄纪律）、Judge 0新标签＋0步骤＋0阶梯＋12换轴、Optimizer增量类型清单与审查维度0新增（角色层计数不强求一致）；⑤SKILL主干不改、不新建case/reference、不新设轴桶、措辞不标教科书级",
+  "case_value": "21/25"
+}
