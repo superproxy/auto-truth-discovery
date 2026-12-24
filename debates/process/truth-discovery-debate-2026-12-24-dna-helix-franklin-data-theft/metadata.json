@@ -1,0 +1,36 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "DNA双螺旋结构的发现——沃森与克里克是否窃取了富兰克林的数据？",
+  "topic_line": 154,
+  "date": "2026-12-24",
+  "field": "科学优先权争议领域第二十一题",
+  "orthogonal_index": 20,
+  "conclusion_file": "debates/conclusions/watson-crick-franklin-data-theft.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": [
+    "M1′ 撤「强剽窃已证伪／程序不端已确认 A」，改 (a) 完全隐匿型已证伪／(b) 归属笼统化型相容待核→最强解释假说倾向成立／(c) 无书面授权记录已确认 A／(d) 未经同意倾向成立·方法性不可得／(e) 规范评价移出真伪域",
+    "M2′ 撤逐对象表串账与 C2 机制借用正份额，改受益自认层⊥具体参数转移层双栏＋C2→偶数反平行链观察等价承重迁移",
+    "M3′ 撤 §六.1 乙型建设性升回标签，改「同期 S 级一手档案对接受史叙事的破坏性反证（档案重读纠偏）」＋乙型主体射程门槛",
+    "M4′ 立致谢盾牌双向闸＋归源完整度描述性序数 G0–G3＋fc-指代／fc-逐项同源／fc-授权三向可失败判据",
+    "M5′ 撤 2023/2026 与品牌捆绑，改 B 级学术重读⊥E 级大众品牌（禁打包一致翻案）",
+    "M6′ 同步修订正面内核第四环节为「无书面授权记录流转＋规范评价移出」；维持生产端⊥接受端、双端品牌同拆、动机不定罪、价值另账零回流、1958/1962 双向零份额"
+  ],
+  "net_verdict": "题面两重叠＝命题未成形（「窃取」把接触 access⊥借鉴 borrowing⊥剽窃 plagiarism 三级压成单一贬义 verdict 且多主体保管链压成两人对一人；生产端数据流转 1951–1954 与接受端评价/归名/奖章/品牌 1954–2026 一问吞并）；净答案＝分层混合对象，拒二选一/折中配比/虚无第三端；核心判别＝致谢盾牌双向效应（1953.4.25 致谢＋1954 全文脚注同为 S 级一手文本，对完全隐匿型剽窃＝反证已证伪，对归属笼统化型＝正证线索相容待核→最强解释假说倾向成立，同一文本两端异向发货禁单边取用）；三档分列＝无书面授权记录已确认（A/S）⊥「未经同意」最强解释假说倾向成立·方法性不可得（不升 A、不归零）⊥「应否告知/共同署名」规范主张谓词不适用移出真伪域；归源完整度描述性序数 G0–G3（1953＝G1、1954＝G2 待核，低→中低，禁换算窃取程度）；受益自认层⊥具体参数转移层；C2→偶数反平行链观察等价承重迁移；1952.5.2 第49号笔记 S 级档案重读纠偏击碎「视而不见」叙事（对生产端零正份额）；双向污染证人零份额（1968 Watson／1970 Wilkins）；制度性不可得双向零份额（1958 早逝／1962 诺奖）；B 级学术重读（2023 Cobb & Comfort／2026 Sponsel & Sutton）⊥E 级大众品牌（2015 话剧／2020 硬币）；双端品牌同拆、动机不定罪、价值另账零回流；正面内核 K1–K4（分层累积协作—验证过程簇）；框架高度可能（序数·针对分层框架）",
+  "boundary": "题域正交第二十问〔题域名义编号〕；与第124–143场十九问谱系钉死分界，前十九问作上游锚不重开搜证；尤其与第155行「富兰克林贡献是否被系统性忽视」钉死生产端行为⊥接受端评价/归名两账正交禁互推",
+  "methodology_increment": "第79次非零薄残差·一处合一·判据簇·非新正交提问轴（承第143场）：致谢盾牌双向效应＋归源完整度描述性序数 G0–G3＋无书面授权记录⊥未经同意⊥规范评价三档分列，服务「部分公开致谢配置下 §六 三级阶梯的操作点深化」，新增 references/priority-dispute-audit.md §六.6（含 §六.2 末指针＋顶部元信息补注），配 fc-指代／fc-授权／fc-逐项同源／fc-机制来源／fc-档案重读／fc-决定性／fc-双向坍缩；SKILL 四处薄同步；0 真新红旗（连续第二十场饱和）；抽掉测试六轴各只部分吸收无一完整；案例价值 22/25",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①采纳新增 priority-dispute-audit.md §六.6＋§六.2 末指针＋顶部元信息补注（驳回 §六.2 操作注记／§六.5 镜像行方案；理由：§六.5 主场为升回极性与双向污染证人、方向相反且 §六.2 已拥挤，承第68次新增 §六.5 先例）；②依 RULES.md 角色能力同步飞轮覆盖 L7a「SKILL 不改」建议，完成 SKILL 四处薄同步（分层裁判标签＋1、常见红旗＋1、参考入口＋1、反模式＋1）；③案例价值取 L7 一致 22/25；④角色层计数不强求一致——Judge 1 新标签＋0 专项六步＋0 阶梯补档＋12 换轴、Challenger 0 真新红旗（连续第二十场饱和）＋8 换轴、Reasoner 0 新证据模式＋2 薄纪律、Collector 1 话题行＋1 审核细则、Optimizer 1 增量行＋1 审查维度＋元事件第七十九次；⑤术语钉死新轴＝正交提问维度（本场 0）⊥真残余＝§六 内部操作点深化（本场 1），不新设轴桶、不新建 case/reference、措辞不标教科书级",
+  "case_value": "22/25"
+}
