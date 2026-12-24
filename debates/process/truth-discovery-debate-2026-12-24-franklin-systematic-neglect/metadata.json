@@ -1,0 +1,36 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "罗莎琳·富兰克林对DNA发现的贡献是否被系统性忽视？",
+  "topic_line": 155,
+  "date": "2026-12-24",
+  "field": "科学优先权争议领域第二十二题",
+  "orthogonal_index": 21,
+  "conclusion_file": "debates/conclusions/rosalind-franklin-systematic-neglect.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": [
+    "M1′ 撤「共构＝已证机制」，取 B 级条件式最强解释假说并退出承重表与 fc 主列；第80次残余主核改钉「硬锚射程第三条件：贡献层匹配」",
+    "M2′ 给逐边包含映射与 1953.4.25 Nature 同刊／1953.6 皇家学会同展品「同场同时异层异射程」实例，证层 ⊄ 场域，配套①只部分吸收",
+    "M3′ 1953.6 共同署名精确定级：A/S 一次性 L3 承认，对「L3 从未分配」正反证、对「L3 长期持续分配」弱相容线索，差别源于命题量词非双标",
+    "M4′ 切描述性贬损因果链（1968 Watson/Atheneum→1979 Judson→教科书，A＋B⁻ 正份额）⊥「系统性」制度归因（统一施动者·程序·时点缺位→谓词不适用→否定式收口即终局，fc-对抗可重开）",
+    "M5′ 「生理性不可得→无对抗话语」现场二选一取配套注记，不单独占承重行、不另立 fc；双向零份额仍成立但归既有工具",
+    "M6′ 反向补偿降描述性时序注记＋上行回溯承认/下行1968贬损双向禁回投设闸；撤循环测量尺 R-篇幅专节，留 R-槽位＋R-角色＋时段刻度，N2 降为 N6 同源伴随指标禁重复计账"
+  ],
+  "net_verdict": "题面命题未成形（「忽视」六义 N1–N6 答案相反＋「系统性」施动者·时点·程序缺位＋「贡献」无加总单位＋「长期」无时段切分＋场域未指定＋生产端/接受端错置）。净答案＝分层混合对象拒二选一/折中/虚无：「被系统性抹除/完全埋没」方向性已证伪（1953.4.25 Nature 三篇同刊且 Photo 51 首发、1953.6 皇家学会共同署名、1954 脚注、1954–1958 通信、2003 Watson 命名演说等同期同场 S/A 承认硬锚）｜N6「模型发现者槽位长期旁落」描述性成立（B，逐出「本应得」规范前提）＋N3 1968「Rosy」话语层贬损（A 文本，对制度归因零正份额）｜「系统性制度贬低」谓词不适用→否定式收口即终局｜1958 早逝（生理性不可得）⊥1962 诺奖不追授/最多三人（规则性不可得）双向零正份额（配套注记，撤「若活着必获奖」反事实）｜1952.5.2 第49号笔记 S 级档案重读证伪 N4「视而不见」（仅叙事层，2026 重读对 1953–1968 零正份额）｜描述性贬损因果链（A＋B⁻）⊥制度归因两账切开｜反向补偿降描述性时序注记＋双向禁回投｜N2 降为 N6 同源伴随指标禁重复计账、撤循环测量尺｜双端品牌同拆，2023 Cobb & Comfort（生产端靶层）⊥ Helen Berman（接受端待遇靶层）禁打包「一致翻案」，B 级学术重读⊥E 级大众品牌｜正面内核＝F1–F4 分层接受过程簇；框架高度可能（序数·针对分层框架）",
+  "boundary": "题域正交第二十一问〔题域名义编号，非新轴依据〕；与第124–144场二十问谱系钉死分界，前二十问作上游锚不重开搜证；尤其与第144场生产端「沃森与克里克是否窃取富兰克林数据」钉死生产端⊥接受端正交闸、双向禁推",
+  "methodology_increment": "第80次非零薄残差·一处合一·判据簇·非新正交提问轴：硬锚射程第三条件·贡献层匹配（空间配套①与时间配套④均满足时，锚定 L1/L2 的 S/A 承认硬锚对 L3 槽位命题仍零反证份额）＋共构降为 B 级条件式解释假说退出承重表＋生理性⊥规则性不可得双向零份额配套注记；薄并入 references/reception-side-evaluative-amplification-audit.md §九判据二配套⑤（与配套①空间、配套④时间三足并列），配防膨胀门槛与 fc-层匹配／fc-共构／fc-对抗／fc-回投／fc-档案重读／fc-抽样；0 真新红旗（连续第二十一场饱和）；抽掉测试九轴各只部分吸收无一完整；案例价值 22/25；SKILL 四处薄同步＋5角色同步",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①采纳第80次真残余一处合一（L7a–L7f 六路一致，依盖伦案防吞增量）；②落点采纳薄并入 reception-side-evaluative-amplification-audit.md §九判据二配套⑤＋§六判断标签补注＋§九标题补注，驳回新增§九判据五/§十与新建独立reference（主场在§九判据二反证极条件化，第三条件是适用条件非并列判据，非新提问轴）；③SKILL 四处最小薄同步，依 RULES.md 同步飞轮覆盖「不改」保守建议；④案例价值取 L7a 与 L7f 独立一致 22/25；⑤角色层计数不强求一致——Judge 1新标签＋0步骤＋0阶梯＋12换轴、Challenger 0真新红旗（连续第二十一场饱和）＋8换轴、Reasoner 0新证据模式＋2薄纪律、Collector 1话题行＋1审核细则、Optimizer 1增量行＋1审查维度＋元事件80均采纳；⑥术语钉死「新轴＝正交提问维度（本场 0）⊥真残余＝§九判据二内部操作点深化（本场 1）」，统一写「§九判据二配套⑤」禁 §九.1/§九.2 编号漂移、禁误写为配套④子条款，不新设轴桶、不新建case/reference、措辞不标教科书级；⑦与第144场生产端⊥接受端正交闸双向禁推",
+  "case_value": "22/25"
+}
