@@ -1,0 +1,29 @@
+{
+  "workflow": "truth-discovery-debate",
+  "topic": "ARPANET到互联网的转变是军事项目还是学术合作的产物？",
+  "topic_line": 153,
+  "date": "2026-12-24",
+  "field": "科学优先权争议领域第二十题",
+  "orthogonal_index": 19,
+  "conclusion_file": "debates/conclusions/arpanet-internet-transition-institutional-attribution.md",
+  "steps": [
+    {"n": 1, "id": "collector_search", "role": "collector", "file": "steps/1-collector_search.md", "status": "completed"},
+    {"n": 2, "id": "challenger_round_1", "role": "challenger", "file": "steps/2-challenger_round_1.md", "status": "completed"},
+    {"n": 3, "id": "reasoner_round_1", "role": "reasoner", "file": "steps/3-reasoner_round_1.md", "status": "completed"},
+    {"n": 4, "id": "challenger_round", "role": "challenger", "file": "steps/4-challenger_round.md", "status": "completed"},
+    {"n": 5, "id": "reasoner_round", "role": "reasoner", "file": "steps/5-reasoner_round.md", "status": "completed"},
+    {"n": 6, "id": "challenger_loop", "role": "challenger", "file": "steps/6-challenger_loop.md", "status": "completed", "exit": "无新问题，可结案"},
+    {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
+    {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
+    {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+  ],
+  "debate_rounds": 2,
+  "reasoner_corrections": ["M1 判命题未成形并撤单端定性", "M2 治理层拆开放工程治理⊥政府标准强制＋动机/价值另账", "M3 过程未分期归§九.1′伴生症状（后由M1′/L8重定位）", "M4 撤回RF-13/C1与RF-14/C2候选红旗", "M5 抽掉测试选判据簇非新轴（M1′钉死二选一）", "M6 手段因载体＋分账＋机构目标函数异质解释MILNET与OSI/TCP-IP反向配置", "M7 观察等价承重迁移/同源折价/零份额柱禁相加/双向闸", "M1′ 轴位二选一＋第78次残余登记落 institutional-establishment-attribution-audit.md §七", "M2′ 组织目标函数⊥内心意图＋fc-目的＋三冲突定级、撤DARPA2025双标", "M3′ 阶段×职能层必要条件归属表（T0/T2军事=是，拒百分比）", "M4′ MILNET双刃中性＋A_c可证伪学术合作命题＋ARPA/DCA与IAB/IETF双分裂", "M5′ 撤空头falsifier＋对称抽掉重算", "M6′ 正面内核钉死Ar1–Ar4＋维持项"],
+  "net_verdict": "题面两重叠＝命题未成形（§九.1′制度标签析取枚举封闭抹除NSF/商业ISP/NIST/DOE/NASA＋「转变」T0–T4五次异质转变定指槽位未订名＋「产物」职能压平）；净答案＝分层混合对象拒二选一/折中配比/虚无第三端：阶段×五职能层逐格必要条件归属（T0/T2军事制度=必要条件〔是〕·非唯一充分·不兑付排他所有权；T0–T1学术协作在设计/开放治理格=是；T3/T4 NSF与商业在扩散/商业化格=是）；目的因⊥手段因⊥后果因非同一性（军方合同/1975 DCA移交/1982.3 DoD标准化属手段因/制度载体，可在资助与扩散两账同时发货且不可归一）＋回溯性目的论双向禁令（上行禁以1983 MILNET/1995商业化回填1962–69目的，下行禁以当事人否认抗核初衷反向归零军方资助结构性作用）；组织目标函数(A/S制度文书)⊥内心意图(永久不可知不承重B⁺)；ISOC史/NSF1995最终报告/Herzfeld挪用弹道导弹防御经费三冲突逐条定级、动机不定罪禁作回避器；1983 MILNET剥离=方向双刃中性/零份额；ARPA/DCA＋IAB/IETF双分裂；正面内核=分层累积制度过程簇Ar1–Ar4＋A_c1–A_c3；框架高度可能（序数·针对分层框架）",
+  "boundary": "题域正交第十九问；与第124–142场十八问谱系钉死分界——尤其第140场§九.1′枚举封闭＋定指槽位未订名、第139场排序假任务§十一、第141场档案开闭阀时间轴条件化、第142场规范归名Q-N⊥Q-D⊥Q-F⊥Q-T四问分账；前十八问作上游锚不重开搜证",
+  "methodology_increment": "第78次非零薄残差·一处合一·判据簇·非新正交提问轴（承第142场0残差后恢复非零序列）：目的因⊥手段因⊥后果因非同一性（手段因独立成账双重发货）＋回溯性目的论双向禁令＋阶段×职能层必要条件归属，新增 references/institutional-establishment-attribution-audit.md §七（§四R3升维指针＋§六分界行），配fc-目的/fc-目的反/fc-载体归零/fc-三因合一/fc-核/fc-双刃；0真新红旗（连续第十九场饱和）；抽掉测试六轴各只部分吸收无一完整；案例价值22/25",
+  "optimizer_parallel_status": "completed",
+  "l8_adjudication": "①采纳第78次真残余（驳回零残差预判、依盖伦案防吞增量）；②落点采纳新增 institutional-establishment-attribution-audit.md §七＋§四R3升维指针＋§六分界行（驳回薄并入§四R3正文与新建独立reference）；③案例价值取L7a/L7f一致22/25；④fc判据簇命名统一为六条（fc-MILNET/fc-反向配置系fc-双刃应用、fc-枚举属§九.1′既有配套）；⑤角色层计数不强求一致——Judge 1新标签＋0步骤＋0阶梯＋12换轴、Challenger 0真新红旗（连续第十九场饱和）＋7换轴、Reasoner 0新证据模式＋3薄纪律、Collector 1话题行＋1审核细则、Optimizer 1增量行＋1审查维度＋元事件78均采纳；⑥SKILL四处薄同步（判断标签＋4、常见红旗＋1第78次、参考入口§七摘要、反模式＋1）；⑦术语钉死新轴=正交提问维度⊥真残余=§四R3内部操作点深化、不新设轴桶、不新建case/reference、措辞不标教科书级",
+  "case_value": "22/25"
+}
