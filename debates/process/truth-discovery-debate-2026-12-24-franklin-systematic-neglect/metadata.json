@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "113887d", "pushed_to": "origin/main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": [
