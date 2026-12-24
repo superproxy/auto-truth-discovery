@@ -16,7 +16,7 @@
     {"n": 7, "id": "judge_summary", "role": "judge", "file": "summary.md", "status": "completed"},
     {"n": 8, "id": "optimizer_parallel", "role": "optimizer", "substeps": ["l7a-skill-review", "l7b-sync-collector", "l7c-sync-challenger", "l7d-sync-reasoner", "l7e-sync-judge", "l7f-sync-optimizer-self"], "status": "completed"},
     {"n": 9, "id": "optimizer_finalize", "role": "optimizer", "file": "steps/7-optimizer-report.md", "status": "completed"},
-    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "pending"}
+    {"n": 10, "id": "debate_git_publish", "role": "git", "status": "completed", "commit": "657b70e", "pushed_to": "origin/main"}
   ],
   "debate_rounds": 2,
   "reasoner_corrections": ["M1 判命题未成形并撤单端定性", "M2 治理层拆开放工程治理⊥政府标准强制＋动机/价值另账", "M3 过程未分期归§九.1′伴生症状（后由M1′/L8重定位）", "M4 撤回RF-13/C1与RF-14/C2候选红旗", "M5 抽掉测试选判据簇非新轴（M1′钉死二选一）", "M6 手段因载体＋分账＋机构目标函数异质解释MILNET与OSI/TCP-IP反向配置", "M7 观察等价承重迁移/同源折价/零份额柱禁相加/双向闸", "M1′ 轴位二选一＋第78次残余登记落 institutional-establishment-attribution-audit.md §七", "M2′ 组织目标函数⊥内心意图＋fc-目的＋三冲突定级、撤DARPA2025双标", "M3′ 阶段×职能层必要条件归属表（T0/T2军事=是，拒百分比）", "M4′ MILNET双刃中性＋A_c可证伪学术合作命题＋ARPA/DCA与IAB/IETF双分裂", "M5′ 撤空头falsifier＋对称抽掉重算", "M6′ 正面内核钉死Ar1–Ar4＋维持项"],
